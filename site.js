@@ -82,3 +82,72 @@
     }); }, 9000);
   }
 }
+{
+  // scroll flair: every section below the top gets its own night-sky touch
+  const secs = [...document.querySelectorAll('main section, body > section')].filter((s, i, a) => !s.classList.contains('hero') && a.indexOf(s) === i);
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const small = matchMedia('(max-width: 700px)').matches;
+  let seed = 7;
+  const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+  const ns = 'http://www.w3.org/2000/svg';
+  const starSvg = (n, w, h) => {
+    let c = '';
+    for (let k = 0; k < n; k++) {
+      const r = [0.7, 0.9, 1.1, 1.5][Math.floor(rnd() * 4)], o = [0.25, 0.4, 0.6, 0.85][Math.floor(rnd() * 4)];
+      c += '<circle cx="' + Math.round(rnd() * w) + '" cy="' + Math.round(rnd() * h) + '" r="' + r + '" fill="#fff" opacity="' + o + '"/>';
+    }
+    return '<svg viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="xMidYMid slice">' + c + '</svg>';
+  };
+  const trailSvg = flip => '<svg viewBox="0 0 1440 600" preserveAspectRatio="none"><defs><linearGradient id="kgt' + flip + '" x1="' + (flip ? 1 : 0) + '" y1="1" x2="' + (flip ? 0 : 1) + '" y2="0"><stop offset="0" stop-color="#FFC72C" stop-opacity="0"/><stop offset=".6" stop-color="#FFC72C" stop-opacity=".35"/><stop offset="1" stop-color="#FFF2C4" stop-opacity=".9"/></linearGradient></defs><path class="tp" pathLength="1" d="' + (flip ? 'M1480 620 C 1040 560, 640 360, 300 40' : 'M-40 620 C 400 560, 800 360, 1140 40') + '" stroke="url(#kgt' + flip + ')" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle class="tdot" cx="' + (flip ? 300 : 1140) + '" cy="40" r="4" fill="#FFF6D6"/></svg>';
+  const layers = [];
+  secs.forEach((s, i) => {
+    s.classList.add('fxs');
+    const fx = document.createElement('div');
+    fx.className = 'fx'; fx.setAttribute('aria-hidden', 'true');
+    const kind = s.classList.contains('final') ? 'launch' : s.classList.contains('phero') ? 'sky' : ['stars', 'trail', 'embers'][i % 3];
+    s.dataset.fx = kind;
+    let html = '<span class="fx-line"></span>';
+    const many = small ? 0.5 : 1;
+    if (kind === 'stars' || kind === 'sky' || kind === 'launch') html += '<div class="fx-par fx-stars">' + starSvg(Math.round((kind === 'stars' ? 70 : 90) * many), 1440, 700) + '</div><div class="fx-stars fx-twinkle">' + starSvg(Math.round(26 * many), 1440, 700) + '</div><span class="fx-shoot"></span>';
+    if (kind === 'trail' || kind === 'launch' || kind === 'sky') html += '<div class="fx-trail">' + trailSvg(i % 2) + '</div>' + '<div class="fx-par fx-stars fx-faint">' + starSvg(Math.round(36 * many), 1440, 700) + '</div>';
+    if (kind === 'embers' || kind === 'launch') {
+      let e = '';
+      const n = Math.round((kind === 'launch' ? 16 : 14) * many);
+      for (let k = 0; k < n; k++) e += '<i style="left:' + (rnd() * 100).toFixed(1) + '%;animation-delay:-' + (rnd() * 14).toFixed(1) + 's;animation-duration:' + (10 + rnd() * 8).toFixed(1) + 's;--sz:' + (2 + rnd() * 3).toFixed(1) + 'px;--dx:' + Math.round(rnd() * 80 - 40) + 'px"></i>';
+      html += '<div class="fx-embers">' + e + '</div>';
+    }
+    html += '<span class="fx-orb" style="left:' + (i % 2 ? 8 : 72) + '%"></span>';
+    fx.innerHTML = html;
+    s.prepend(fx);
+    layers.push([s, fx.querySelectorAll('.fx-par'), fx.querySelector('.fx-orb')]);
+  });
+  // auto-reveal cards and headings that have no reveal yet, so each section animates in
+  if ('IntersectionObserver' in window && !calm) {
+    const sel = '.sec h2, .sec .card, .sec .step, .sec .wk, .sec .val, .sec .incl, .sec li, .final h2, .final .ctas, .sec .faq details, .sec details';
+    const add = [];
+    document.querySelectorAll(sel).forEach(el => { if (!el.closest('.rv') && !el.querySelector('.rv') && !el.closest('.hero')) { el.classList.add('rv'); add.push(el); } });
+    const io2 = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io2.unobserve(e.target); } }), { threshold: .1, rootMargin: '0px 0px -40px 0px' });
+    add.forEach((el, k) => { el.style.transitionDelay = (k % 4 * 70) + 'ms'; io2.observe(el); });
+    const io3 = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('fx-on', e.isIntersecting)), { threshold: .12 });
+    secs.forEach(s => io3.observe(s));
+  } else {
+    secs.forEach(s => s.classList.add('fx-on'));
+  }
+  // gentle parallax on desktop
+  if (!calm && !small && layers.length) {
+    let ticking = false;
+    const run = () => {
+      ticking = false;
+      const vh = innerHeight;
+      layers.forEach(([s, pars, orb]) => {
+        const r = s.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > vh) return;
+        const p = (r.top + r.height / 2 - vh / 2) / vh;
+        pars.forEach((el, k) => { el.style.transform = 'translate3d(0,' + (p * (k ? 18 : 40)).toFixed(1) + 'px,0)'; });
+        if (orb) orb.style.transform = 'translate3d(0,' + (p * -60).toFixed(1) + 'px,0)';
+      });
+    };
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(run); } }, { passive: true });
+    run();
+  }
+}
