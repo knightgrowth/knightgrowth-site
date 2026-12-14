@@ -3,312 +3,195 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sunline Lawn Co. | Concept website by Knight Growth</title>
-<meta name="claude:search" content="Concept website for a made-up Brevard lawn care company. Warm cream and deep green with a serif headline, a striped lawn illustration, an interactive plan picker and a Florida seasonal calendar. Like a friendly, premium landscaping homepage.">
-<meta name="description" content="Weekly mowing, landscaping and irrigation for Viera, Rockledge, Suntree and all of Brevard County.">
-<meta name="robots" content="noindex">
-<meta name="theme-color" content="#3F8F4F">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--p:#3F8F4F;--p2:#0A1A10;--a:#F4A62A;--aink:#111;--bg:#0F2418;--soft:#133020;--card:#183A27;--ink:#F3EEDF;--fd:"Fraunces";--fb:"DM Sans";--dw:700;--ls:-.025em;--br:14px}
-
-:root{--r:18px;--line:color-mix(in srgb,var(--ink) 12%,transparent);--mute:color-mix(in srgb,var(--ink) 66%,var(--bg))}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--fb),system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3,h4{font-family:var(--fd),system-ui,sans-serif;font-weight:var(--dw);line-height:1.04;letter-spacing:var(--ls,-.02em);margin:0}
-h1{font-size:clamp(40px,6vw,76px);text-wrap:balance}
-h2{font-size:clamp(32px,4.2vw,52px);text-wrap:balance}
-h3{font-size:22px}
-p{margin:0 0 12px}a{color:inherit}img,svg{display:block;max-width:100%}
-.wrap{max-width:1220px;margin:0 auto;padding:0 max(4.5vw,18px)}
-.sec{padding:clamp(64px,9vw,120px) 0}
-.kick{display:inline-flex;align-items:center;gap:8px;font:800 12.5px/1 var(--fb),sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--p)}
-.kick:before{content:"";width:22px;height:3px;border-radius:3px;background:var(--a)}
-.intro{font-size:19px;color:var(--mute);max-width:620px;margin-top:16px}
-.center{text-align:center}.center .intro{margin-left:auto;margin-right:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:var(--br,12px);font:800 16px/1 var(--fb),sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s}
-.btn:hover{transform:translateY(-2px)}
-.btn-a{background:var(--a);color:var(--aink,#111);box-shadow:0 12px 30px color-mix(in srgb,var(--a) 40%,transparent)}
-.btn-p{background:var(--p);color:#fff;box-shadow:0 12px 30px color-mix(in srgb,var(--p) 35%,transparent)}
-.btn-o{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
-.btn svg{width:18px;height:18px}
-.embed .ribbon{display:none}.embed .rv{opacity:1!important;transform:none!important}
-/* ribbon */
-.ribbon{background:#0B0B0C;color:#e9e6dc;font:600 13px/1.3 system-ui,sans-serif;padding:9px 16px;text-align:center}
-.ribbon b{color:#FFC72C}.ribbon a{color:#FFC72C;font-weight:800;margin-left:8px;white-space:nowrap}
-/* header */
-header.hd{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);transition:box-shadow .2s}
-header.hd.sh{box-shadow:0 8px 30px rgba(0,0,0,.08)}
-.hd .wrap{display:flex;align-items:center;gap:26px;height:76px}
-.brand{display:flex;align-items:center;gap:11px;text-decoration:none;margin-right:auto}
-.brand .mk{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--p);color:#fff}
-.brand .mk svg{width:26px;height:26px}
-.brand b{font:var(--dw) 21px/1 var(--fd),sans-serif;letter-spacing:-.01em}
-.brand small{display:block;font:700 11px/1.2 var(--fb),sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-top:3px}
-.nav{display:flex;gap:24px;font-weight:700;font-size:15px}
-.nav a{text-decoration:none;opacity:.8}.nav a:hover{opacity:1;color:var(--p)}
-.hd .ph{display:flex;flex-direction:column;align-items:flex-end;text-decoration:none;line-height:1.1}
-.hd .ph small{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--mute)}
-.hd .ph b{font:var(--dw) 20px/1.1 var(--fd),sans-serif;color:var(--p)}
-.hd .btn{padding:13px 20px;font-size:15px}
-/* trust */
-.trust{border-block:1px solid var(--line);background:var(--soft)}
-.trust .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding-block:24px}
-.trust div{display:flex;align-items:center;gap:12px;font-weight:800;font-size:15px;line-height:1.25}
-.trust svg{width:34px;height:34px;flex:none;color:var(--p)}
-.trust small{display:block;font-weight:500;color:var(--mute);font-size:13px}
-/* services */
-.svcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px}
-.svc{background:var(--card,#fff);border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;overflow:hidden}
-.svc:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(0,0,0,.09);border-color:color-mix(in srgb,var(--p) 35%,transparent)}
-.svc .ic{width:56px;height:56px;border-radius:15px;display:grid;place-items:center;background:color-mix(in srgb,var(--p) 11%,transparent);color:var(--p);margin-bottom:18px}
-.svc .ic svg{width:30px;height:30px}
-.svc h3{margin-bottom:8px}.svc p{color:var(--mute);font-size:16px;margin:0}
-.svc .go{display:inline-block;margin-top:16px;font-weight:800;font-size:14px;color:var(--p);text-decoration:none}
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:52px;counter-reset:s}
-.step{position:relative;padding:30px;border-radius:var(--r);background:var(--card,#fff);border:1px solid var(--line)}
-.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:var(--p);color:#fff;font:var(--dw) 22px/1 var(--fd),sans-serif;margin-bottom:18px}
-.step p{color:var(--mute);margin:8px 0 0}
-/* reviews placeholder */
-.revs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px}
-.rev{background:var(--card,#fff);border:1px solid var(--line);border-radius:var(--r);padding:26px}
-.rev .st{color:#F5B301;letter-spacing:3px;font-size:20px}
-.rev .bar{height:11px;border-radius:6px;background:color-mix(in srgb,var(--ink) 9%,transparent);margin:12px 0}
-.rev .bar.s{width:62%}.rev .who{display:flex;align-items:center;gap:10px;margin-top:20px}
-.rev .who i{width:38px;height:38px;border-radius:50%;background:color-mix(in srgb,var(--p) 18%,transparent)}
-.rev .who .bar{width:110px;margin:0}
-.revnote{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:9px 16px;border-radius:999px;border:2px dashed color-mix(in srgb,var(--ink) 25%,transparent);font-weight:700;font-size:14px;color:var(--mute)}
-.rating{display:flex;align-items:center;gap:18px;justify-content:center;margin-top:26px;flex-wrap:wrap}
-.gbadge{display:flex;align-items:center;gap:12px;background:var(--card,#fff);border:1px solid var(--line);border-radius:14px;padding:12px 18px;font-weight:800}
-.gbadge svg{width:26px;height:26px}
-/* area */
-.area{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
-.towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.towns span{display:inline-flex;align-items:center;gap:7px;padding:10px 16px;border-radius:999px;background:var(--card,#fff);border:1px solid var(--line);font-weight:700;font-size:15px}
-.towns span:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--a)}
-.map{border-radius:26px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45);border:1px solid var(--line)}
-/* faq */
-.faq{max-width:820px;margin:44px auto 0}
-.faq details{border-bottom:1px solid var(--line);padding:20px 4px}
-.faq summary{cursor:pointer;list-style:none;font:var(--dw) 21px/1.3 var(--fd),sans-serif;display:flex;justify-content:space-between;gap:20px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";font-size:28px;line-height:1;color:var(--p);transition:transform .2s}
-.faq details[open] summary:after{transform:rotate(45deg)}
-.faq p{color:var(--mute);margin:12px 0 0}
-/* quote */
-.quote{background:var(--p2);color:#fff;position:relative;overflow:hidden}
-.quote .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:center;position:relative}
-.quote h2{color:#fff}.quote .intro{color:rgba(255,255,255,.78)}
-.quote .kick{color:var(--a)}
-.qlist{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px;font-weight:700}
-.qlist li{display:flex;gap:12px;align-items:center}
-.qlist li:before{content:"✓";display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--a);color:var(--aink,#111);font-size:14px;flex:none}
-.qcall{display:inline-flex;flex-direction:column;margin-top:30px;text-decoration:none}
-.qcall small{opacity:.7;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:12px}
-.qcall b{font:var(--dw) 34px/1.1 var(--fd),sans-serif;color:var(--a)}
-form.qf{background:#fff;color:#16181b;border-radius:24px;padding:34px;box-shadow:0 40px 90px rgba(0,0,0,.35)}
-form.qf h3{font-size:26px;margin-bottom:4px}form.qf>p{color:#5d6670;font-size:15px}
-.fg{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
-.fd{display:flex;flex-direction:column;gap:6px}.fd.full{grid-column:1/-1}
-.fd label{font-size:13px;font-weight:800}
-.fd input,.fd select,.fd textarea{font:inherit;font-size:16px;padding:13px 14px;border-radius:11px;border:1.5px solid #d8dde3;background:#f8fafb;color:#16181b;width:100%}
-.fd input:focus,.fd select:focus,.fd textarea:focus{outline:none;border-color:var(--p);background:#fff;box-shadow:0 0 0 4px color-mix(in srgb,var(--p) 16%,transparent)}
-.fd textarea{min-height:90px;resize:vertical}
-form.qf .btn{width:100%}
-.ok{display:none;text-align:center;padding:30px 10px}
-.ok .big{width:70px;height:70px;border-radius:50%;background:var(--p);color:#fff;display:grid;place-items:center;margin:0 auto 16px;font-size:34px}
-form.qf.sent .ok{display:block}form.qf.sent .fields{display:none}
-.fine{font-size:12.5px;color:#7b848d;margin:12px 0 0;text-align:center}
-/* footer */
-footer.ft{background:#0d0f12;color:#c9ced4;padding:60px 0 100px;font-size:15px}
-.ft .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
-.ft h4{color:#fff;font-size:15px;margin-bottom:14px;letter-spacing:.02em}
-.ft a{display:block;text-decoration:none;opacity:.8;margin:6px 0}.ft a:hover{opacity:1}
-.ft .brand b{color:#fff}.ft .brand{margin-bottom:14px}
-.ft .legal{border-top:1px solid rgba(255,255,255,.1);margin-top:40px;padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px;opacity:.7}
-/* mobile call bar */
-.callbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;gap:10px}
-.callbar a{flex:1;padding:16px;border-radius:14px;text-align:center;font-weight:800;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.3)}
-.callbar .c1{background:var(--p);color:#fff}.callbar .c2{background:var(--a);color:var(--aink,#111)}
-/* reveal */
-.js .rv{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
-.js .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
-/* dark-theme base */
-body{background:radial-gradient(1100px 650px at 88% -8%,color-mix(in srgb,var(--p) 20%,transparent),transparent 62%) no-repeat,var(--bg)}
-form.qf{background:var(--card);color:var(--ink);border:1px solid var(--line)}
-form.qf>p,.fine{color:var(--mute)}
-.fd input,.fd select,.fd textarea{background:color-mix(in srgb,var(--bg) 75%,#000);border-color:var(--line);color:var(--ink)}
-.fd input:focus,.fd select:focus,.fd textarea:focus{background:var(--bg)}
-.fd input::placeholder,.fd textarea::placeholder{color:color-mix(in srgb,var(--ink) 38%,transparent)}
-.fd select option{background:var(--card);color:var(--ink)}
-.svc{background:linear-gradient(180deg,color-mix(in srgb,var(--card) 92%,#fff),var(--card))}
-.svc:hover{box-shadow:0 24px 50px rgba(0,0,0,.45)}
-.ft{background:color-mix(in srgb,var(--p2) 70%,#000)}
-.trust{background:var(--soft)}
-@media (max-width:1000px){.nav{display:none}.svcs,.revs,.steps{grid-template-columns:1fr 1fr}.trust .wrap{grid-template-columns:1fr 1fr}.ft .grid{grid-template-columns:1fr 1fr}.area,.quote .wrap{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:640px){body{font-size:16px}.svcs,.revs,.steps{grid-template-columns:minmax(0,1fr)}.hd .ph{display:none}.hd .wrap{height:66px}.hd .btn{padding:11px 14px;font-size:14px}.callbar{display:flex}.fg{grid-template-columns:1fr}form.qf{padding:24px}.ft .grid{grid-template-columns:1fr}.brand small{display:none}}
-
-
-.hero{padding:60px 0 80px}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
-.sun{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--p);background:#E7F0DE;padding:8px 14px;border-radius:999px}
-.sun svg{width:16px;height:16px}
-.hero h1{font-size:clamp(42px,5.6vw,74px);margin:20px 0}.hero h1 em{color:var(--p);font-style:italic}
-.lead{font-size:20px;color:var(--mute);max-width:520px}
-.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.scene{position:relative;border-radius:200px 200px 28px 28px;overflow:hidden;aspect-ratio:1/1.05;box-shadow:0 40px 80px rgba(47,107,58,.25)}
-.scene svg{width:100%;height:100%}
-.sms{position:absolute;left:22px;right:22px;bottom:22px;background:#fff;border-radius:20px;padding:16px 18px;box-shadow:0 20px 40px rgba(0,0,0,.18);animation:up .8s 1s both}
-@keyframes up{from{opacity:0;transform:translateY(20px)}}
-.b1{background:#E7F0DE;border-radius:16px 16px 16px 4px;padding:12px 14px;font-weight:600;font-size:15px}
-.b2{font-size:12px;color:var(--mute);margin-top:8px}.b2 span{font-weight:800;color:var(--p)}
-.picker{max-width:900px;margin:44px auto 0;background:#fff;border-radius:28px;padding:12px;box-shadow:0 30px 70px rgba(30,58,38,.12)}
-.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;background:var(--soft);border-radius:20px;padding:6px}
-.tabs button{border:0;background:none;padding:14px;border-radius:15px;font:800 15px/1.2 var(--fb);color:var(--mute);cursor:pointer}
-.tabs button.on{background:var(--p);color:#fff;box-shadow:0 8px 20px rgba(47,107,58,.3)}
-.pane{display:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;padding:30px}.pane.on{display:grid;animation:fd .35s}
-@keyframes fd{from{opacity:0;transform:translateY(8px)}}
-.pane h3{font-size:34px}.pane p{color:var(--mute);margin:10px 0 22px}
-.pane ul{list-style:none;padding:0;margin:0;display:grid;gap:12px;align-content:start}
-.pane li{display:flex;gap:10px;font-weight:600}.pane li:before{content:"✓";display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#E7F0DE;color:var(--p);font-size:13px;font-weight:900;flex:none}
-.seasons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px}
-.se{border-radius:22px;padding:26px;background:#fff;border:1px solid var(--line);position:relative;overflow:hidden}
-.se:after{content:"";position:absolute;right:-30px;top:-30px;width:100px;height:100px;border-radius:50%;background:var(--a);opacity:.14}
-.se:nth-child(2):after{background:#6FBB5C}.se:nth-child(3):after{background:#E76F51}.se:nth-child(4):after{background:#3E5C45}
-.se .m{font-weight:800;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--p)}.se h3{margin:10px 0 8px;font-size:26px}.se p{color:var(--mute);margin:0;font-size:16px}
-.svc .ic{border-radius:50%}
-.step:before{background:var(--a);color:#1D2A1F}
-@media (max-width:1000px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.seasons{grid-template-columns:1fr 1fr}.scene{max-width:560px}}
-@media (max-width:640px){.pane{grid-template-columns:minmax(0,1fr);padding:20px}.tabs button{font-size:13px;padding:12px 6px}.seasons{grid-template-columns:minmax(0,1fr)}.hero{padding-top:30px}}
-
-.hero{background:radial-gradient(900px 560px at 90% 10%,rgba(244,166,42,.18),transparent 60%)}
-.kick{color:var(--a)}.kick:before{background:#A3D977}
-.sun{background:rgba(244,166,42,.12);color:var(--a)}
-.hero h1 em{color:var(--a)}
-.scene{box-shadow:0 40px 80px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.08)}
-.sms{background:var(--card);color:var(--ink);border:1px solid var(--line)}.b1{background:rgba(163,217,119,.16)}.b2 span{color:#A3D977}
-.picker{background:var(--card);box-shadow:0 30px 70px rgba(0,0,0,.45);border:1px solid var(--line)}
-.tabs{background:var(--bg)}
-.pane li:before{background:rgba(163,217,119,.16);color:#A3D977}
-.se{background:var(--card)}
-.svc .ic{color:#A3D977;background:rgba(163,217,119,.1)}
-.svc .go{color:var(--a)}
-.hd .ph b,.trust svg,.faq summary:after,.se .m,.nav a:hover{color:#A3D977}
-</style>
+<title>Knight Growth | Websites that win customers for Brevard businesses</title>
+<meta name="claude:search" content="Home page of a local web design studio site. Visitors see a bold black and yellow hero with a launch-trail night sky and device mockups, then services, a free sample offer, process steps and a comparison. Like a small agency landing page.">
+<meta name="description" content="Knight Growth builds custom websites for Brevard County businesses. See a free sample homepage of your business before you spend a dime.">
+<meta property="og:title" content="Knight Growth | Websites that win customers for Brevard businesses">
+<meta property="og:description" content="Knight Growth builds custom websites for Brevard County businesses. See a free sample homepage of your business before you spend a dime.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="ribbon"><b>Concept design by Knight Growth.</b> Sunline Lawn Co. is a made-up business used to show what your site could look like.<a href="../../work.html">← Back to Knight Growth</a></div>
-<header class="hd"><div class="wrap">
-<a class="brand" href="#top"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></svg></span><span><b>Sunline Lawn Co.</b><small>Lawn care &amp; landscaping</small></span></a>
-<nav class="nav"><a href="#services">Services</a><a href="#plans">Plans</a><a href="#seasons">Seasons</a><a href="#area">Areas</a><a href="#faq">FAQ</a></nav>
-<a class="ph" href="tel:+13215550163"><small>Call or text</small><b>(321) 555-0163</b></a>
-<a class="btn btn-a" href="#quote">Get my plan</a>
-</div></header>
-<main id="top">
-<section class="hero"><div class="wrap">
-<div class="rv"><span class="sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></svg> Rated by neighbors in Viera and Suntree</span>
-<h1>The best-looking yard on the block. <em>Every single week.</em></h1>
-<p class="lead">Mowing, landscaping and irrigation from a local crew that shows up on the same day, every week, and texts you when it's done.</p>
-<div class="ctas"><a class="btn btn-p" href="#plans">Pick my plan →</a><a class="btn btn-o" href="tel:+13215550163">Text (321) 555-0163</a></div></div>
-<div class="scene rv"><svg viewBox="0 0 800 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<defs><linearGradient id="lsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE7B8"/><stop offset="1" stop-color="#FFF8EA"/></linearGradient>
-<clipPath id="lawnclip"><path d="M0 300H800V560H0Z"/></clipPath></defs>
-<rect width="800" height="560" fill="url(#lsky)"/><circle cx="640" cy="120" r="70" fill="#FFC857" opacity=".9"/>
-<rect x="180" y="150" width="380" height="160" rx="6" fill="#F6EFE2"/><polygon points="160,160 370,70 580,160" fill="#3E5C45"/>
-<rect x="335" y="220" width="64" height="90" rx="4" fill="#C2410C"/><rect x="220" y="195" width="70" height="60" rx="4" fill="#BFE0EE"/><rect x="450" y="195" width="70" height="60" rx="4" fill="#BFE0EE"/>
-<g clip-path="url(#lawnclip)"><rect y="300" width="800" height="260" fill="#6FBB5C"/><path d="M-200 560 L120 300" stroke="#6FBB5C" stroke-width="64"/><path d="M-130 560 L178 300" stroke="#5DA84E" stroke-width="64"/><path d="M-60 560 L236 300" stroke="#6FBB5C" stroke-width="64"/><path d="M10 560 L294 300" stroke="#5DA84E" stroke-width="64"/><path d="M80 560 L352 300" stroke="#6FBB5C" stroke-width="64"/><path d="M150 560 L410 300" stroke="#5DA84E" stroke-width="64"/><path d="M220 560 L468 300" stroke="#6FBB5C" stroke-width="64"/><path d="M290 560 L526 300" stroke="#5DA84E" stroke-width="64"/><path d="M360 560 L584 300" stroke="#6FBB5C" stroke-width="64"/><path d="M430 560 L642 300" stroke="#5DA84E" stroke-width="64"/><path d="M500 560 L700 300" stroke="#6FBB5C" stroke-width="64"/><path d="M570 560 L758 300" stroke="#5DA84E" stroke-width="64"/><path d="M640 560 L816 300" stroke="#6FBB5C" stroke-width="64"/><path d="M710 560 L874 300" stroke="#5DA84E" stroke-width="64"/><path d="M780 560 L932 300" stroke="#6FBB5C" stroke-width="64"/><path d="M850 560 L990 300" stroke="#5DA84E" stroke-width="64"/></g>
-<path d="M150 306h460" stroke="#C9B48C" stroke-width="10"/>
-<g fill="#2F6B3A"><circle cx="190" cy="295" r="26"/><circle cx="230" cy="300" r="22"/><circle cx="520" cy="298" r="24"/><circle cx="560" cy="300" r="26"/></g>
-<g fill="#E76F51"><circle cx="200" cy="288" r="5"/><circle cx="222" cy="294" r="5"/><circle cx="530" cy="290" r="5"/><circle cx="555" cy="294" r="5"/></g>
-<g transform="translate(90 300)"><path d="M0 0C4-50 0-100 10-140" stroke="#7a5a3a" stroke-width="10" fill="none"/><g fill="#2F6B3A"><path d="M10-140C-26-156-58-140-74-115-42-131-16-131 10-140Z"/><path d="M10-140C40-165 82-157 98-132 66-144 40-140 10-140Z"/><path d="M10-140C0-174-24-190-50-190-16-178 0-161 10-140Z"/><path d="M10-140C32-178 58-190 82-186 50-173 30-161 10-140Z"/></g></g>
-</svg><div class="sms"><div class="b1">Hi! Your yard is done for this week. Gate is latched. 🌿</div><div class="b2"><span>Sunline Lawn Co.</span> · just now</div></div></div>
-</div></section>
-<section class="trust"><div class="wrap"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg><span>Same day every week<small>No guessing when we'll show</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></svg><span>Florida turf experts<small>St. Augustine, Zoysia, Bahia</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><span>Licensed & insured<small>Local, uniformed crew</small></span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg><span>Text us anytime<small>Real replies, fast</small></span></div></div></section>
-<section class="sec" id="services"><div class="wrap">
-<div class="rv"><span class="kick">What we do</span><h2>Everything your yard needs, from one crew.</h2><p class="intro">Start with weekly mowing and add the rest whenever you want. One crew, one schedule, one text to reach us.</p></div>
-<div class="svcs"><article class="svc rv"><div class=ic><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17h14l2-6H7"/><circle cx="6" cy="19" r="2"/><circle cx="16" cy="19" r="2"/><path d="M19 11 21 3"/></svg></div><h3>Weekly mowing</h3><p>Mow, edge, trim and blow, on the same day every week.</p><a class="go" href="#quote">Get a quote →</a></article><article class="svc rv"><div class=ic><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 9a3 3 0 1 1 3-3M15 12a3 3 0 1 1 3 3M12 15a3 3 0 1 1-3 3M9 12a3 3 0 1 1-3-3"/></svg></div><h3>Landscape design</h3><p>New beds, plants and borders that thrive in Florida sun.</p><a class="go" href="#quote">Get a quote →</a></article><article class="svc rv"><div class=ic><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></svg></div><h3>Mulch &amp; rock</h3><p>Fresh mulch or river rock that makes the whole yard look finished.</p><a class="go" href="#quote">Get a quote →</a></article><article class="svc rv"><div class=ic><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-6"/><path d="M12 2 5 12h4l-3 5h12l-3-5h4Z"/></svg></div><h3>Palm &amp; shrub trimming</h3><p>Palms cleaned up and hedges shaped just how you like them.</p><a class="go" href="#quote">Get a quote →</a></article><article class="svc rv"><div class=ic><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-8M8 14h8"/><path d="M5 9c2-3 4-4 7-4s5 1 7 4M8 11c1-1.5 2.4-2 4-2s3 .5 4 2"/></svg></div><h3>Irrigation repair</h3><p>Broken heads, leaks and timers fixed so the lawn stays green.</p><a class="go" href="#quote">Get a quote →</a></article><article class="svc rv"><div class=ic><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></div><h3>Sod installation</h3><p>Bare or dead patches replaced with fresh, healthy sod.</p><a class="go" href="#quote">Get a quote →</a></article></div>
-</div></section>
-<section class="sec" id="plans" style="background:var(--soft)"><div class="wrap">
-<div class="center rv"><span class="kick">Plans</span><h2>Pick a plan. Change it anytime.</h2><p class="intro">Every plan is month to month. Ask for pricing for your yard size.</p></div>
-<div class="picker rv"><div class="tabs" role="tablist"><button type="button" role="tab" data-i="0">Every other week</button><button type="button" role="tab" data-i="1" class=on>Weekly</button><button type="button" role="tab" data-i="2">Full care</button></div>
-<div class="pbody"><div class="pane" data-i="0"><div><h3>Every other week</h3><p>Great for winter months and smaller yards.</p><a class="btn btn-p" href="#quote">Get this plan →</a></div><ul><li>Mow, edge and trim</li><li>Blow off drives and walks</li><li>Text when we're done</li></ul></div><div class="pane on" data-i="1"><div><h3>Weekly</h3><p>Our most popular plan for Florida summers.</p><a class="btn btn-p" href="#quote">Get this plan →</a></div><ul><li>Mow, edge and trim every week</li><li>Blow off drives and walks</li><li>Weed control in beds</li><li>Text when we're done</li></ul></div><div class="pane" data-i="2"><div><h3>Full care</h3><p>Your whole yard handled, all year.</p><a class="btn btn-p" href="#quote">Get this plan →</a></div><ul><li>Everything in Weekly</li><li>Shrub and palm trimming</li><li>Seasonal mulch refresh</li><li>Irrigation checks</li><li>Fertilizer program</li></ul></div></div></div>
-</div></section>
-<section class="sec" id="seasons"><div class="wrap">
-<div class="rv"><span class="kick">The Florida yard year</span><h2>We know what your lawn needs, month by month.</h2></div>
-<div class="seasons"><div class="se rv"><span class="m">Jan to Mar</span><h3>Cleanup season</h3><p>Trim back, refresh mulch and get ahead of spring weeds.</p></div><div class="se rv"><span class="m">Apr to May</span><h3>Green-up</h3><p>Feed the lawn and check irrigation before the heat.</p></div><div class="se rv"><span class="m">Jun to Sep</span><h3>Peak growth</h3><p>Weekly mowing, storm cleanups and watching for bugs.</p></div><div class="se rv"><span class="m">Oct to Dec</span><h3>Wind down</h3><p>Slower growth, palm trimming and holiday-ready beds.</p></div></div>
-</div></section>
-<section class="sec" id="process"><div class="wrap">
-<div class="center rv"><span class="kick">How it works</span><h2>A better yard, starting this week.</h2></div>
-<div class="steps"><div class="step rv"><h3>Pick your plan</h3><p>Choose weekly, every other week or full care. Change it anytime.</p></div><div class="step rv"><h3>We walk the yard</h3><p>A quick visit to learn your lawn, your gates and how you like it.</p></div><div class="step rv"><h3>Enjoy the weekends</h3><p>Same crew, same day, every time. You just enjoy it.</p></div></div>
-</div></section>
-<section class="sec" id="reviews" style="background:var(--soft)"><div class="wrap center">
-<div class="rv"><span class="kick">Reviews</span><h2>The best-looking yards on the block.</h2></div>
-<div class="rating rv"><div class="gbadge"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3 0 5.8 1.1 7.9 3l5.7-5.7C34 6 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3 0 5.8 1.1 7.9 3l5.7-5.7C34 6 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span>Google reviews</span></div><span class="revnote">Concept layout: the business's real Google reviews appear here</span></div>
-<div class="revs"><div class="rev rv"><div class="st">★★★★★</div><div class="bar"></div><div class="bar"></div><div class="bar s"></div><div class="who"><i></i><div class="bar"></div></div></div><div class="rev rv"><div class="st">★★★★★</div><div class="bar"></div><div class="bar"></div><div class="bar s"></div><div class="who"><i></i><div class="bar"></div></div></div><div class="rev rv"><div class="st">★★★★★</div><div class="bar"></div><div class="bar"></div><div class="bar s"></div><div class="who"><i></i><div class="bar"></div></div></div></div>
-</div></section>
-<section class="sec" id="area"><div class="wrap area">
-<div class="rv"><span class="kick">Service area</span><h2>Serving neighborhoods across Brevard.</h2><p class="intro">Viera, Suntree, Rockledge and beyond. Ask us about your street.</p><div class="towns"><span>Viera</span><span>Suntree</span><span>Rockledge</span><span>Melbourne</span><span>Palm Bay</span><span>West Melbourne</span><span>Cocoa</span><span>Merritt Island</span><span>Satellite Beach</span><span>Indialantic</span></div></div>
-<div class="rv"><svg class="map" viewBox="0 0 480 640" role="img" aria-label="Illustrated map of the Brevard County coast with service towns marked">
-<rect width="480" height="640" fill="#0D2A35"/>
-<path d="M0 0H300C320 80 300 120 330 200 360 280 350 330 380 420 400 500 380 560 410 640H0Z" fill="#183A27"/>
-<path d="M330 0C350 90 345 140 375 220 405 300 395 360 420 440 440 520 425 580 450 640H480V0Z" fill="#11404F"/>
-<path d="M300 0C320 80 300 120 330 200 360 280 350 330 380 420 400 500 380 560 410 640" fill="none" stroke="#A3D977" stroke-width="3"/>
-<path d="M290 160C300 220 320 250 320 300 320 340 305 360 300 400" fill="none" stroke="#11404F" stroke-width="16" stroke-linecap="round"/>
-<path d="M120 0V640" stroke="#204A31" stroke-width="6"/><path d="M180 0C190 200 170 400 190 640" stroke="#204A31" stroke-width="4"/>
-<path d="M40 40C120 140 160 300 150 640" stroke="#3F8F4F" stroke-opacity=".12" stroke-width="80" fill="none"/>
-<g transform="translate(250 90)"><circle r="7" fill="#F4A62A"/><circle r="14" fill="#F4A62A" opacity=".25"/><text x="14" y="5" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#F3EEDF">Titusville</text></g><g transform="translate(300 250)"><circle r="7" fill="#F4A62A"/><circle r="14" fill="#F4A62A" opacity=".25"/><text x="14" y="5" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#F3EEDF">Merritt Is.</text></g><g transform="translate(230 270)"><circle r="7" fill="#F4A62A"/><circle r="14" fill="#F4A62A" opacity=".25"/><text x="14" y="5" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#F3EEDF">Cocoa</text></g><g transform="translate(245 320)"><circle r="7" fill="#F4A62A"/><circle r="14" fill="#F4A62A" opacity=".25"/><text x="14" y="5" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#F3EEDF">Rockledge</text></g><g transform="translate(215 390)"><circle r="7" fill="#F4A62A"/><circle r="14" fill="#F4A62A" opacity=".25"/><text x="14" y="5" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#F3EEDF">Viera</text></g><g transform="translate(255 470)"><circle r="7" fill="#F4A62A"/><circle r="14" fill="#F4A62A" opacity=".25"/><text x="14" y="5" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#F3EEDF">Melbourne</text></g><g transform="translate(215 560)"><circle r="7" fill="#F4A62A"/><circle r="14" fill="#F4A62A" opacity=".25"/><text x="14" y="5" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#F3EEDF">Palm Bay</text></g><g transform="translate(355 430)"><circle r="7" fill="#F4A62A"/><circle r="14" fill="#F4A62A" opacity=".25"/><text x="14" y="5" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#F3EEDF">Satellite Bch</text></g>
-<text x="440" y="300" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#A3D977" transform="rotate(90 440 300)" letter-spacing="4">ATLANTIC OCEAN</text>
-</svg></div>
-</div></section>
-<section class="sec" id="faq" style="background:var(--soft)"><div class="wrap">
-<div class="center rv"><span class="kick">Questions</span><h2>Straight answers.</h2></div>
-<div class="faq rv"><details><summary>Do I need to sign a contract?</summary><p>No. Plans are month to month and you can pause or cancel anytime.</p></details><details><summary>What day will you come?</summary><p>You get the same day every week, and we text you if weather moves it.</p></details><details><summary>Do you bag the clippings?</summary><p>We mulch them back into the lawn by default, which feeds the grass. Bagging is available.</p></details><details><summary>Can you handle a one-time cleanup?</summary><p>Yes. We do one-time cleanups before a move, a party or a home sale.</p></details></div>
-</div></section>
-<section class="sec quote" id="quote"><div class="wrap">
-<div class="rv"><span class="kick">Get started</span><h2>Let's make your yard the best on the block.</h2><p class="intro">Tell us about your yard and we&#x27;ll reply with a plan, usually the same day.</p>
-<ul class="qlist"><li>No contracts, pause anytime</li><li>Same crew, same day</li><li>Text updates after every visit</li></ul>
-<a class="qcall" href="tel:+13215550163"><small>Rather talk? Call or text</small><b>(321) 555-0163</b></a></div>
-<form class="qf rv" novalidate>
-<div class="fields"><h3>Get your yard plan</h3><p>We&#x27;ll text you back, usually the same day.</p>
-<div class="fg">
-<div class="fd"><label for="n">Name</label><input id="n" autocomplete="name" placeholder="Your name"></div>
-<div class="fd"><label for="t">Phone</label><input id="t" type="tel" autocomplete="tel" placeholder="(321) 555-0123"></div>
-<div class="fd full"><label for="ad">Street address</label><input id="ad" autocomplete="street-address" placeholder="So we can look before we call"></div>
-<div class="fd full"><label for="sv">What do you need?</label><select id="sv"><option>Weekly mowing</option><option>Landscape design</option><option>Mulch &amp; rock</option><option>Palm &amp; shrub trimming</option><option>Irrigation repair</option><option>Sod installation</option><option>Something else</option></select></div>
-<div class="fd full"><label for="m">Anything we should know?</label><textarea id="m" placeholder="Corner lot, St. Augustine grass, two gates..."></textarea></div>
-</div>
-<button class="btn btn-p" type="submit">Send my yard details →</button>
-<p class="fine">Concept form: on a live site this goes straight to the owner's phone and inbox.</p></div>
-<div class="ok"><div class="big">✓</div><h3>Request received</h3><p>On the real site, this request would land on the owner's phone right away.</p></div>
-</form>
-</div></section>
-</main>
-<footer class="ft"><div class="wrap">
-<div class="grid">
-<div><a class="brand" href="#top"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></svg></span><span><b>Sunline Lawn Co.</b></span></a><p>Lawn care, landscaping and irrigation for homes across Brevard County.</p></div>
-<div><h4>Services</h4><a href="#services">Weekly mowing</a><a href="#services">Landscape design</a><a href="#services">Mulch &amp; rock</a><a href="#services">Palm &amp; shrub trimming</a><a href="#services">Irrigation repair</a></div>
-<div><h4>Company</h4><a href="#process">How it works</a><a href="#reviews">Reviews</a><a href="#area">Service area</a><a href="#faq">FAQ</a></div>
-<div><h4>Contact</h4><a href="tel:+13215550163">(321) 555-0163</a><a href="#quote">Get my plan</a><p style="margin-top:10px">Mon to Sat, 7 AM to 5 PM</p></div>
-</div>
-<div class="legal"><span>© <span id="yr">2026</span> Sunline Lawn Co. · Concept only, not a real business</span><span>Designed and built by <a href="../../index.html" style="display:inline;color:#FFC72C;opacity:1">Knight Growth</a></span></div>
-</div></footer>
-<div class="callbar"><a class="c1" href="tel:+13215550163">Call now</a><a class="c2" href="#quote">Get my plan</a></div>
-<script>
-document.documentElement.classList.add('js');if(/[?&]embed=1/.test(location.search))document.documentElement.classList.add('embed');
-(function(){
- var hd=document.querySelector('header.hd');addEventListener('scroll',function(){hd&&hd.classList.toggle('sh',scrollY>10)},{passive:true});
- var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12}):null;
- document.querySelectorAll('.rv').forEach(function(el){io?io.observe(el):el.classList.add('in')});
- document.querySelectorAll('form.qf').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();f.classList.add('sent')})});
- var y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();
-})();
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg width="30" height="34" viewBox="0 0 30 34" fill="none" aria-hidden="true"><path d="M15 1 28 6v10c0 8.3-5.6 14.4-13 17C7.6 30.4 2 24.3 2 16V6L15 1Z" fill="#FFC72C"/><path d="M8 22l5-5 3 3 6-7" stroke="#0B0B0C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 13h4v4" stroke="#0B0B0C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Knight Growth</a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="menu"><a href="index.html" aria-current=page>Home</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About</a><a class="btn btn-y" href="contact.html">Get my free sample</a></nav>
+  </div>
+</header>
+<main>
 
-(function(){var bs=document.querySelectorAll('.tabs button'),ps=document.querySelectorAll('.pane');
-bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.classList.toggle('on',x==b)});ps.forEach(function(p){p.classList.toggle('on',p.dataset.i==b.dataset.i)})})});})();
-</script>
+<section class="hero">
+  <div class="sky" aria-hidden="true"><svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+<radialGradient id="g1" cx="78%" cy="12%" r="60%"><stop offset="0" stop-color="#FFC72C" stop-opacity=".32"/><stop offset="1" stop-color="#FFC72C" stop-opacity="0"/></radialGradient>
+<linearGradient id="trail" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FFC72C" stop-opacity="0"/><stop offset=".55" stop-color="#FFC72C" stop-opacity=".55"/><stop offset="1" stop-color="#FFF2C4" stop-opacity="1"/></linearGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16161a"/><stop offset="1" stop-color="#0B0B0C"/></linearGradient>
+</defs>
+<rect width="1440" height="900" fill="#0B0B0C"/>
+<rect width="1440" height="900" fill="url(#g1)"/>
+<circle cx="663" cy="154" r="1.6" fill="#fff" opacity="0.25"/><circle cx="148" cy="548" r="0.8" fill="#fff" opacity="0.6"/><circle cx="1193" cy="59" r="1" fill="#fff" opacity="0.25"/><circle cx="176" cy="444" r="1.6" fill="#fff" opacity="0.25"/><circle cx="492" cy="92" r="1.6" fill="#fff" opacity="0.25"/><circle cx="1158" cy="126" r="1" fill="#fff" opacity="0.25"/><circle cx="1181" cy="599" r="1.6" fill="#fff" opacity="0.25"/><circle cx="452" cy="47" r="1" fill="#fff" opacity="0.6"/><circle cx="858" cy="147" r="0.8" fill="#fff" opacity="0.6"/><circle cx="1147" cy="185" r="0.8" fill="#fff" opacity="0.4"/><circle cx="762" cy="99" r="0.8" fill="#fff" opacity="0.25"/><circle cx="1267" cy="210" r="1.6" fill="#fff" opacity="0.85"/><circle cx="643" cy="476" r="1.6" fill="#fff" opacity="0.6"/><circle cx="613" cy="254" r="1" fill="#fff" opacity="0.4"/><circle cx="167" cy="588" r="1.2" fill="#fff" opacity="0.85"/><circle cx="703" cy="459" r="1.2" fill="#fff" opacity="0.25"/><circle cx="241" cy="524" r="1.6" fill="#fff" opacity="0.4"/><circle cx="700" cy="155" r="1.6" fill="#fff" opacity="0.85"/><circle cx="80" cy="79" r="1.2" fill="#fff" opacity="0.6"/><circle cx="1423" cy="358" r="1.6" fill="#fff" opacity="0.85"/><circle cx="140" cy="95" r="1.2" fill="#fff" opacity="0.85"/><circle cx="1427" cy="66" r="0.8" fill="#fff" opacity="0.6"/><circle cx="1325" cy="591" r="1.6" fill="#fff" opacity="0.6"/><circle cx="790" cy="355" r="0.8" fill="#fff" opacity="0.85"/><circle cx="727" cy="172" r="0.8" fill="#fff" opacity="0.85"/><circle cx="120" cy="223" r="1.2" fill="#fff" opacity="0.4"/><circle cx="507" cy="407" r="1.6" fill="#fff" opacity="0.85"/><circle cx="165" cy="170" r="1.6" fill="#fff" opacity="0.85"/><circle cx="1125" cy="284" r="1" fill="#fff" opacity="0.85"/><circle cx="1126" cy="285" r="1.6" fill="#fff" opacity="0.6"/><circle cx="1398" cy="389" r="1" fill="#fff" opacity="0.4"/><circle cx="169" cy="180" r="1" fill="#fff" opacity="0.4"/><circle cx="1348" cy="238" r="0.8" fill="#fff" opacity="0.85"/><circle cx="1206" cy="186" r="1.2" fill="#fff" opacity="0.6"/><circle cx="8" cy="149" r="1.6" fill="#fff" opacity="0.6"/><circle cx="1248" cy="579" r="1.2" fill="#fff" opacity="0.4"/><circle cx="1414" cy="527" r="0.8" fill="#fff" opacity="0.85"/><circle cx="1393" cy="572" r="1.6" fill="#fff" opacity="0.85"/><circle cx="817" cy="403" r="0.8" fill="#fff" opacity="0.85"/><circle cx="1299" cy="410" r="0.8" fill="#fff" opacity="0.4"/><circle cx="137" cy="213" r="1.6" fill="#fff" opacity="0.4"/><circle cx="225" cy="348" r="0.8" fill="#fff" opacity="0.25"/><circle cx="0" cy="580" r="1" fill="#fff" opacity="0.25"/><circle cx="744" cy="26" r="0.8" fill="#fff" opacity="0.4"/><circle cx="1257" cy="385" r="1" fill="#fff" opacity="0.6"/><circle cx="711" cy="616" r="1.2" fill="#fff" opacity="0.85"/><circle cx="251" cy="118" r="1.6" fill="#fff" opacity="0.85"/><circle cx="983" cy="495" r="1.2" fill="#fff" opacity="0.25"/><circle cx="295" cy="104" r="1.2" fill="#fff" opacity="0.6"/><circle cx="980" cy="165" r="0.8" fill="#fff" opacity="0.4"/><circle cx="1081" cy="370" r="1" fill="#fff" opacity="0.25"/><circle cx="1081" cy="305" r="0.8" fill="#fff" opacity="0.6"/><circle cx="1061" cy="375" r="1" fill="#fff" opacity="0.6"/><circle cx="456" cy="545" r="1.2" fill="#fff" opacity="0.4"/><circle cx="1255" cy="199" r="1" fill="#fff" opacity="0.85"/><circle cx="464" cy="204" r="1.6" fill="#fff" opacity="0.6"/><circle cx="59" cy="28" r="1.2" fill="#fff" opacity="0.85"/><circle cx="530" cy="198" r="1.2" fill="#fff" opacity="0.85"/><circle cx="715" cy="373" r="0.8" fill="#fff" opacity="0.4"/><circle cx="209" cy="232" r="1.6" fill="#fff" opacity="0.4"/><circle cx="691" cy="209" r="1.6" fill="#fff" opacity="0.25"/><circle cx="981" cy="352" r="0.8" fill="#fff" opacity="0.25"/><circle cx="795" cy="204" r="1.6" fill="#fff" opacity="0.4"/><circle cx="888" cy="340" r="0.8" fill="#fff" opacity="0.85"/><circle cx="948" cy="411" r="0.8" fill="#fff" opacity="0.4"/><circle cx="348" cy="130" r="0.8" fill="#fff" opacity="0.4"/><circle cx="1209" cy="476" r="1" fill="#fff" opacity="0.85"/><circle cx="1346" cy="358" r="1" fill="#fff" opacity="0.4"/><circle cx="43" cy="14" r="0.8" fill="#fff" opacity="0.4"/><circle cx="888" cy="199" r="1" fill="#fff" opacity="0.25"/><circle cx="515" cy="217" r="1.2" fill="#fff" opacity="0.4"/><circle cx="1201" cy="333" r="1.2" fill="#fff" opacity="0.85"/><circle cx="268" cy="62" r="1.2" fill="#fff" opacity="0.85"/><circle cx="1356" cy="597" r="1.6" fill="#fff" opacity="0.4"/><circle cx="1089" cy="155" r="0.8" fill="#fff" opacity="0.85"/><circle cx="375" cy="4" r="1" fill="#fff" opacity="0.4"/><circle cx="289" cy="484" r="0.8" fill="#fff" opacity="0.25"/><circle cx="667" cy="530" r="1.6" fill="#fff" opacity="0.25"/><circle cx="1147" cy="58" r="1" fill="#fff" opacity="0.4"/><circle cx="567" cy="43" r="0.8" fill="#fff" opacity="0.85"/><circle cx="1150" cy="28" r="0.8" fill="#fff" opacity="0.85"/><circle cx="666" cy="517" r="1" fill="#fff" opacity="0.6"/><circle cx="926" cy="520" r="1.6" fill="#fff" opacity="0.4"/><circle cx="1431" cy="535" r="1.2" fill="#fff" opacity="0.4"/><circle cx="916" cy="140" r="1.6" fill="#fff" opacity="0.25"/><circle cx="803" cy="452" r="1.2" fill="#fff" opacity="0.25"/><circle cx="1374" cy="246" r="1.6" fill="#fff" opacity="0.25"/><circle cx="435" cy="310" r="0.8" fill="#fff" opacity="0.4"/><circle cx="1317" cy="374" r="1" fill="#fff" opacity="0.6"/><circle cx="281" cy="478" r="1" fill="#fff" opacity="0.25"/><circle cx="815" cy="498" r="1" fill="#fff" opacity="0.4"/><circle cx="330" cy="441" r="1.6" fill="#fff" opacity="0.6"/><circle cx="862" cy="200" r="1.2" fill="#fff" opacity="0.6"/><circle cx="188" cy="374" r="0.8" fill="#fff" opacity="0.6"/><circle cx="1134" cy="469" r="1.6" fill="#fff" opacity="0.25"/><circle cx="787" cy="339" r="1.2" fill="#fff" opacity="0.25"/><circle cx="231" cy="234" r="0.8" fill="#fff" opacity="0.25"/><circle cx="543" cy="278" r="0.8" fill="#fff" opacity="0.4"/><circle cx="553" cy="132" r="1.6" fill="#fff" opacity="0.6"/><circle cx="831" cy="152" r="1.6" fill="#fff" opacity="0.6"/><circle cx="183" cy="285" r="0.8" fill="#fff" opacity="0.4"/><circle cx="871" cy="74" r="1.2" fill="#fff" opacity="0.25"/><circle cx="1299" cy="90" r="1.2" fill="#fff" opacity="0.25"/><circle cx="1245" cy="227" r="0.8" fill="#fff" opacity="0.6"/><circle cx="249" cy="464" r="0.8" fill="#fff" opacity="0.6"/><circle cx="1132" cy="427" r="1.2" fill="#fff" opacity="0.4"/><circle cx="88" cy="539" r="1" fill="#fff" opacity="0.25"/><circle cx="330" cy="268" r="0.8" fill="#fff" opacity="0.4"/><circle cx="413" cy="319" r="1.2" fill="#fff" opacity="0.4"/><circle cx="593" cy="456" r="1" fill="#fff" opacity="0.6"/>
+<path d="M-40 880 C 420 820, 860 560, 1180 120" stroke="url(#trail)" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M-40 880 C 420 820, 860 560, 1180 120" stroke="#FFC72C" stroke-opacity=".12" stroke-width="26" fill="none" stroke-linecap="round"/>
+<circle cx="1180" cy="120" r="7" fill="#FFF6D6"/>
+<circle cx="1180" cy="120" r="22" fill="#FFC72C" opacity=".25"/>
+<path d="M0 820 L120 812 L160 790 L190 812 L360 806 L380 770 L392 770 L398 806 L560 812 L700 818 L900 824 L1100 830 L1440 836 L1440 900 L0 900Z" fill="url(#sea)"/>
+<path d="M0 846 L1440 846" stroke="#FFC72C" stroke-opacity=".08"/>
+</svg></div>
+  <div class="wrap">
+    <div>
+      <span class="badge"><span class="pulse"></span>Now taking on Brevard businesses for 2027</span>
+      <h1>Your next customer is already searching. <span class="hl">Make sure they pick you.</span></h1>
+      <p class="lead">Knight Growth builds custom websites that make Space Coast businesses look like the obvious choice, then turn that first impression into calls and booked jobs.</p>
+      <div class="ctas">
+        <a class="btn btn-y" href="contact.html">See my free sample homepage <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="work.html">See the work</a>
+      </div>
+      <div class="ticks"><span><i>✓</i>See your design before you invest</span><span><i>✓</i>No long-term contracts</span><span><i>✓</i>Locally owned in Melbourne</span></div>
+    </div>
+    <div class="devices">
+      <div class="laptop">
+        <div class="screen"><div class="scr" data-w="1280"><div class="slide on"><div class="roll"><iframe src="concepts/coastal-pro-wash/index.html?embed=1" loading="eager" tabindex="-1" aria-hidden="true" title="Coastal Pro Wash concept site"></iframe></div></div><div class="slide"><div class="roll"><iframe src="concepts/spacecoast-roofing/index.html?embed=1" loading="eager" tabindex="-1" aria-hidden="true" title="Spacecoast Roofing concept site"></iframe></div></div><div class="slide"><div class="roll"><iframe src="concepts/sunline-lawn-co/index.html?embed=1" loading="eager" tabindex="-1" aria-hidden="true" title="Sunline Lawn Co. concept site"></iframe></div></div><div class="slide"><div class="roll"><iframe src="concepts/brevard-air/index.html?embed=1" loading="eager" tabindex="-1" aria-hidden="true" title="Brevard Air concept site"></iframe></div></div><div class="lbar" aria-hidden="true"><i></i><i></i><i></i><span class="addr"><span class="lock"></span><span class="u">coastalprowash.com</span></span></div><div class="urlchip" aria-hidden="true"><span class="lock"></span><span class="n">Coastal Pro Wash</span></div></div></div>
+        <div class="base"></div>
+      </div>
+      <div class="phone"><div class="notch"></div><div class="scr" data-w="390"><div class="slide on"><div class="roll"><iframe src="concepts/brevard-air/index.html?embed=1" loading="eager" tabindex="-1" aria-hidden="true" title="Brevard Air concept site on a phone"></iframe></div></div><div class="slide"><div class="roll"><iframe src="concepts/sunline-lawn-co/index.html?embed=1" loading="eager" tabindex="-1" aria-hidden="true" title="Sunline Lawn Co. concept site on a phone"></iframe></div></div><div class="urlchip pchip" aria-hidden="true"><span class="lock"></span><span><span class="n">Brevard Air</span><span class="u">brevardair.com</span></span></div></div></div>
+      <a class="devcap" href="work.html">Live concept sites built by Knight Growth →</a>
+      <div class="toast t1" aria-hidden="true"><div class="ic" style="background:#FFF3CC"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6A00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></div><div><b>Incoming call</b><small>From your website</small></div></div>
+      <div class="toast t3" aria-hidden="true"><div class="ic" style="background:#E5F6EA"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E8E4A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div><div><b>New booking request</b><small>Thursday, 9:00 AM</small></div></div>
+      <div class="toast t2" aria-hidden="true"><div class="ic" style="background:#ECEFFF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3B4CCA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z"/></svg></div><div><b>Question answered at 11:42 PM</b><small>By your after-hours assistant</small></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="track"><span>Melbourne</span><span>Palm Bay</span><span>Viera</span><span>Rockledge</span><span>Cocoa</span><span>Cocoa Beach</span><span>Titusville</span><span>Satellite Beach</span><span>Indialantic</span><span>Merritt Island</span><span>Melbourne</span><span>Palm Bay</span><span>Viera</span><span>Rockledge</span><span>Cocoa</span><span>Cocoa Beach</span><span>Titusville</span><span>Satellite Beach</span><span>Indialantic</span><span>Merritt Island</span></div></div>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker">The real problem</span>
+      <h2 class="h2">You're great at what you do. <span class="u">Your website should prove it in seconds.</span></h2>
+      <p class="intro">Before anyone calls you, they look you up. What they find decides whether they call you or the next name on the list.</p>
+    </div>
+    <div class="grid3">
+      <div class="card rv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFC72C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div><h3>An outdated site quietly costs you jobs.</h3><p>Slow pages, broken layouts on phones and old photos make customers wonder whether your work is just as out of date.</p></div>
+      <div class="card rv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFC72C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div><h3>If they can't find you, they hire someone else.</h3><p>When "near me" searches turn up your competitors first, you lose work you never knew was out there.</p></div>
+      <div class="card rv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFC72C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></div><h3>The calls you miss don't call back.</h3><p>Customers search at night and on weekends. If nobody answers, they book whoever does.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark">
+  <div class="wrap">
+    <div class="head-row rv">
+      <div><span class="kicker">What you get</span><h2 class="h2">Not just a website. A customer-getting machine.</h2></div>
+      <a class="btn btn-y" href="services.html">All services <span class="arr">→</span></a>
+    </div>
+    <div class="grid3">
+      <div class="dcard rv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFC72C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Custom websites</h3><p>Designed from scratch around your business, built mobile-first and set up to turn visitors into calls.</p><a class="more" href="services.html#websites">Learn more →</a></div>
+      <div class="dcard rv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFC72C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div><h3>Get found locally</h3><p>Your services, your towns and your Google Business Profile working together so nearby customers find you.</p><a class="more" href="services.html#local">Learn more →</a></div>
+      <div class="dcard rv"><div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFC72C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Care plans</h3><p>Hosting, security and updates handled for you. New hours or a new offer? Just send a message.</p><a class="more" href="services.html#care">Learn more →</a></div>
+    </div>
+    <div class="dcard rv" style="margin-top:22px;display:flex;gap:26px;align-items:center;flex-wrap:wrap">
+      <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFC72C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10Z"/></svg></div>
+      <div style="flex:1;min-width:240px"><h3 style="margin:0 0 6px">After-hours assistant</h3><p>An optional assistant on your site that answers common questions and takes booking requests at night and on weekends.</p></div>
+      <a class="more" href="services.html#assistant">How it works →</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap split">
+    <div class="frame rv">
+      <div class="browser"><div class="bbar"><i></i><i></i><i></i><span>yourbusiness.com</span></div><div class="mini th-green">
+  <div class="mnav"><b>Sunline Lawn Co.</b><span>Plans &nbsp; Gallery &nbsp; Quote</span></div>
+  <div class="mhero"><div class="sun"></div><small>Viera · Rockledge · Suntree</small><h4>The best-looking yard on the block.</h4><span class="mb p">See our plans</span><span class="mb s">Call now</span></div>
+  <div class="mgrid"><div><b>Weekly mowing</b>Sharp edges, every time.</div><div><b>Landscaping</b>Beds, rock and sod.</div><div><b>Irrigation</b>Fixes and tune-ups.</div></div>
+  <div class="mrev"><span class="stars">★★★★★</span> Real reviews, front and center</div>
+  
+</div></div>
+    </div>
+    <div class="rv">
+      <span class="kicker">See it before you buy it</span>
+      <h2 class="h2">Your free sample homepage, built before you spend a dollar.</h2>
+      <p class="intro">After a quick 15-minute call, I design a real homepage for your business with your name, your services and your colors. If you love it, we build the rest. If not, you owe nothing.</p>
+      <ul class="checks"><li>Designed around your business, not a template</li><li>Ready to look at on your phone and computer</li><li>Zero cost and zero obligation</li></ul>
+      <div class="ctas"><a class="btn btn-ink" href="contact.html">Request my sample <span class="arr">→</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark">
+  <div class="wrap">
+    <div class="center rv"><span class="kicker">How it works</span><h2 class="h2">See it first. Decide after.</h2><p class="intro">Three simple steps, and you don't commit to anything until you love what you see.</p></div>
+    <div class="steps">
+      <div class="step rv"><h3>15-minute video call</h3><p>We talk about your business, your customers and what you want more of.</p><span class="tag">Free</span></div>
+      <div class="step rv"><h3>Your sample homepage</h3><p>I design a real homepage for your business so you can see exactly what you'd get.</p><span class="tag">Free</span></div>
+      <div class="step rv"><h3>Launch and grow</h3><p>Love it? I finish the full site, launch it and keep it running while you run your business.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="rv"><span class="kicker">Why Knight Growth</span><h2 class="h2">Built by a person, not a page builder.</h2></div>
+    <div class="cmp rv">
+      <div class="r h"><div></div><div>Do-it-yourself builders</div><div>Knight Growth</div></div>
+      <div class="r"><div>Who builds it</div><div class="no">You, on nights and weekends</div><div>Done for you</div></div>
+      <div class="r"><div>Design</div><div class="no">The same templates as everyone</div><div>Custom to your business</div></div>
+      <div class="r"><div>See it before you pay</div><div class="no">No</div><div>Free sample homepage</div></div>
+      <div class="r"><div>Updates and changes</div><div class="no">Your job</div><div>Handled with a care plan</div></div>
+      <div class="r"><div>Who you call</div><div class="no">A support ticket</div><div>Joshua, directly</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="offer rv">
+      <div>
+        <span class="kicker">Founding client offer</span>
+        <h2>Three founding spots for Brevard businesses.</h2>
+        <p>I'm taking on my first three Brevard partners at preferred founding-client pricing. You get a premium, custom site and my full attention. I get a showcase project I'm proud of.</p>
+        <div class="ctas"><a class="btn btn-ink" href="contact.html">Claim a founding spot <span class="arr">→</span></a></div>
+      </div>
+      <div class="seats">
+        <h3>Founding spots</h3>
+        <div class="seat-row"><div class="seat">Open</div><div class="seat">Open</div><div class="seat">Open</div></div>
+        <p>Pricing is tailored to each business. After your free call you'll get a clear proposal with no hidden fees and no long-term contract.</p>
+        <a class="btn btn-y" href="contact.html">Request a proposal</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="final">
+  <div class="wrap rv">
+    <span class="kicker">Your free sample is waiting</span>
+    <h2>Let's make your business the <span class="hl">obvious choice</span> in Brevard.</h2>
+    <p class="intro">Book a free 15-minute call and I'll design a sample homepage for your business. No cost, no pressure and no obligation.</p>
+    <div class="ctas">
+      <a class="btn btn-y" href="contact.html">Get my free sample <span class="arr">→</span></a>
+      <a class="btn btn-ghost" href="tel:+13212619184">Call 321-261-9184</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="fgrid4">
+      <div><a class="logo" href="index.html"><svg width="30" height="34" viewBox="0 0 30 34" fill="none" aria-hidden="true"><path d="M15 1 28 6v10c0 8.3-5.6 14.4-13 17C7.6 30.4 2 24.3 2 16V6L15 1Z" fill="#FFC72C"/><path d="M8 22l5-5 3 3 6-7" stroke="#0B0B0C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 13h4v4" stroke="#0B0B0C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Knight Growth</a><p>Custom websites that win customers for Brevard County businesses. Locally owned in Melbourne, Florida.</p></div>
+      <div><h4>Explore</h4><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+      <div><h4>Serving</h4><p>Melbourne · Palm Bay · Viera · Rockledge · Cocoa · Titusville · Merritt Island · the beaches</p></div>
+      <div><h4>Talk to Joshua</h4><a href="tel:+13212619184">321-261-9184</a><a href="mailto:joshua@knightgrowth.com">joshua@knightgrowth.com</a></div>
+    </div>
+    <div class="legal"><span>© <span id="yr">2026</span> Knight Growth · Melbourne, Florida</span><span>Built in Brevard, for Brevard.</span></div>
+  </div>
+</footer>
+<script src="site.js"></script>
 </body>
 </html>
