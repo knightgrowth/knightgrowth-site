@@ -469,3 +469,12 @@ details{border-color:var(--line)}
 .fx-par{will-change:transform}
 @media (max-width:700px){.fx-orb{width:340px;height:340px;margin-left:-170px}.fx-shoot{width:90px}}
 @media (prefers-reduced-motion:reduce){.fx-line{transform:none}.fx-trail{opacity:1}.fx-trail .tp{stroke-dashoffset:0}.fx-trail .tdot{opacity:1}.fx-embers,.fx-shoot{display:none}}
+
+/* privacy page and legal bar link */
+.legal a{display:inline;padding:0;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.prose{max-width:760px}
+.prose h2{font-size:clamp(24px,2.6vw,30px);margin:44px 0 12px}
+.prose h2:first-child{margin-top:0}
+.prose p,.prose li{font-size:17px;line-height:1.7;margin:0 0 14px}
+.prose ul{padding-left:22px;margin:0 0 14px}
+.prose a{color:inherit;text-decoration:underline;text-decoration-color:var(--y);text-underline-offset:3px;word-break:break-word}
