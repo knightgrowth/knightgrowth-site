@@ -2,13 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-NQ98GQ2NN7"></script>
+<!-- Google tag (gtag.js), skipped when this page is shown as a preview inside another Knight Growth page -->
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-NQ98GQ2NN7');
+  if (window.self === window.top) {
+    var gs = document.createElement('script');
+    gs.async = true;
+    gs.src = 'https://www.googletagmanager.com/gtag/js?id=G-NQ98GQ2NN7';
+    document.head.appendChild(gs);
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-NQ98GQ2NN7');
+  }
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Spacecoast Roofing | Concept website by Knight Growth</title>
