@@ -624,3 +624,4 @@ summary:after,.next li:before{background:var(--tile);color:#fff;box-shadow:0 6px
 .fx-shoot{background:linear-gradient(90deg,transparent,#E3A500)}
 .fx-embers i{box-shadow:0 0 6px 1px rgba(255,199,44,.5)}
 .dark .fx-orb{background:radial-gradient(circle,rgba(255,255,255,.7),transparent 65%)}
+.lbar .u,.urlchip .u{background:none;padding:0}
