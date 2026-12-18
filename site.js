@@ -72,6 +72,14 @@
     }
   };
   const fitAll = () => screens.forEach(fitScr);
+  // tap a device screen to open the sample site it is showing
+  screens.forEach(scr => {
+    scr.style.cursor = 'pointer'; scr.setAttribute('role', 'link'); scr.tabIndex = 0;
+    scr.setAttribute('aria-label', 'Open this sample site');
+    const go = () => { const on = scr.querySelector('.slide.on iframe') || scr.querySelector('iframe'); if (on) location.href = on.getAttribute('src').replace(/\?embed=1$/, ''); };
+    scr.addEventListener('click', go);
+    scr.addEventListener('keydown', e => { if (e.key === 'Enter') go(); });
+  });
   fitAll(); addEventListener('resize', fitAll); addEventListener('load', fitAll);
   if (screens.length && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const pos = screens.map(() => 0); let tick = 0;
