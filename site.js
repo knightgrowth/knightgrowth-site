@@ -102,16 +102,51 @@
     hxl.addEventListener('pointermove', e => { const r = hxl.getBoundingClientRect(); hxl.style.setProperty('--mx', (e.clientX - r.left) + 'px'); hxl.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
     hxl.addEventListener('pointerleave', () => { hxl.style.setProperty('--mx', '30%'); hxl.style.setProperty('--my', '40%'); });
   }
-  const fis = $$('.fi'), fbar = $('.fbar i');
+  // badge: rotate the trade name
+  const rws = $$('.rot .rw');
+  if (rws.length && !calm) {
+    let rk = 0;
+    setInterval(() => {
+      const prev = rws[rk]; rk = (rk + 1) % rws.length;
+      prev.classList.toggle('on', false); prev.classList.toggle('out', true);
+      setTimeout(() => prev.classList.toggle('out', false), 600);
+      rws[rk].classList.toggle('on', true);
+    }, 2200);
+  }
+  // keep the rotating word's box as wide as the word showing
+  const rot = $('.rot');
+  if (rot) {
+    const fit = () => { const on = $('.rot .rw.on'); if (on) rot.style.width = on.offsetWidth + 'px'; };
+    fit(); setInterval(fit, 200); addEventListener('resize', fit);
+  }
+  // example card: type a search, flag "You're #1", then the alert lands
+  const fis = $$('.fi'), fbar = $('.fbar i'), qt = $('.qt'), qbar = $('.qbar');
   if (fis.length) {
+    const qs = qt ? qt.dataset.q.split('|') : [];
     let fk = 0;
     const bar = () => { if (!fbar) return; fbar.classList.toggle('run', false); void fbar.offsetWidth; fbar.classList.toggle('run', true); };
-    const step = () => {
-      const prev = fis[fk]; fk = (fk + 1) % fis.length;
-      prev.classList.toggle('on', false); prev.classList.toggle('out', true); setTimeout(() => prev.classList.toggle('out', false), 520);
-      fis[fk].classList.toggle('on', true); bar();
+    const show = k => {
+      fis.forEach((f, i) => {
+        if (i === k) { f.classList.toggle('on', true); f.classList.toggle('out', false); }
+        else if (f.classList.contains('on')) { f.classList.toggle('on', false); f.classList.toggle('out', true); setTimeout(() => f.classList.toggle('out', false), 520); }
+      });
     };
-    if (!calm) { bar(); setInterval(step, 3400); }
+    if (calm || !qt) { if (qt) { qt.textContent = qs[0]; qbar.classList.toggle('hit', true); } }
+    else {
+      const cycle = () => {
+        const q = qs[fk % qs.length]; let n = 0;
+        qbar.classList.toggle('hit', false); qt.textContent = '';
+        const ty = setInterval(() => {
+          qt.textContent = q.slice(0, ++n);
+          if (n >= q.length) {
+            clearInterval(ty);
+            setTimeout(() => { qbar.classList.toggle('hit', true); show(fk); bar(); }, 350);
+            setTimeout(() => { fk = (fk + 1) % fis.length; cycle(); }, 350 + 3400);
+          }
+        }, 55);
+      };
+      fis[0].classList.toggle('on', false); cycle();
+    }
   }
   if (top) {
     const sp = () => { const h = document.documentElement.scrollHeight - innerHeight; top.style.setProperty('--sp', (h > 0 ? scrollY / h * 100 : 0) + '%'); };
