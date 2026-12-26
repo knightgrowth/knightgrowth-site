@@ -629,3 +629,41 @@ select option{background:#16161a}
 @media(min-width:1600px){.hx h1{font-size:88px;max-width:760px}.hx .lead{font-size:20px}}
 @media(max-width:1080px){.hx{padding:0;gap:0}.hxl{padding:60px 24px 40px}.hxr{margin:0 24px;border-radius:36px}}
 @media(max-width:720px){.hxl{padding:44px 18px 34px}.hxr{margin:0 14px;border-radius:30px}}
+
+/* hero left side: drifting gold dot grid, pointer spotlight, orbiting shield, live alert feed */
+.hxl{isolation:isolate}
+.hxdeco{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.hxdeco .dg{position:absolute;inset:-40px;background-image:radial-gradient(rgba(255,199,44,.24) 1.3px,transparent 1.6px);background-size:28px 28px;animation:dgd 40s linear infinite;-webkit-mask-image:radial-gradient(70% 70% at 30% 45%,#000 20%,transparent 75%);mask-image:radial-gradient(70% 70% at 30% 45%,#000 20%,transparent 75%)}
+@keyframes dgd{to{transform:translate(28px,28px)}}
+.hxdeco .spot{position:absolute;width:520px;height:520px;left:var(--mx,30%);top:var(--my,40%);transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(255,199,44,.16),transparent);transition:left .5s cubic-bezier(.2,.8,.2,1),top .5s cubic-bezier(.2,.8,.2,1)}
+.orbit{position:absolute;right:-60px;bottom:-40px;width:440px;height:440px;opacity:.9}
+.orbit .sh{position:absolute;inset:80px;width:auto;height:auto;opacity:.22;animation:bob 7s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.orbit .ring{position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(255,199,44,.22);animation:spin 38s linear infinite}
+.orbit .ring.r2{inset:46px;border-style:solid;border-color:rgba(255,199,44,.1);animation-duration:24s;animation-direction:reverse}
+.orbit .ring i{position:absolute;left:50%;top:-5px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--y);box-shadow:0 0 14px var(--y)}
+.orbit .ring.r2 i{width:7px;height:7px;top:-3.5px;margin-left:-3.5px;opacity:.8}
+.feed{margin-top:30px;max-width:420px;padding:14px 16px 0;border-radius:20px;background:rgba(20,20,22,.7);border:1px solid var(--line2);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow:hidden}
+.flbl{display:block;font:600 11px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+.fwin{position:relative;height:46px}
+.fi{position:absolute;inset:0;display:flex;align-items:center;gap:12px;opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
+.fi.on{opacity:1;transform:none}.fi.out{opacity:0;transform:translateY(-16px)}
+.fi i{flex:none;width:38px;height:38px;border-radius:12px;background:linear-gradient(160deg,var(--y2),var(--y));color:#141206;display:grid;place-items:center}.fi i svg{width:18px;height:18px}
+.fi b{display:block;font:700 15px/1.2 var(--body);color:#fff}.fi small{color:var(--mute);font-size:13px}
+.fbar{display:block;height:3px;margin:12px -16px 0;background:rgba(255,255,255,.06)}.fbar i{display:block;height:100%;width:0;background:var(--y)}
+.fbar i.run{animation:fbar 3.4s linear forwards}@keyframes fbar{to{width:100%}}
+/* thin gold reading bar under the header on every page */
+.top::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:var(--sp,0%);background:linear-gradient(90deg,var(--y3),var(--y))}
+@media(max-width:1080px){.orbit{width:320px;height:320px;right:-80px;bottom:-60px}.feed{max-width:none}}
+@media(max-width:720px){.orbit{width:240px;height:240px;right:-70px;bottom:auto;top:20px;opacity:.6}.orbit .sh{inset:44px}.feed{margin-top:24px}.fi b{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.fi{transition:none}}
+
+/* decoration spans the full width of the opening, so the outer left margin is never bare */
+.hx{isolation:isolate}
+.hx>.hxdeco{position:absolute;top:0;bottom:0;left:50%;right:auto;width:100vw;margin-left:-50vw;z-index:-1}
+.hx>.hxdeco .dg{background-image:radial-gradient(rgba(255,199,44,.3) 1.3px,transparent 1.7px);-webkit-mask-image:radial-gradient(55% 80% at 18% 50%,#000 25%,transparent 80%);mask-image:radial-gradient(55% 80% at 18% 50%,#000 25%,transparent 80%)}
+.hx>.hxdeco .orbit{left:-130px;right:auto;top:50%;bottom:auto;margin-top:-220px}
+.hx>.hxdeco .spot{left:var(--mx,22%)}
+@media(min-width:1700px){.hx>.hxdeco .orbit{left:calc(50vw - 680px - 360px);width:460px;height:460px}}
+@media(max-width:1080px){.hx>.hxdeco{bottom:auto;height:640px}.hx>.hxdeco .orbit{left:auto;right:-90px;top:30px;margin-top:0}}
+.hx>.hxdeco .orbit .sh{opacity:.34}

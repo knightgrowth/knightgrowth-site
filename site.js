@@ -96,6 +96,28 @@
     go(0); restart();
   }
 
+  // hero left: spotlight follows the pointer, alert feed cycles, header reading bar
+  const hxl = $('.hx');
+  if (hxl && !calm && matchMedia('(hover:hover)').matches) {
+    hxl.addEventListener('pointermove', e => { const r = hxl.getBoundingClientRect(); hxl.style.setProperty('--mx', (e.clientX - r.left) + 'px'); hxl.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
+    hxl.addEventListener('pointerleave', () => { hxl.style.setProperty('--mx', '30%'); hxl.style.setProperty('--my', '40%'); });
+  }
+  const fis = $$('.fi'), fbar = $('.fbar i');
+  if (fis.length) {
+    let fk = 0;
+    const bar = () => { if (!fbar) return; fbar.classList.toggle('run', false); void fbar.offsetWidth; fbar.classList.toggle('run', true); };
+    const step = () => {
+      const prev = fis[fk]; fk = (fk + 1) % fis.length;
+      prev.classList.toggle('on', false); prev.classList.toggle('out', true); setTimeout(() => prev.classList.toggle('out', false), 520);
+      fis[fk].classList.toggle('on', true); bar();
+    };
+    if (!calm) { bar(); setInterval(step, 3400); }
+  }
+  if (top) {
+    const sp = () => { const h = document.documentElement.scrollHeight - innerHeight; top.style.setProperty('--sp', (h > 0 ? scrollY / h * 100 : 0) + '%'); };
+    addEventListener('scroll', sp, { passive: true }); sp();
+  }
+
   // services accordion: one panel open at a time
   const aps = $$('.ap');
   aps.forEach(p => {
