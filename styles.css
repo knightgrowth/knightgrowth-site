@@ -621,3 +621,11 @@ select option{background:#16161a}
 .monog{isolation:isolate}.monog img{inset:14px;width:calc(100% - 28px);height:calc(100% - 28px);border-radius:24px;animation:none}
 .monog::before{inset:14px;border-radius:24px}.monog .seal{transform:none}.monog .loc{left:30px;bottom:30px}
 .ph::before{display:none}
+/* wide screens: keep the opening centered instead of leaving space on the left */
+.wrap{max-width:1360px}.bar{max-width:1360px}
+.hx{max-width:1360px;margin:0 auto;padding:0 24px;gap:28px}
+.hxl{padding:64px 20px 64px 0}
+.hxr{margin:22px 0;border-radius:40px}
+@media(min-width:1600px){.hx h1{font-size:88px;max-width:760px}.hx .lead{font-size:20px}}
+@media(max-width:1080px){.hx{padding:0;gap:0}.hxl{padding:60px 24px 40px}.hxr{margin:0 24px;border-radius:36px}}
+@media(max-width:720px){.hxl{padding:44px 18px 34px}.hxr{margin:0 14px;border-radius:30px}}
