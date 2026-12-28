@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beachside Automotive Repair · Indian Harbour Beach, FL</title>
+<meta name="description" content="Honest auto repair on Tomahawk Drive in Indian Harbour Beach. 4.9 stars from 90 Google reviews. Call (321) 773-7379.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Figtree:wght@400;500;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#0c2119;--pine2:#123026;--leaf:#1b4436;--line:rgba(243,236,216,.14);--y:#ffd23f;--y2:#ffbf1f;--cream:#f3ecd8;--paper:#ece3c9;--ink:#0a1712;--mute:rgba(243,236,216,.7);--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--pine);color:var(--cream);font:16px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+.slab{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;letter-spacing:.2px}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.kick{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--y)}
+.kick:before{content:"";width:26px;height:3px;background:var(--y);border-radius:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;border-radius:999px;font-weight:800;font-size:16px;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap;background:transparent}
+.btn.y{background:var(--y);color:var(--ink);box-shadow:0 10px 30px -10px rgba(255,210,63,.7)}
+.btn.y:hover{transform:translateY(-2px);box-shadow:0 16px 34px -10px rgba(255,210,63,.85)}
+.btn.ln{border:2px solid rgba(243,236,216,.35);color:var(--cream)}
+.btn.ln:hover{border-color:var(--y);color:var(--y)}
+.btn.dk{background:var(--pine);color:var(--cream)}
+.btn svg{width:18px;height:18px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+/* top */
+.top{position:sticky;top:0;z-index:40;background:rgba(12,33,25,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:26px;height:74px}
+.logo{display:flex;flex-direction:column;align-items:flex-start;text-decoration:none;line-height:1}
+.logo b{font-family:'Alfa Slab One';font-weight:400;font-size:25px;letter-spacing:1px;color:var(--cream)}
+.logo b span{color:var(--y)}
+.logo i{white-space:nowrap;font-style:normal;font-size:10.5px;font-weight:800;letter-spacing:.24em;background:var(--y);color:var(--ink);padding:3px 8px 2px;border-radius:4px;margin-top:5px;transform:rotate(-1.5deg)}
+.nav{display:flex;gap:24px;margin-left:auto}
+.nav a{text-decoration:none;font-weight:600;font-size:15px;color:var(--mute);transition:color .2s}
+.nav a:hover{color:var(--y)}
+.stat{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--mute);padding:8px 14px;border:1px solid var(--line);border-radius:999px}
+.dot{width:9px;height:9px;border-radius:50%;background:#ff6b5b;box-shadow:0 0 0 4px rgba(255,107,91,.15)}
+.dot.on{background:#45d483;box-shadow:0 0 0 4px rgba(69,212,131,.18);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(69,212,131,0)}}
+.top .btn{height:46px;padding:0 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;padding:70px 0 90px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-20% -10% auto auto;width:720px;height:720px;background:radial-gradient(circle,rgba(255,210,63,.16),transparent 62%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.hero h1{font-family:'Alfa Slab One';font-weight:400;font-size:clamp(46px,5.6vw,84px);line-height:1.02;margin:20px 0 24px}
+.hero h1 em{font-style:normal;color:var(--y);position:relative;display:inline-block}
+.hero h1 em svg{position:absolute;left:-2%;bottom:-14px;width:104%;height:22px;overflow:visible}
+.hero h1 em path{stroke:var(--y);stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.2s .6s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hero p.lead{font-size:19px;color:var(--mute);max-width:520px}
+.hero p.lead b{color:var(--cream)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.proof{display:flex;align-items:center;gap:18px;margin-top:38px;padding-top:26px;border-top:1px solid var(--line);flex-wrap:wrap}
+.proof .num{font-family:'Alfa Slab One';font-size:46px;line-height:1;color:var(--y)}
+.proof .st{color:var(--y);letter-spacing:2px;font-size:18px}
+.proof small{display:block;color:var(--mute);font-size:14px}
+.proof .q{flex:1;min-width:220px;font-size:15px;color:var(--mute);border-left:3px solid var(--y);padding-left:16px}
+.proof .q b{display:block;color:var(--cream);font-weight:600;font-size:16px}
+.art{position:relative;height:560px}
+.art .p1{position:absolute;right:0;top:20px;width:88%;border-radius:26px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);transform:rotate(2deg);border:6px solid var(--cream)}
+.art .p1 img{width:100%;height:390px;object-fit:cover;animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.08) translate(-2%,1%)}}
+.art .p2{position:absolute;left:0;bottom:10px;width:54%;background:var(--cream);padding:10px 10px 44px;border-radius:6px;transform:rotate(-5deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.7)}
+.art .p2 img{height:190px;width:100%;object-fit:cover;border-radius:3px}
+.art .p2 span{position:absolute;left:0;right:0;bottom:8px;text-align:center;color:var(--ink);font-family:Caveat;font-weight:700;font-size:24px}
+.tag{position:absolute;right:6%;bottom:44px;width:180px;transform-origin:50% -60px;animation:swing 4.5s ease-in-out infinite}
+@keyframes swing{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+.tag:before{content:"";position:absolute;left:50%;top:-60px;height:62px;border-left:2px dashed rgba(243,236,216,.55)}
+.tag div{background:var(--y);color:var(--ink);border-radius:14px 14px 14px 14px;padding:26px 18px 18px;position:relative;clip-path:polygon(22% 0,78% 0,100% 16%,100% 100%,0 100%,0 16%)}
+.tag div:before{content:"";position:absolute;left:50%;top:10px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--pine)}
+.tag b{display:block;font-family:'Alfa Slab One';font-size:48px;line-height:1}
+.tag small{display:block;font-weight:800;font-size:14px;line-height:1.3;margin-top:6px}
+
+/* marquee */
+.mqw{overflow:hidden;padding:24px 0;margin:-24px 0}
+.mq{background:var(--y);color:var(--ink);overflow:hidden;transform:rotate(-1.2deg);margin:0 -2vw;padding:16px 0;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.mq .tr{display:flex;gap:40px;width:max-content;animation:mq 34s linear infinite}
+.mq span{font-family:'Alfa Slab One';font-size:24px;white-space:nowrap;display:flex;align-items:center;gap:40px}
+.mq span:after{content:"✦";font-size:16px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{position:relative}
+.sec{padding:110px 0}
+.sec h2{font-family:'Alfa Slab One';font-weight:400;font-size:clamp(34px,4vw,56px);line-height:1.06;margin:14px 0 18px}
+.sec h2 em{font-style:normal;color:var(--y)}
+.sub{color:var(--mute);font-size:18px;max-width:600px}
+
+/* visit timeline */
+.how .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px;position:relative}
+.how .road{position:absolute;left:8%;right:8%;top:46px;height:4px;background:repeating-linear-gradient(90deg,var(--y) 0 26px,transparent 26px 46px);opacity:.55}
+.stp{position:relative;background:var(--pine2);border:1px solid var(--line);border-radius:var(--r);padding:28px 26px 26px;transition:transform .3s,border-color .3s}
+.stp:hover{transform:translateY(-6px);border-color:rgba(255,210,63,.5)}
+.stp .n{width:64px;height:64px;border-radius:50%;background:var(--y);color:var(--ink);display:grid;place-items:center;font-family:'Alfa Slab One';font-size:28px;margin-bottom:22px;position:relative;z-index:1;box-shadow:0 0 0 8px var(--pine)}
+.stp h3{font-size:22px;font-weight:800;margin-bottom:8px}
+.stp p{color:var(--mute)}
+.stp q{display:block;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-style:italic;color:var(--cream);quotes:"\201C" "\201D"}
+.stp q small{display:block;font-style:normal;color:var(--y);font-weight:700;font-size:13px;margin-top:6px}
+.call{margin-top:6px;background:var(--ink);border-radius:22px;padding:18px;border:1px solid var(--line);display:flex;align-items:center;gap:14px}
+.call .av{width:48px;height:48px;border-radius:50%;background:var(--y);color:var(--ink);display:grid;place-items:center;font-family:'Alfa Slab One';font-size:22px;flex:none;animation:ring 2.4s ease-in-out infinite}
+@keyframes ring{0%,100%{box-shadow:0 0 0 0 rgba(255,210,63,.5)}50%{box-shadow:0 0 0 12px rgba(255,210,63,0)}}
+.call b{display:block;font-size:15px}
+.call small{color:var(--mute);font-size:13px}
+.call .ph{margin-left:auto;width:40px;height:40px;border-radius:50%;background:#45d483;display:grid;place-items:center;flex:none;animation:wig 2.4s ease-in-out infinite}
+.call .ph svg{width:18px;height:18px;fill:#fff}
+@keyframes wig{0%,60%,100%{transform:rotate(0)}65%,75%{transform:rotate(-14deg)}70%,80%{transform:rotate(14deg)}}
+
+/* sitting check */
+.sit{background:var(--cream);color:var(--ink)}
+.sit:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(10,23,18,.07) 1px,transparent 1px);background-size:18px 18px;pointer-events:none}
+.sit .kick{color:#8a6a00}.sit .kick:before{background:#c9a000}
+.sit h2 em{color:var(--ink);background:linear-gradient(transparent 58%,var(--y) 58%)}
+.sit .sub{color:rgba(10,23,18,.72)}
+.sitg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;margin-top:46px;align-items:start;position:relative}
+.garage{background:var(--pine);border-radius:26px;padding:28px 28px 26px;color:var(--cream);box-shadow:0 40px 70px -40px rgba(10,23,18,.8)}
+.ghead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+.ghead small{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.ghead .big{font-family:'Alfa Slab One';font-size:44px;line-height:1;color:var(--y)}
+.ghead .days{text-align:right;font-weight:700;color:var(--mute);font-size:14px}
+.ghead .days b{display:block;line-height:1;font-family:'Alfa Slab One';font-weight:400;font-size:26px;color:var(--cream)}
+.scene{margin:18px 0 10px;border-radius:18px;background:linear-gradient(#173b2f,#0f2a21);overflow:hidden;position:relative}
+.scene svg{display:block;width:100%;height:auto}
+#dust,#haze{transition:opacity .6s}
+.leaf{transition:opacity .5s,transform .6s}
+#web{transition:opacity .6s}
+.tire{transition:all .6s}
+#carBody{transition:fill .6s}
+.range{margin-top:16px}
+.range input{width:100%;-webkit-appearance:none;appearance:none;height:10px;border-radius:10px;background:linear-gradient(90deg,var(--y) var(--p,0%),rgba(243,236,216,.18) var(--p,0%));outline:none}
+.range input::-webkit-slider-thumb{-webkit-appearance:none;width:32px;height:32px;border-radius:50%;background:var(--y);border:5px solid var(--pine);box-shadow:0 0 0 2px var(--y),0 6px 16px rgba(0,0,0,.5);cursor:grab}
+.range input::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:var(--y);border:5px solid var(--pine);box-shadow:0 0 0 2px var(--y);cursor:grab}
+.ticks{display:flex;justify-content:space-between;margin-top:10px;font-size:12px;font-weight:700;color:var(--mute)}
+.ticks span{cursor:pointer;transition:color .2s}
+.ticks span.on{color:var(--y)}
+.story{margin-top:18px;background:rgba(255,210,63,.1);border:1px solid rgba(255,210,63,.35);border-radius:14px;padding:14px 16px;font-size:15px;display:none}
+.story.on{display:block;animation:pop .5s ease}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.story b{color:var(--y)}
+.list{background:#fff;border-radius:26px;padding:28px;box-shadow:0 30px 60px -40px rgba(10,23,18,.5);border:1px solid rgba(10,23,18,.08)}
+.list h3{font-size:20px;font-weight:800;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.list h3 span{font-family:'Alfa Slab One';font-weight:400;background:var(--y);border-radius:999px;padding:2px 14px;font-size:20px}
+.list p.note{font-size:14px;color:rgba(10,23,18,.6);margin:4px 0 16px}
+.ck{list-style:none;display:grid;gap:8px}
+.ck li{display:flex;gap:12px;align-items:flex-start;padding:11px 12px;border-radius:12px;background:#f6f2e6;opacity:.38;transition:opacity .4s,background .4s,transform .4s}
+.ck li.on{opacity:1;background:#fff6d3;transform:translateX(4px)}
+.ck li i{width:24px;height:24px;border-radius:7px;border:2px solid rgba(10,23,18,.3);flex:none;display:grid;place-items:center;margin-top:1px;font-style:normal;transition:all .3s}
+.ck li.on i{background:var(--ink);border-color:var(--ink);color:var(--y)}
+.ck li.on i:after{content:"✓";font-weight:900;font-size:14px}
+.ck b{display:block;font-size:15.5px}
+.ck small{display:block;color:rgba(10,23,18,.65);font-size:13.5px;line-height:1.45}
+.list .btn{width:100%;margin-top:18px}
+.fine2{font-size:12.5px;color:rgba(10,23,18,.55);margin-top:10px;text-align:center}
+
+/* services */
+.svcs{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.svcs .side{position:sticky;top:110px}
+.svcs .side .ph{margin-top:30px;border-radius:22px;overflow:hidden;border:1px solid var(--line);position:relative}
+.svcs .side .ph img{width:100%;height:280px;object-fit:cover}
+.svcs .side .ph span{position:absolute;left:14px;bottom:14px;background:var(--y);color:var(--ink);font-weight:800;font-size:13px;padding:6px 12px;border-radius:999px}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:56px 1fr auto;gap:20px;align-items:center;width:100%;text-align:left;padding:26px 10px;border-bottom:1px solid var(--line);position:relative;overflow:hidden;transition:color .3s}
+.row:before{content:"";position:absolute;inset:0;background:var(--y);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.7,0,.2,1);z-index:0}
+.row>*{position:relative;z-index:1}
+.row .ix{font-family:'Alfa Slab One';font-size:22px;color:var(--y);transition:color .3s}
+.row b{display:block;font-size:22px;font-weight:800}
+.row small{display:block;color:var(--mute);font-size:15px;transition:color .3s}
+.row q{display:block;font-size:14px;font-style:italic;color:rgba(243,236,216,.85);margin-top:6px;transition:color .3s}
+.row .ar{width:46px;height:46px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;transition:all .3s}
+.row .ar svg{width:18px;height:18px}
+.row:hover,.row:focus-visible{color:var(--ink);outline:none}
+.row:hover:before,.row:focus-visible:before{transform:scaleX(1)}
+.row:hover .ix,.row:hover small,.row:hover q,.row:focus-visible .ix,.row:focus-visible small,.row:focus-visible q{color:var(--ink)}
+.row:hover .ar,.row:focus-visible .ar{background:var(--ink);color:var(--y);border-color:var(--ink);transform:rotate(-45deg)}
+
+/* reviews */
+.revs{background:var(--pine2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rhead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.word{display:flex;align-items:center;gap:18px}
+.word .w{font-family:'Alfa Slab One';font-size:clamp(54px,7vw,96px);line-height:.9;color:var(--y)}
+.word small{font-weight:700;color:var(--mute);font-size:15px;line-height:1.35}
+.word small b{display:block;color:var(--cream);font-size:22px}
+.filt{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.filt button{padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);font-weight:700;font-size:14.5px;transition:all .2s}
+.filt button[aria-pressed=true]{background:var(--y);color:var(--ink);border-color:var(--y)}
+.wall{columns:3;column-gap:22px;margin-top:30px}
+.card{break-inside:avoid;background:var(--pine);border:1px solid var(--line);border-radius:var(--r);padding:24px;margin-bottom:22px;transition:opacity .35s,transform .35s}
+.card.off{display:none}
+.card .s{color:var(--y);letter-spacing:2px;font-size:14px}
+.card p{margin:10px 0 16px;font-size:16.5px}
+.card mark{background:linear-gradient(transparent 55%,rgba(255,210,63,.55) 55%);color:inherit;padding:0 2px}
+.card .who{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--mute)}
+.card .who i{width:34px;height:34px;border-radius:50%;background:var(--leaf);display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--y)}
+.card .who b{color:var(--cream);display:block;font-size:15px}
+.card.big{background:var(--y);color:var(--ink);border-color:var(--y)}
+.card.big .s{color:var(--ink)}
+.card.big p{font-family:'Alfa Slab One';font-size:23px;line-height:1.25}
+.card.big mark{background:linear-gradient(transparent 55%,rgba(12,33,25,.18) 55%)}
+.card.big .who,.card.big .who b{color:var(--ink)}
+.card.big .who i{background:var(--ink)}
+
+/* visit */
+.visit .vg{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:46px}
+.vcard{background:var(--pine2);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.vcard .in{padding:30px}
+.hrs div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed var(--line);font-weight:600}
+.hrs div span:last-child{color:var(--mute)}
+.hrs div.now{color:var(--y)}
+.hrs div.now span:last-child{color:var(--y)}
+.addr{display:flex;gap:14px;margin-top:22px;align-items:flex-start}
+.addr svg{width:24px;height:24px;flex:none;color:var(--y);margin-top:2px}
+.addr b{display:block;font-size:18px}
+.addr small{color:var(--mute)}
+.tip{margin-top:20px;background:rgba(255,210,63,.1);border-left:4px solid var(--y);padding:14px 16px;border-radius:0 12px 12px 0;font-size:15px;color:var(--mute)}
+.tip b{color:var(--cream)}
+.map{position:relative;background:#e9e2cb}
+.map svg{display:block;width:100%;height:auto}
+.vcard .ph2{height:220px;overflow:hidden}
+.vcard .ph2 img{width:100%;height:100%;object-fit:cover}
+
+footer{padding:50px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer .logo b{font-size:20px}
+.mbar{display:none}
+.more{display:none;width:100%;margin-top:4px}
+
+/* modal */
+.ov{position:fixed;inset:0;background:rgba(5,14,10,.72);backdrop-filter:blur(6px);z-index:80;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+.ov.on{opacity:1;pointer-events:auto}
+.sheet{width:min(560px,100%);max-height:92vh;overflow:auto;background:var(--cream);color:var(--ink);border-radius:26px;transform:translateY(30px) scale(.98);transition:transform .35s cubic-bezier(.2,.8,.2,1);box-shadow:0 40px 90px -30px rgba(0,0,0,.8)}
+.ov.on .sheet{transform:none}
+.sh{background:var(--pine);color:var(--cream);padding:24px 26px 22px;position:relative}
+.sh .kick{font-size:12px}
+.sh h3{font-family:'Alfa Slab One';font-weight:400;font-size:28px;margin:8px 0 14px}
+.x{position:absolute;right:16px;top:14px;width:40px;height:40px;border-radius:50%;font-size:26px;line-height:1;color:var(--cream);background:rgba(243,236,216,.1)}
+.pr{display:flex;gap:6px}
+.pr i{flex:1;height:5px;border-radius:5px;background:rgba(243,236,216,.18);transition:background .3s}
+.pr i.on{background:var(--y)}
+.sb{padding:24px 26px 26px}
+.sb h4{font-size:15px;font-weight:800;margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip,.day,.slot{border:1.5px solid rgba(10,23,18,.18);border-radius:999px;padding:10px 16px;font-weight:700;font-size:14.5px;background:#fff;transition:all .2s}
+.chip[aria-pressed=true],.day[aria-pressed=true],.slot[aria-pressed=true]{background:var(--ink);color:var(--y);border-color:var(--ink)}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:18px}
+.day{border-radius:14px;padding:10px 6px;display:flex;flex-direction:column;align-items:center}
+.day small{font-size:12px;font-weight:700;opacity:.7}
+.day b{font-size:20px}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slot{border-radius:14px;padding:12px 6px;display:flex;flex-direction:column;align-items:center;font-size:14px}
+.slot small{font-weight:600;opacity:.7}
+.fld{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.fld label{font-weight:700;font-size:14px}
+.fld input,.fld textarea{border:1.5px solid rgba(10,23,18,.2);border-radius:12px;padding:13px 14px;font:inherit;background:#fff;color:var(--ink)}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(255,210,63,.55)}
+.sum{background:#fff;border-radius:14px;padding:6px 16px;margin-bottom:16px}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed rgba(10,23,18,.15);font-size:14.5px}
+.sum div:last-child{border:0}
+.sum span{color:rgba(10,23,18,.6);white-space:nowrap}
+.sum b{text-align:right}
+.err{color:#b3261e;font-weight:700;font-size:14px;min-height:20px;margin-top:6px}
+.nav2{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.back{font-weight:800;color:rgba(10,23,18,.65);padding:10px 4px}
+.ok{padding:44px 30px 36px;text-align:center}
+.ok .big{width:76px;height:76px;margin:0 auto 18px;border-radius:50%;background:var(--y);display:grid;place-items:center;font-size:36px;font-weight:900;animation:pop .5s ease}
+.ok h3{font-family:'Alfa Slab One';font-weight:400;font-size:30px}
+.ok p{margin-top:10px;color:rgba(10,23,18,.75)}
+.ok .fine{font-size:13.5px;color:rgba(10,23,18,.55)}
+.ok .btn{margin-top:22px}
+
+@media (max-width:1020px){
+ .nav{display:none}
+ .hero .wrap,.sitg,.svcs,.visit .vg{grid-template-columns:1fr}
+ .art{height:500px;max-width:620px;width:100%;margin:0 auto}
+ .svcs .side{position:static}
+ .wall{columns:2}
+}
+@media (max-width:700px){
+ .top .wrap{height:64px;gap:12px}
+ .top .btn{display:none}
+ .stat{margin-left:auto;font-size:12.5px;padding:7px 11px}
+ .logo b{font-size:21px}
+ .logo i{font-size:9px;letter-spacing:.18em}
+ .wall:not(.all) .card.mx{display:none}
+ .wall:not(.all)+.more{display:flex}
+ .hero{padding:40px 0 60px}
+ .hero h1{font-size:44px}
+ .hero p.lead{font-size:17px}
+ .cta .btn{flex:1}
+ .art{height:400px}
+ .art .p1 img{height:270px}
+ .art .p2 img{height:130px}
+ .art .p2{width:58%}
+ .tag{width:140px;bottom:20px}
+ .tag b{font-size:38px}
+ .tag small{font-size:12.5px}
+ .mq span{font-size:19px}
+ .sec{padding:76px 0}
+ .how .grid{grid-template-columns:1fr}
+ .how .road{left:31px;right:auto;top:30px;bottom:30px;width:4px;height:auto;background:repeating-linear-gradient(180deg,var(--y) 0 22px,transparent 22px 38px)}
+ .garage,.list{padding:20px}
+ .ghead .big{font-size:32px;white-space:nowrap}
+ .ticks span:nth-child(even){visibility:hidden}
+ .row{grid-template-columns:40px 1fr;gap:14px;padding:22px 6px}
+ .row .ar{display:none}
+ .row b{font-size:19px}
+ .wall{columns:1}
+ .vcard .in{padding:22px}
+ footer{padding-bottom:110px}
+ .mbar{display:flex;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;padding:10px;background:rgba(12,33,25,.94);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:20px;box-shadow:0 20px 40px -10px rgba(0,0,0,.6)}
+ .mbar .btn{flex:1;height:50px;padding:0 10px;font-size:15px}
+ .days{grid-template-columns:repeat(4,1fr)}
+}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 em path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="Beachside Automotive Repair"><b>BEACH<span>SIDE</span></b><i>AUTOMOTIVE REPAIR</i></a>
+  <nav class="nav"><a href="#how">How a visit goes</a><a href="#sitting">Car been sitting?</a><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <div class="stat"><span class="dot" id="odot"></span><span id="otxt">Checking hours…</span></div>
+  <button class="btn y" data-book>Book a visit</button>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <span class="kick rv">Indian Harbour Beach · Tomahawk Drive</span>
+   <h1 class="rv d1">The <em>honest<svg viewBox="0 0 300 22" preserveAspectRatio="none"><path d="M4 14 C 60 4, 140 4, 200 10 S 280 18, 296 8"/></svg></em> garage on the beachside.</h1>
+   <p class="lead rv d2">Brakes, A/C, hoses and everyday repairs for the families of Indian Harbour Beach. <b>Neighbors say you hear the cost before any work starts</b>, and the job often gets done the same day.</p>
+   <div class="cta rv d3">
+    <button class="btn y" data-book>Book a visit</button>
+    <a class="btn ln" href="tel:+13217737379"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>(321) 773-7379</a>
+   </div>
+   <div class="proof rv d3">
+    <div><div class="num">4.9</div></div>
+    <div><div class="st">★★★★★</div><small>90 Google reviews</small></div>
+    <div class="q"><b>“They squeezed me in with less than 12 hour notice.”</b>John K., Google review</div>
+   </div>
+  </div>
+  <div class="art rv d2">
+   <div class="p1"><img src="img/palms.jpg" alt="Beachside Automotive's painted sign behind two palm trees"></div>
+   <div class="p2"><img src="img/shop.jpg" alt="The four service bays and office door at Beachside Automotive"><span>108 Tomahawk Dr</span></div>
+   <div class="tag" aria-label="7 reviews use the word honest"><div><b>7</b><small>Google reviews use the word “honest”</small></div></div>
+  </div>
+ </div>
+</section>
+
+<div class="mqw"><div class="mq" aria-hidden="true"><div class="tr" id="mq"></div></div></div>
+
+<section class="sec how" id="how">
+ <div class="wrap">
+  <span class="kick rv">How a visit goes</span>
+  <h2 class="rv">Three steps, and <em>one phone call</em> you'll like.</h2>
+  <p class="sub rv">Told in the words of the people who've been through it.</p>
+  <div class="grid">
+   <div class="road" aria-hidden="true"></div>
+   <div class="stp rv">
+    <div class="n">1</div>
+    <h3>Book ahead, drop it off</h3>
+    <p>Pick a weekday and a drop-off time. The bays stay busy, so a little notice helps.</p>
+    <q>They fit my service in a timely manner even though they were busy.<small>From Google reviews</small></q>
+   </div>
+   <div class="stp rv d1">
+    <div class="n">2</div>
+    <h3>Dan calls with the price</h3>
+    <div class="call" aria-hidden="true"><div class="av">B</div><div><b>Beachside Automotive</b><small>Incoming call · about your car</small></div><div class="ph"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></div></div>
+    <q>He called me within an hour to give me an estimate.<small>B S, Google review</small></q>
+   </div>
+   <div class="stp rv d2">
+    <div class="n">3</div>
+    <h3>Back on the road</h3>
+    <p>You say yes before any wrench turns. Then the work gets done.</p>
+    <q>Had the work done the same day. I expected the repair to cost hundreds more than it actually did.<small>B S, Google review</small></q>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec sit" id="sitting">
+ <div class="wrap">
+  <span class="kick rv">Back for the season?</span>
+  <h2 class="rv">How long has your car been <em>sitting?</em></h2>
+  <p class="sub rv">Cars on the beachside sit through summers away, deployments and long trips. Slide to see what is usually worth checking before you drive.</p>
+  <div class="sitg">
+   <div class="garage rv">
+    <div class="ghead"><div><small>Parked for</small><div class="big" id="sLabel">2 weeks</div></div><div class="days"><b id="sDays">14</b>days</div></div>
+    <div class="scene" aria-hidden="true">
+     <svg viewBox="0 0 600 270">
+      <defs>
+       <pattern id="dp" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#d9cfae"/><circle cx="6.5" cy="6" r="1" fill="#bfb38f"/></pattern>
+       <clipPath id="carClip"><path d="M70 186 C70 160 92 150 130 146 L190 140 C214 112 250 92 300 90 L372 90 C410 92 438 114 462 140 L506 146 C530 150 540 166 540 186 L540 196 L70 196Z"/></clipPath>
+      </defs>
+      <g opacity=".5"><rect x="40" y="18" width="520" height="210" rx="6" fill="#1d4537"/>
+       <g stroke="#0f2a21" stroke-width="3"><line x1="40" y1="44" x2="560" y2="44"/><line x1="40" y1="70" x2="560" y2="70"/><line x1="40" y1="96" x2="560" y2="96"/><line x1="40" y1="122" x2="560" y2="122"/><line x1="40" y1="148" x2="560" y2="148"/><line x1="40" y1="174" x2="560" y2="174"/><line x1="40" y1="200" x2="560" y2="200"/><line x1="40" y1="226" x2="560" y2="226"/></g></g>
+      <rect x="0" y="228" width="600" height="42" fill="#0b2019"/>
+      <rect x="0" y="226" width="600" height="3" fill="#ffd23f" opacity=".45"/>
+      <g><line x1="300" y1="0" x2="300" y2="10" stroke="#f3ecd8" stroke-width="2" opacity=".5"/><path d="M286 10 h28 l-6 10 h-16z" fill="#f3ecd8" opacity=".8"/><ellipse cx="300" cy="24" rx="60" ry="14" fill="#ffd23f" opacity=".12"/></g>
+      <g id="carArt" transform="translate(0,-2)">
+       <path id="carBody" d="M70 186 C70 160 92 150 130 146 L190 140 C214 112 250 92 300 90 L372 90 C410 92 438 114 462 140 L506 146 C530 150 540 166 540 186 L540 196 L70 196Z" fill="#c8453a"/>
+       <path d="M206 140 C226 118 254 104 296 102 L322 102 L322 140Z" fill="#9fc6d4" opacity=".85"/>
+       <path d="M334 102 L370 102 C402 104 426 120 444 140 L334 140Z" fill="#9fc6d4" opacity=".85"/>
+       <rect x="80" y="166" width="22" height="9" rx="3" fill="#ffe9a8"/>
+       <rect x="514" y="164" width="18" height="10" rx="3" fill="#ff8a7a"/>
+       <line x1="300" y1="146" x2="300" y2="190" stroke="rgba(0,0,0,.25)" stroke-width="2"/>
+       <rect x="250" y="156" width="20" height="4" rx="2" fill="rgba(0,0,0,.35)"/><rect x="350" y="156" width="20" height="4" rx="2" fill="rgba(0,0,0,.35)"/>
+       <rect x="0" y="0" width="600" height="270" fill="#b8ab86" clip-path="url(#carClip)" id="haze" opacity="0"/><rect x="0" y="0" width="600" height="270" fill="url(#dp)" clip-path="url(#carClip)" id="dust" opacity="0"/>
+       <g id="leaves">
+        <path class="leaf" d="M250 92 q18 -14 40 -4 q-20 8 -40 4z" fill="#6f8f3a" opacity="0"/>
+        <path class="leaf" d="M392 96 q20 -10 36 4 q-22 2 -36 -4z" fill="#8aa245" opacity="0"/>
+        <path class="leaf" d="M140 144 q14 -12 34 -6 q-16 8 -34 6z" fill="#a08a3a" opacity="0"/>
+        <path class="leaf" d="M470 142 q16 -12 32 -2 q-18 6 -32 2z" fill="#6f8f3a" opacity="0"/>
+        <path class="leaf" d="M320 88 q12 -16 30 -10 q-14 10 -30 10z" fill="#a08a3a" opacity="0"/>
+       </g>
+       <g id="web" opacity="0" stroke="#f3ecd8" stroke-width="1" fill="none" opacity=".0"><path d="M448 140 l26 -18 M448 140 l30 -2 M448 140 l14 -26"/><path d="M458 133 q6 -2 8 -8 M464 136 q8 -1 12 -6 M455 128 q2 -6 1 -10"/></g>
+      </g>
+      <g class="tire" id="t1"><ellipse cx="168" cy="196" rx="34" ry="34" fill="#141414"/><circle cx="168" cy="196" r="15" fill="#7b7b7b"/><circle cx="168" cy="196" r="5" fill="#2a2a2a"/></g>
+      <g class="tire" id="t2"><ellipse cx="444" cy="196" rx="34" ry="34" fill="#141414"/><circle cx="444" cy="196" r="15" fill="#7b7b7b"/><circle cx="444" cy="196" r="5" fill="#2a2a2a"/></g>
+           </svg>
+    </div>
+    <div class="range"><input type="range" id="sit" min="0" max="6" step="1" value="0" aria-label="How long the car has been parked"></div>
+    <div class="ticks" id="ticks"></div>
+    <div class="story" id="story">One Google reviewer left a truck parked for <b>4 years</b>. Every brake had locked up, so it came in on a tow. <b>“They had it a few hours and called me”</b>, with the costs before any work.</div>
+   </div>
+   <div class="list rv d1">
+    <h3>Worth checking <span id="sCount">1</span></h3>
+    <p class="note">General guide for a car that has sat this long. The shop confirms what yours needs.</p>
+    <ul class="ck" id="ck"></ul>
+    <button class="btn dk" id="sBook">Book a wake-up check</button>
+    <p class="fine2">Brings what you picked into the booking form.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="services">
+ <div class="wrap svcs">
+  <div class="side">
+   <span class="kick rv">What neighbors bring in</span>
+   <h2 class="rv">Everyday repairs, <em>fair prices.</em></h2>
+   <p class="sub rv">Tap a service to start a booking with it filled in.</p>
+   <div class="ph rv"><img src="img/sign.jpg" alt="Close-up of the painted Beachside Automotive sign"><span>“Not after the money!”</span></div>
+  </div>
+  <div class="rows">
+   <button class="row rv" data-book="Brakes and rotors"><span class="ix">01</span><span><b>Brakes &amp; rotors</b><small>Pads, rotors, squeals, and brakes that have seized up</small><q>“My repaired breaks were never better.”</q></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+   <button class="row rv" data-book="A/C repair"><span class="ix">02</span><span><b>A/C &amp; hoses</b><small>Cars, trucks, even antique cars</small><q>“They repaired my A/C hose on my ac system on my Antique car.”</q></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+   <button class="row rv" data-book="Checkup before a trip"><span class="ix">03</span><span><b>Checkups before a move or a trip</b><small>A once-over so the car is ready for the road</small><q>“Needed our daughter's car serviced and checked out before she moves.”</q></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+   <button class="row rv" data-book="Truck repair"><span class="ix">04</span><span><b>Trucks</b><small>Brakes, A/C and the rest on pickups</small><q>“Fixed the a/c on my truck on a Friday.”</q></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+   <button class="row rv" data-book="Small fix"><span class="ix">05</span><span><b>Quick small fixes</b><small>Leaky hoses, washer fluid, the little things</small><q>“TJ helped me right away with my wiper fluid.”</q></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+   <button class="row rv" data-book="General repair"><span class="ix">06</span><span><b>General repair</b><small>Not sure what it is? Describe it and get a call back</small><q>“Been there for multiple issues, always pleased.”</q></span><span class="ar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+  </div>
+ </div>
+</section>
+
+<section class="sec revs" id="reviews">
+ <div class="wrap">
+  <div class="rhead">
+   <div><span class="kick rv">Google reviews</span><h2 class="rv">The word that <em>keeps coming up.</em></h2></div>
+   <div class="word rv"><span class="w">honest</span><small><b>7 reviews</b>out of 90, with 85 at five stars</small></div>
+  </div>
+  <div class="filt rv" id="filt">
+   <button aria-pressed="true" data-f="all">All</button>
+   <button aria-pressed="false" data-f="honest">Honest</button>
+   <button aria-pressed="false" data-f="price">Fair price</button>
+   <button aria-pressed="false" data-f="fast">Fast</button>
+   <button aria-pressed="false" data-f="talk">Keeps you posted</button>
+  </div>
+  <div class="wall" id="wall">
+   <div class="card big" data-t="honest price"><div class="s">★★★★★</div><p>Great shop! Very friendly and not after the money! They are great mechanics and do not charge an arm and a leg. They know what they are doing and they are very <mark>honest</mark>.</p><div class="who"><i>C</i><div><b>Cathy V.</b>Google review</div></div></div>
+   <div class="card" data-t="fast price"><div class="s">★★★★★</div><p>Dan and team are great! Needed our daughter's car serviced and checked out before she moves and they squeezed me in with less than 12 hour notice. Pricing always fair and customer service outstanding!</p><div class="who"><i>J</i><div><b>John K.</b>Google review</div></div></div>
+   <div class="card" data-t="honest talk fast price"><div class="s">★★★★★</div><p>Friendly, <mark>honest</mark>, and great communication! He called me within an hour to give me an estimate and had the work done the same day. I expected the repair to cost hundreds more than it actually did.</p><div class="who"><i>B</i><div><b>B S</b>Local Guide</div></div></div>
+   <div class="card" data-t="talk fast"><div class="s">★★★★★</div><p>They were really great with keeping in touch and advising me what the costs were before doing any work. My repaired breaks were never better.</p><div class="who"><i>A</i><div><b>arode2981</b>Local Guide</div></div></div>
+   <div class="card" data-t="honest"><div class="s">★★★★★</div><p>Entire family uses Beachside Automotive. <mark>Honest</mark>, fair business practices. Grateful to have such a professional service provider!</p><div class="who"><i>V</i><div><b>Victoria G.</b>Google review</div></div></div>
+   <div class="card" data-t="honest price"><div class="s">★★★★★</div><p><mark>Honest</mark>, reasonable, and professional in everyway. Had front brakes and rotors done.</p><div class="who"><i>B</i><div><b>Bonnie A.</b>Local Guide</div></div></div>
+   <div class="card" data-t="talk price fast"><div class="s">★★★★★</div><p>Great shop. Dan's an excellent communicator and fixed the a/c on my truck on a Friday. Good price and affordable fix.</p><div class="who"><i>B</i><div><b>Brad M.</b>Local Guide</div></div></div>
+   <div class="card" data-t="honest"><div class="s">★★★★★</div><p>Great garage. <mark>Honest</mark> and fair. Been there for multiple issues, always pleased. Would highly recommend.</p><div class="who"><i>C</i><div><b>Charleen I.</b>Local Guide</div></div></div>
+   <div class="card" data-t="price"><div class="s">★★★★★</div><p>They repaired my A/C hose on my ac system on my Antique car. Great Job, good prices. Thank you.</p><div class="who"><i>C</i><div><b>Craig F.</b>Local Guide</div></div></div>
+   <div class="card" data-t="fast"><div class="s">★★★★★</div><p>Very nice young man TJ. He helped me right away with my wiper fluid that didn't want come out, bad hose! Thank you!</p><div class="who"><i>N</i><div><b>Norma R.</b>Google review</div></div></div>
+  </div>
+  <button class="btn ln more" id="more">Show all 10 reviews</button>
+ </div>
+</section>
+
+<section class="sec visit" id="visit">
+ <div class="wrap">
+  <span class="kick rv">Come by</span>
+  <h2 class="rv">Just off <em>South Patrick Drive.</em></h2>
+  <div class="vg">
+   <div class="vcard rv">
+    <div class="ph2"><img src="img/shop.jpg" alt="Front of Beachside Automotive Repair"></div>
+    <div class="in">
+     <div class="hrs" id="hrs"></div>
+     <div class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><div><b>108 Tomahawk Dr</b><small>Indian Harbour Beach, FL 32937</small></div></div>
+     <div class="tip"><b>Booking ahead helps.</b> One regular says it can take a little while to get on the schedule, and that it's worth it.</div>
+     <div class="cta"><button class="btn y" data-book>Book a visit</button><a class="btn ln" href="https://www.google.com/maps/search/?api=1&query=Beachside+Automotive+Repair+108+Tomahawk+Dr+Indian+Harbour+Beach+FL">Directions</a></div>
+    </div>
+   </div>
+   <div class="vcard map rv d1">
+    <svg viewBox="0 0 600 640" role="img" aria-label="Map showing Beachside Automotive on Tomahawk Drive, just east of South Patrick Drive">
+     <rect width="600" height="640" fill="#e9e2cb"/>
+     <path d="M0 0 H70 C60 160 90 300 60 640 H0Z" fill="#9ccbd6"/>
+     <path d="M88 0 H120 C112 160 140 320 110 640 H82 C108 330 84 160 88 0Z" fill="#b5dbe3" opacity=".7"/>
+     <g fill="#ddd4b8"><rect x="300" y="60" width="120" height="90" rx="8"/><rect x="450" y="60" width="110" height="90" rx="8"/><rect x="420" y="400" width="140" height="160" rx="8"/><rect x="180" y="470" width="110" height="110" rx="8"/></g>
+     <path d="M440 430 h110 v100 h-110z" fill="#c9dcb8"/>
+     <g stroke="#fff" stroke-linecap="round" fill="none">
+      <path d="M130 0 L330 640" stroke-width="26"/>
+      <path d="M0 40 H600" stroke-width="14"/>
+      <path d="M233 330 H600" stroke-width="14"/>
+      <path d="M0 380 H220" stroke-width="10"/>
+      <path d="M520 0 V640" stroke-width="10"/>
+     </g>
+     <path d="M130 0 L330 640" stroke="#ffd23f" stroke-width="3" stroke-dasharray="16 12" fill="none"/>
+     <g font-family="Figtree,sans-serif" font-weight="800" fill="#0c2119">
+      <text x="248" y="250" font-size="17" transform="rotate(72 248 250)">S Patrick Dr</text>
+      <text x="392" y="356" font-size="16">Tomahawk Dr</text>
+      <text x="260" y="32" font-size="15">Desoto Pkwy</text>
+      <text x="528" y="210" font-size="14" transform="rotate(90 528 210)">Jamaica Blvd</text>
+      <text x="16" y="560" font-size="14" fill="#2a6b7c" transform="rotate(-88 16 560)">Banana River</text>
+      <text x="446" y="485" font-size="13" fill="#3e6a33">Library park</text>
+     </g>
+     <g class="pin">
+      <circle cx="300" cy="300" r="34" fill="#ffd23f" opacity=".3"><animate attributeName="r" values="20;44;20" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.6s" repeatCount="indefinite"/></circle>
+      <path d="M300 306 c-16 -18 -24 -30 -24 -42 a24 24 0 0 1 48 0 c0 12 -8 24 -24 42z" fill="#0c2119"/>
+      <circle cx="300" cy="264" r="9" fill="#ffd23f"/>
+      <rect x="326" y="244" width="180" height="40" rx="12" fill="#0c2119"/>
+      <text x="340" y="270" font-family="Alfa Slab One,serif" font-size="16" fill="#ffd23f">BEACHSIDE AUTO</text>
+     </g>
+    </svg>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <a class="logo" href="#top"><b>BEACH<span>SIDE</span></b><i>AUTOMOTIVE REPAIR</i></a>
+  <div>108 Tomahawk Dr, Indian Harbour Beach, FL · <a href="tel:+13217737379">(321) 773-7379</a></div>
+  <div>Sample homepage by Knight Growth</div>
+ </div>
+</footer>
+
+<div class="mbar"><a class="btn ln" href="tel:+13217737379">Call</a><button class="btn y" data-book>Book a visit</button></div>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="bkT">
+ <div class="sheet">
+  <div class="sh"><button class="x" id="bkX" aria-label="Close">×</button><span class="kick">Book a visit</span><h3 id="bkT">What does the car need?</h3><div class="pr"><i></i><i></i><i></i><i></i></div></div>
+  <div class="sb" id="bkBody">
+   <div data-step="0"><h4>Pick everything that fits</h4><div class="chips" id="svc"></div><div class="fld" style="margin-top:16px"><label for="note">Anything else? (optional)</label><textarea id="note" rows="2" placeholder="Squeaks when I brake, A/C blowing warm…"></textarea></div></div>
+   <div data-step="1" hidden><div class="fld"><label for="car">Year, make and model</label><input id="car" placeholder="2017 Toyota Camry" autocomplete="off"></div></div>
+   <div data-step="2" hidden><h4>Pick a weekday</h4><div class="days" id="days"></div><h4>Drop-off time</h4><div class="slots" id="slots"></div></div>
+   <div data-step="3" hidden><div class="sum" id="sum"></div><div class="fld"><label for="nm">Your name</label><input id="nm" autocomplete="name"></div><div class="fld"><label for="ph">Phone</label><input id="ph" type="tel" autocomplete="tel" placeholder="(321) 555-0123"></div></div>
+   <p class="err" id="err"></p>
+   <div class="nav2"><button class="back" id="bkBack" type="button">Back</button><button class="btn y" id="bkNext" type="button">Next</button></div>
+  </div>
+  <div class="ok" id="ok" hidden><div class="big">✓</div><h3>Request ready</h3><p id="okTxt"></p><p class="fine">This is a sample page, so nothing was sent.</p><button class="btn dk" id="okBtn">Done</button></div>
+ </div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* hours: Mon-Thu 7:30-5:30, Fri 7:30-5 */
+(function(){const d=new Date(),day=d.getDay(),m=d.getHours()*60+d.getMinutes();
+ const close=day>=1&&day<=4?1050:day===5?1020:0,openT=450,isOpen=close&&m>=openT&&m<close;
+ const fmt=c=>c===1050?'5:30 PM':'5 PM',sm=innerWidth<700;
+ if(isOpen){$('#odot').classList.add('on');$('#otxt').textContent=sm?'Open now':'Open now · until '+fmt(close);}
+ else if(close&&m<openT)$('#otxt').textContent=sm?'Opens 7:30 AM':'Opens today at 7:30 AM';
+ else $('#otxt').textContent=sm?'Closed now':'Closed · opens '+((day>=5||day===0)?(day===0?'tomorrow':'Monday'):'tomorrow')+' 7:30 AM';
+ const n=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ $('#hrs').innerHTML=[1,2,3,4,5,6,0].map(i=>`<div class="${i===day?'now':''}"><span>${n[i]}${i===day?' (today)':''}</span><span>${i>=1&&i<=4?'7:30 AM – 5:30 PM':i===5?'7:30 AM – 5 PM':'Closed'}</span></div>`).join('');})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+
+/* marquee */
+const MQ=['Honest','Not after the money','Great communication','Done the same day','Fair prices','Antique car A/C','Entire family uses them','Squeezed me in'];
+$('#mq').innerHTML=[...MQ,...MQ].map(t=>`<span>${t}</span>`).join('');
+
+/* sitting check */
+const LV=[['2 weeks',14],['1 month',30],['3 months',90],['A summer',180],['1 year',365],['2 years',730],['4+ years',1460]];
+const CK=[
+ [0,'Battery charge','A battery can run down in a few weeks of sitting, sooner in the heat.'],
+ [1,'Tire pressure','Tires slowly lose air while parked.'],
+ [1,'Brake rotors','Salt air leaves surface rust on rotors fast.'],
+ [2,'Wipers and A/C','Blades dry out in the sun, and the A/C can smell musty.'],
+ [3,'Oil and fluids','Fluids age even when the car isn’t driven.'],
+ [3,'Old fuel','Gas goes stale after a few months.'],
+ [4,'Tires up close','Flat spots and cracking in the rubber.'],
+ [4,'Hoses and belts','Rubber parts can dry out and crack.'],
+ [4,'Critter check','Nests and chewed wires under the hood.'],
+ [5,'Brakes that won’t let go','Calipers and pads can seize after a long sit.']
+];
+$('#ck').innerHTML=CK.map(c=>`<li data-l="${c[0]}"><i></i><span><b>${c[1]}</b><small>${c[2]}</small></span></li>`).join('');
+$('#ticks').innerHTML=LV.map((l,i)=>`<span data-i="${i}">${l[0]==='A summer'?'Summer':l[0]}</span>`).join('');
+const sit=$('#sit');
+function paint(){const v=+sit.value,L=LV[v];sit.style.setProperty('--p',(v/6*100)+'%');
+ $('#sLabel').textContent=L[0];
+ const dEl=$('#sDays'),from=+dEl.textContent.replace(/\D/g,'')||0,to=L[1],t0=performance.now();
+ (function step(t){const k=Math.min(1,(t-t0)/450);dEl.textContent=Math.round(from+(to-from)*k).toLocaleString();if(k<1)requestAnimationFrame(step);})(t0);
+ let n=0;$$('#ck li').forEach(li=>{const on=+li.dataset.l<=v;li.classList.toggle('on',on);if(on)n++;});$('#sCount').textContent=n;
+ $('#dust').setAttribute('opacity',[0,.15,.3,.4,.5,.55,.6][v]);$('#haze').setAttribute('opacity',[0,.06,.14,.24,.36,.46,.56][v]);
+ $$('.leaf').forEach((lf,i)=>lf.style.opacity=v>=2+Math.floor(i/2)?1:0);
+ $('#web').setAttribute('opacity',v>=5?.8:0);
+ const ry=[34,34,34,33,31,29,26][v];$$('.tire ellipse').forEach(e=>{e.setAttribute('ry',ry);e.setAttribute('cy',196+(34-ry));});
+ $('#carBody').setAttribute('fill',['#c8453a','#c8453a','#c24b40','#b9574b','#ad6658','#a27466','#9a7d70'][v]);
+ $$('#ticks span').forEach(s=>s.classList.toggle('on',+s.dataset.i===v));
+ $('#story').classList.toggle('on',v===6);}
+sit.addEventListener('input',paint);
+$$('#ticks span').forEach(s=>s.addEventListener('click',()=>{sit.value=s.dataset.i;paint();}));
+paint();
+$('#sBook').addEventListener('click',()=>{const v=+sit.value;open('Car sat a while');
+ $('#note').value='Car has been parked about '+LV[v][0].toLowerCase()+'. Please check: '+CK.filter(c=>c[0]<=v).map(c=>c[1]).join(', ')+'.';});
+
+/* review filter */
+$$('#filt button').forEach(b=>b.addEventListener('click',()=>{$$('#filt button').forEach(x=>x.setAttribute('aria-pressed',x===b));const f=b.dataset.f;
+ $$('#wall .card').forEach(c=>c.classList.toggle('off',f!=='all'&&!c.dataset.t.split(' ').includes(f)));}));
+
+/* mobile: show 5 reviews first */
+$$('#wall .card').forEach((c,i)=>{if(i>=5)c.classList.add('mx');});
+const showAll=()=>$('#wall').classList.add('all');
+$('#more').addEventListener('click',showAll);
+$$('#filt button').forEach(b=>b.addEventListener('click',showAll));
+
+/* booking */
+const SV=['Brakes and rotors','A/C repair','Checkup before a trip','Truck repair','Small fix','Car sat a while','General repair','Something else'];
+const st={step:0,svc:new Set(),day:null,slot:null};
+$('#svc').innerHTML=SV.map(s=>`<button type="button" class="chip" aria-pressed="false" data-s="${s}">${s}</button>`).join('');
+$$('#svc .chip').forEach(c=>c.addEventListener('click',()=>{const s=c.dataset.s;st.svc.has(s)?st.svc.delete(s):st.svc.add(s);c.setAttribute('aria-pressed',st.svc.has(s));}));
+const titles=['What does the car need?','What are you driving?','When works for you?','Almost done'];
+const DAYS=(()=>{const o=[],d=new Date();d.setHours(12,0,0,0);while(o.length<8){d.setDate(d.getDate()+1);if(d.getDay()>=1&&d.getDay()<=5)o.push(new Date(d));}return o;})();
+const fmtL=d=>d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+$('#days').innerHTML=DAYS.map((d,i)=>`<button type="button" class="day" aria-pressed="false" data-i="${i}"><small>${d.toLocaleDateString('en-US',{weekday:'short'})}</small><b>${d.getDate()}</b></button>`).join('');
+$$('#days .day').forEach(b=>b.addEventListener('click',()=>{st.day=+b.dataset.i;$$('#days .day').forEach(x=>x.setAttribute('aria-pressed',x===b));}));
+const SL=[['Early','7:30 AM'],['Morning','10:00 AM'],['Afternoon','1:30 PM']];
+$('#slots').innerHTML=SL.map((s,i)=>`<button type="button" class="slot" aria-pressed="false" data-i="${i}">${s[0]}<small>${s[1]}</small></button>`).join('');
+$$('#slots .slot').forEach(b=>b.addEventListener('click',()=>{st.slot=+b.dataset.i;$$('#slots .slot').forEach(x=>x.setAttribute('aria-pressed',x===b));}));
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function show(){$$('[data-step]').forEach(s=>s.hidden=+s.dataset.step!==st.step);$$('.pr i').forEach((p,i)=>p.classList.toggle('on',i<=st.step));
+ $('#bkT').textContent=titles[st.step];$('#bkBack').style.visibility=st.step?'visible':'hidden';$('#bkNext').textContent=st.step===3?'Send request':'Next';$('#err').textContent='';
+ if(st.step===3)$('#sum').innerHTML=`<div><span>Work</span><b>${esc([...st.svc].join(', '))}</b></div><div><span>Vehicle</span><b>${esc($('#car').value)}</b></div><div><span>Drop-off</span><b>${fmtL(DAYS[st.day])}, ${SL[st.slot][1]}</b></div>`;}
+function open(pre){st.step=0;st.svc.clear();st.day=null;st.slot=null;$('#note').value='';$$('#svc .chip,#days .day,#slots .slot').forEach(c=>c.setAttribute('aria-pressed','false'));
+ if(pre&&SV.includes(pre)){st.svc.add(pre);$(`#svc .chip[data-s="${pre}"]`).setAttribute('aria-pressed','true');}
+ $('#bkBody').hidden=false;$('#ok').hidden=true;show();$('#ov').classList.add('on');document.body.style.overflow='hidden';setTimeout(()=>$('#bkX').focus(),50);}
+function close(){$('#ov').classList.remove('on');document.body.style.overflow='';}
+$$('[data-book]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.book)));
+$('#bkX').addEventListener('click',close);$('#okBtn').addEventListener('click',close);
+$('#ov').addEventListener('click',e=>{if(e.target.id==='ov')close();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+$('#bkBack').addEventListener('click',()=>{if(st.step){st.step--;show();}});
+$('#bkNext').addEventListener('click',()=>{const err=m=>$('#err').textContent=m;
+ if(st.step===0&&!st.svc.size)return err('Pick at least one thing so the shop knows what to look at.');
+ if(st.step===1&&$('#car').value.trim().length<3)return err('Add your year, make and model.');
+ if(st.step===2&&(st.day===null||st.slot===null))return err('Pick a day and a drop-off time.');
+ if(st.step===3){if($('#nm').value.trim().length<2)return err('Add your name.');if($('#ph').value.replace(/\D/g,'').length<10)return err('Add a phone number so the shop can call you back.');
+  $('#okTxt').textContent=`${$('#nm').value.trim()}, the shop would call you to confirm ${fmtL(DAYS[st.day])} at ${SL[st.slot][1]}.`;$('#bkBody').hidden=true;$('#ok').hidden=false;$('#bkT').textContent='All set';$$('.pr i').forEach(p=>p.classList.add('on'));return;}
+ st.step++;show();});
+</script>
+</body>
+</html>

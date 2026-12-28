@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dewey's Transmissions &amp; Auto Repair · Melbourne, FL</title>
+<meta name="description" content="Transmission diagnosis, repair and rebuilds on Aurora Road in Melbourne, FL. 4.8 stars from 73 Google reviews. Call (321) 259-0505.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111316;--bg2:#181b1f;--bg3:#20242a;--line:rgba(255,255,255,.1);--y:#f7c600;--y2:#ffdb4d;--tx:#eef0f2;--mute:rgba(238,240,242,.66);--r:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font:17px/1.6 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1220px,92vw);margin:0 auto}
+.cp{font-family:'Chakra Petch',sans-serif}
+.kick{display:inline-flex;align-items:center;gap:10px;font-family:'Chakra Petch';font-weight:600;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--y)}
+.kick i{width:8px;height:8px;background:var(--y);transform:rotate(45deg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;font-family:'Chakra Petch';font-weight:700;font-size:16px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;white-space:nowrap;background:transparent;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);transition:transform .2s,background .2s,color .2s}
+.btn.y{background:var(--y);color:#111}
+.btn.y:hover{background:var(--y2);transform:translateY(-2px)}
+.btn.ln{background:rgba(255,255,255,.08);color:var(--tx);box-shadow:inset 0 0 0 2px rgba(255,255,255,.18)}
+.btn.ln:hover{color:var(--y);box-shadow:inset 0 0 0 2px var(--y)}
+.btn svg{width:18px;height:18px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+/* header */
+.top{position:sticky;top:0;z-index:40;background:rgba(17,19,22,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:40px;height:40px;flex:none}
+.logo b{display:block;font-family:'Chakra Petch';font-weight:700;font-size:24px;line-height:1;letter-spacing:.04em}
+.logo small{display:block;font-family:'Chakra Petch';font-weight:600;font-size:10.5px;letter-spacing:.2em;color:var(--y);margin-top:4px;white-space:nowrap}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{text-decoration:none;font-weight:600;font-size:15px;color:var(--mute);transition:color .2s}
+.nav a:hover{color:var(--y)}
+.stat{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--mute)}
+.dot{width:9px;height:9px;border-radius:50%;background:#ff5a4f}
+.dot.on{background:#3fd17f;box-shadow:0 0 0 0 rgba(63,209,127,.6);animation:pl 2s infinite}
+@keyframes pl{70%{box-shadow:0 0 0 9px rgba(63,209,127,0)}}
+.top .btn{height:46px;padding:0 20px;font-size:14px}
+
+/* hero */
+.hero{position:relative;min-height:calc(100vh - 76px);max-height:900px;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero .bgp{position:absolute;right:0;top:0;bottom:0;width:52%;overflow:hidden}
+.hero .bgp img{width:100%;height:100%;object-fit:cover;filter:saturate(1.1) contrast(1.05);animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.1) translate(2%,-2%)}}
+.hero .bgp:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(17,19,22,.55) 30%,rgba(17,19,22,.1) 70%),linear-gradient(0deg,rgba(17,19,22,.6),transparent 40%)}
+.hero .wrap{position:relative;z-index:2;padding:70px 0}
+.hero .txt{max-width:720px}
+.hero h1{font-family:'Chakra Petch';font-weight:700;font-size:clamp(40px,4.5vw,68px);line-height:1.03;letter-spacing:-.01em;margin:22px 0 22px;text-transform:uppercase}
+.hero h1 span{color:var(--y)}
+.hero h1 s{text-decoration:none;position:relative;color:rgba(238,240,242,.45)}
+.hero h1 s:after{content:"";position:absolute;left:-4px;right:-4px;top:52%;height:6px;background:var(--y);transform:scaleX(0);transform-origin:left;animation:strike .7s 1s cubic-bezier(.7,0,.2,1) forwards}
+@keyframes strike{to{transform:scaleX(1)}}
+.hero p.lead{font-size:20px;color:var(--mute);max-width:540px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.save{margin-top:40px;display:flex;align-items:stretch;max-width:560px;background:rgba(24,27,31,.85);border:1px solid var(--line);backdrop-filter:blur(8px)}
+.save .amt{background:var(--y);color:#111;padding:18px 22px;display:flex;flex-direction:column;justify-content:center;font-family:'Chakra Petch';font-weight:700;line-height:1}
+.save .amt b{font-size:40px}
+.save .amt small{white-space:nowrap;font-size:12px;letter-spacing:.14em;margin-top:6px}
+.save p{padding:16px 20px;font-size:15.5px;color:var(--mute)}
+.save p b{display:block;color:var(--tx);font-size:17px;font-weight:600;margin-bottom:4px}
+.gear{position:absolute;pointer-events:none;z-index:1}
+.gear path{fill:none;stroke:var(--y);stroke-width:1.5}
+.g1{left:-140px;bottom:-160px;width:420px;opacity:.14}
+.g2{left:240px;bottom:-110px;width:220px;opacity:.1}
+
+/* ticker */
+.tick{border-bottom:1px solid var(--line);background:var(--bg2)}
+.tw{display:flex;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.tick div{flex:1;padding:26px 24px;border-right:1px solid var(--line)}
+.tick div:last-child{border:0}
+.tick b{display:block;font-family:'Chakra Petch';font-weight:700;font-size:34px;line-height:1;color:var(--y)}
+.tick span{font-size:14.5px;color:var(--mute);font-weight:500}
+
+section{position:relative}
+.sec{padding:110px 0}
+.sec h2{font-family:'Chakra Petch';font-weight:700;font-size:clamp(34px,4vw,54px);line-height:1.05;margin:14px 0 16px;text-transform:uppercase}
+.sec h2 span{color:var(--y)}
+.sub{color:var(--mute);font-size:18.5px;max-width:620px}
+
+/* shifter */
+.shift{background:radial-gradient(1200px 500px at 20% 0%,rgba(247,198,0,.07),transparent 60%)}
+.console{display:grid;grid-template-columns:260px 1fr;gap:34px;margin-top:50px;align-items:stretch}
+.gate{position:relative;background:linear-gradient(180deg,#24282e,#16191d);border:1px solid var(--line);border-radius:28px;padding:30px 26px;box-shadow:inset 0 2px 0 rgba(255,255,255,.05),0 30px 60px -30px rgba(0,0,0,.8)}
+.gate .lbl{font-family:'Chakra Petch';font-size:12px;letter-spacing:.2em;color:var(--mute);text-align:center;margin-bottom:16px}
+.track{position:relative;display:grid;grid-template-columns:1fr 46px;gap:16px}
+.letters{display:flex;flex-direction:column;gap:10px}
+.letters button{display:flex;align-items:center;justify-content:space-between;height:64px;padding:0 16px;border-radius:12px;font-family:'Chakra Petch';font-weight:700;font-size:30px;color:rgba(238,240,242,.35);background:rgba(255,255,255,.02);border:1px solid transparent;transition:all .3s}
+.letters button small{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(238,240,242,.35);transition:color .3s}
+.letters button:hover{color:var(--tx)}
+.letters button[aria-pressed=true]{color:var(--y);background:rgba(247,198,0,.08);border-color:rgba(247,198,0,.35)}
+.letters button[aria-pressed=true] small{color:var(--tx)}
+.slot{position:relative;border-radius:23px;background:#0a0b0d;box-shadow:inset 0 3px 8px rgba(0,0,0,.8)}
+.knob{position:absolute;left:50%;width:58px;height:58px;margin-left:-29px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe36b,var(--y) 45%,#b38f00);box-shadow:0 10px 20px rgba(0,0,0,.6),inset 0 -4px 6px rgba(0,0,0,.25);top:3px;transition:top .5s cubic-bezier(.5,1.6,.4,1);display:grid;place-items:center;font-family:'Chakra Petch';font-weight:700;color:#111;font-size:20px}
+.gate .hint{margin-top:18px;text-align:center;font-size:13px;color:var(--mute)}
+.panel{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:1.1fr .9fr;min-height:420px}
+.panel .info{padding:40px 40px 36px;display:flex;flex-direction:column}
+.panel .big{font-family:'Chakra Petch';font-weight:700;font-size:120px;line-height:.8;color:var(--y);opacity:.95}
+.panel h3{font-family:'Chakra Petch';font-weight:700;font-size:30px;line-height:1.1;margin:18px 0 12px;text-transform:uppercase}
+.panel blockquote{font-size:18px;line-height:1.55;border-left:3px solid var(--y);padding-left:18px;color:var(--tx)}
+.panel cite{display:block;font-style:normal;color:var(--mute);font-size:14.5px;margin-top:10px;padding-left:21px}
+.panel .acts{margin-top:auto;padding-top:26px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.panel .chipx{font-family:'Chakra Petch';font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);border:1px dashed rgba(255,255,255,.2);padding:8px 12px}
+.panel .ph{position:relative;overflow:hidden}
+.panel .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s,transform 1.2s}
+.panel .ph img.off{opacity:0;transform:scale(1.06)}
+.panel .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg2),transparent 35%)}
+.swap{animation:sw .5s ease}
+@keyframes sw{from{opacity:0;transform:translateX(16px)}}
+
+/* bench */
+.bench .grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:18px;margin-top:50px}
+.tile{position:relative;border-radius:var(--r);overflow:hidden;background:var(--bg2);border:1px solid var(--line);text-align:left;display:flex;flex-direction:column;justify-content:flex-end;padding:24px;transition:border-color .3s,transform .3s}
+.tile:hover{border-color:rgba(247,198,0,.6);transform:translateY(-4px)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.tile:hover img{transform:scale(1.06)}
+.tile.p:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,11,13,.95) 10%,rgba(10,11,13,.2) 70%)}
+.tile>*:not(img){position:relative;z-index:1}
+.tile .n{font-family:'Chakra Petch';font-weight:700;color:var(--y);font-size:14px;letter-spacing:.14em}
+.tile b{display:block;font-family:'Chakra Petch';font-weight:700;font-size:23px;line-height:1.1;text-transform:uppercase;margin:6px 0}
+.tile small{display:block;color:var(--mute);font-size:15px;line-height:1.45}
+.tile .go{position:absolute;right:20px;top:20px;width:42px;height:42px;display:grid;place-items:center;background:var(--y);color:#111;clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px);opacity:0;transform:translateY(-6px);transition:all .3s}
+.tile:hover .go,.tile:focus-visible .go{opacity:1;transform:none}
+.tile .go svg{width:18px;height:18px}
+.t1{grid-column:span 2;grid-row:span 2}
+.t2{grid-column:span 2}
+.t5{grid-column:span 2}
+.tile.solid{background:var(--y);color:#111;border-color:var(--y)}
+.tile.solid .n,.tile.solid small{color:#111}
+.tile.solid .go{background:#111;color:var(--y);opacity:1;transform:none}
+
+/* teardown */
+.tear{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tg{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.tg .imgbox{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line)}
+.tg .imgbox img{width:100%;height:100%;object-fit:cover}
+.tg .imgbox span{position:absolute;left:16px;bottom:16px;background:rgba(17,19,22,.85);backdrop-filter:blur(6px);padding:8px 14px;font-size:13.5px;font-weight:600;border-left:3px solid var(--y)}
+.steps{margin-top:30px;position:relative}
+.steps:before{content:"";position:absolute;left:19px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--y),rgba(247,198,0,.1))}
+.st{display:flex;gap:20px;padding:12px 0;position:relative}
+.st i{width:40px;height:40px;flex:none;border-radius:50%;background:var(--bg);border:2px solid var(--y);display:grid;place-items:center;font-style:normal;font-family:'Chakra Petch';font-weight:700;color:var(--y);z-index:1}
+.st b{display:block;font-family:'Chakra Petch';font-weight:700;font-size:19px;text-transform:uppercase}
+.st p{color:var(--mute);font-size:16px}
+.tq{margin-top:22px;font-size:15px;color:var(--mute)}
+.tq b{color:var(--tx)}
+
+/* reviews */
+.rhead{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.arrows{display:flex;gap:10px}
+.arrows button{width:54px;height:54px;display:grid;place-items:center;background:rgba(255,255,255,.06);clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);transition:background .2s,color .2s}
+.arrows button:hover{background:var(--y);color:#111}
+.arrows svg{width:20px;height:20px}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding:4px 4vw 20px;margin-left:-4vw;margin-right:-4vw;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rc{flex:0 0 380px;scroll-snap-align:start;background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.rc:before{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:var(--y);transform:scaleX(.2);transform-origin:left;transition:transform .5s}
+.rc:hover:before{transform:scaleX(1)}
+.rc .s{color:var(--y);letter-spacing:3px}
+.rc .tag{display:inline-block;font-family:'Chakra Petch';font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-left:10px}
+.rc p{margin:14px 0 20px;font-size:17px}
+.rc .who{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:14.5px;color:var(--mute)}
+.rc .who i{width:38px;height:38px;border-radius:50%;background:var(--bg3);display:grid;place-items:center;font-style:normal;font-family:'Chakra Petch';font-weight:700;color:var(--y)}
+.rc .who b{display:block;color:var(--tx);font-size:15.5px}
+.rc.hl{background:var(--y);color:#111;border-color:var(--y)}
+.rc.hl .s,.rc.hl .tag,.rc.hl .who,.rc.hl .who b{color:#111}
+.rc.hl .who i{background:#111}
+.rc.hl p{font-family:'Chakra Petch';font-weight:600;font-size:21px;line-height:1.35}
+.prog{height:3px;background:rgba(255,255,255,.08);margin-top:10px;position:relative}
+.prog i{position:absolute;left:0;top:0;bottom:0;width:20%;background:var(--y);transition:left .2s}
+
+/* visit */
+.vg{display:grid;grid-template-columns:1fr 1.1fr;gap:30px;margin-top:46px}
+.vbox{background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:32px}
+.hrs div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-weight:600}
+.hrs div span:last-child{color:var(--mute)}
+.hrs div.now,.hrs div.now span:last-child{color:var(--y)}
+.addr{display:flex;gap:14px;margin-top:24px}
+.addr svg{width:24px;height:24px;color:var(--y);flex:none;margin-top:3px}
+.addr b{display:block;font-size:19px}
+.addr small{color:var(--mute);font-size:15px}
+.map{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#1a1d22;display:flex;align-items:center}
+.map svg{display:block;width:100%;height:100%}
+
+footer{padding:46px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.mbar{display:none}
+
+/* modal */
+.ov{position:fixed;inset:0;background:rgba(5,6,8,.75);backdrop-filter:blur(6px);z-index:80;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+.ov.on{opacity:1;pointer-events:auto}
+.sheet{width:min(560px,100%);max-height:92vh;overflow:auto;background:#f4f4f2;color:#111;border-radius:22px;transform:translateY(30px);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.ov.on .sheet{transform:none}
+.sh{background:var(--bg);color:var(--tx);padding:24px 26px 22px;position:relative;border-bottom:4px solid var(--y)}
+.sh h3{font-family:'Chakra Petch';font-weight:700;font-size:26px;text-transform:uppercase;margin:8px 0 14px}
+.x{position:absolute;right:16px;top:14px;width:40px;height:40px;border-radius:50%;font-size:26px;line-height:1;background:rgba(255,255,255,.08)}
+.pr{display:flex;gap:6px}
+.pr i{flex:1;height:5px;background:rgba(255,255,255,.15);transition:background .3s}
+.pr i.on{background:var(--y)}
+.sb{padding:24px 26px 26px}
+.sb h4{font-size:15px;font-weight:700;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip,.day,.tslot{border:1.5px solid rgba(0,0,0,.16);border-radius:10px;padding:10px 14px;font-weight:700;font-size:14.5px;background:#fff;transition:all .2s}
+.chip[aria-pressed=true],.day[aria-pressed=true],.tslot[aria-pressed=true]{background:#111;color:var(--y);border-color:#111}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:18px}
+.day{padding:10px 6px;display:flex;flex-direction:column;align-items:center}
+.day small{font-size:12px;opacity:.7}
+.day b{font-size:20px}
+.tslots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tslot{padding:12px 6px;display:flex;flex-direction:column;align-items:center;font-size:14px}
+.tslot small{font-weight:600;opacity:.7}
+.fld{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.fld label{font-weight:700;font-size:14px}
+.fld input,.fld textarea{border:1.5px solid rgba(0,0,0,.2);border-radius:10px;padding:13px 14px;font:inherit;font-size:16px;background:#fff;color:#111}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:#111;box-shadow:0 0 0 3px rgba(247,198,0,.6)}
+.sum{background:#fff;border-radius:12px;padding:6px 16px;margin-bottom:16px}
+.sum div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed rgba(0,0,0,.15);font-size:14.5px}
+.sum div:last-child{border:0}
+.sum span{color:rgba(0,0,0,.55);white-space:nowrap}
+.sum b{text-align:right}
+.err{color:#b3261e;font-weight:700;font-size:14px;min-height:20px;margin-top:6px}
+.nav2{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.back{font-weight:700;color:rgba(0,0,0,.6);padding:10px 4px}
+.ok{padding:44px 30px 36px;text-align:center}
+.ok .bigc{width:76px;height:76px;margin:0 auto 18px;border-radius:50%;background:var(--y);display:grid;place-items:center;font-size:34px;font-weight:900}
+.ok h3{font-family:'Chakra Petch';font-weight:700;font-size:28px;text-transform:uppercase}
+.ok p{margin-top:10px;color:rgba(0,0,0,.72)}
+.ok .fine{font-size:13.5px;color:rgba(0,0,0,.5)}
+.ok .btn{margin-top:22px}
+.okb{background:#111;color:var(--y)}
+
+@media (max-width:1040px){
+ .nav{display:none}
+ .hero .bgp{width:100%;opacity:.35}
+ .hero .bgp:after{background:linear-gradient(0deg,var(--bg),rgba(17,19,22,.4))}
+ .console{grid-template-columns:1fr}
+ .gate{padding:22px}
+ .track{grid-template-columns:1fr;gap:0}
+ .letters{flex-direction:row}
+ .letters button{flex:1;flex-direction:column;justify-content:center;height:78px;padding:6px 4px;gap:2px}
+ .letters button small{font-size:10px;letter-spacing:.04em}
+ .slot{display:none}
+ .panel{grid-template-columns:1fr}
+ .panel .ph{height:240px;order:-1}
+ .panel .ph:after{background:linear-gradient(0deg,var(--bg2),transparent 50%)}
+ .bench .grid{grid-template-columns:repeat(2,1fr)}
+ .tg,.vg{grid-template-columns:1fr}
+ .tg .imgbox{aspect-ratio:16/10}
+}
+@media (max-width:700px){
+ .top .wrap{height:64px;gap:12px}
+ .top .btn{display:none}
+ .stat{margin-left:auto;font-size:13px}
+ .logo b{font-size:20px}.logo svg{width:34px;height:34px}.logo small{font-size:9px;letter-spacing:.14em}
+ .hero{min-height:0}
+ .hero .wrap{padding:44px 0 60px}
+ .hero h1{font-size:42px}
+ .hero p.lead{font-size:17.5px}
+ .cta .btn{flex:1;padding:0 14px}
+ .save .amt b{font-size:30px}
+ .save .amt{padding:14px 16px}
+ .save p{padding:12px 14px;font-size:14.5px}
+ .tw{flex-wrap:wrap}
+ .tick div{flex:1 1 50%;padding:18px 16px;border-bottom:1px solid var(--line)}
+ .tick b{font-size:26px}
+ .sec{padding:76px 0}
+ .panel .info{padding:26px 22px}
+ .gate .hint{display:none}
+ .panel .big{font-size:84px}
+ .panel h3{font-size:24px}
+ .panel blockquote{font-size:16.5px}
+ .bench .grid{grid-template-columns:1fr;grid-auto-rows:220px}
+ .t1,.t2,.t5{grid-column:auto;grid-row:auto}
+ .t1{grid-row:span 1}
+ .tile .go{opacity:1;transform:none}
+ .rc{flex-basis:84vw}
+ .vbox{padding:22px}
+ .map{height:auto}
+ footer{padding-bottom:110px}
+ .mbar{display:flex;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;padding:10px;background:rgba(17,19,22,.95);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px}
+ .mbar .btn{flex:1;height:50px;padding:0 10px;font-size:15px}
+}
+
+/* premium phone layout */
+@media (max-width:700px){
+ .sec{padding:64px 0}
+ .hero .cta .btn.ln{display:none}
+ .tw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:0}
+ .tick div{padding:18px 6px 18px 0;border-right:0;border-bottom:1px solid var(--line)}
+ .tick div:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}
+ .tick div:nth-child(n+3){border-bottom:0}
+ .tick b{font-size:26px}
+ .tick span{font-size:13px;line-height:1.35;display:block;margin-top:4px}
+ .bench .grid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:30px -4vw 0;padding:4px 4vw 6px;scrollbar-width:none}
+ .bench .grid::-webkit-scrollbar{display:none}
+ .tile{flex:0 0 76%;height:320px;scroll-snap-align:start;scroll-margin-left:4vw}
+ .tile:hover{transform:none}
+ .bench .grid .rv{opacity:1;transform:none}
+ .swp{display:flex;align-items:center;gap:12px;margin-top:16px;font-family:'Chakra Petch',sans-serif;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--mute)}
+ .swp i{position:relative;flex:1;height:3px;background:var(--line);overflow:hidden}
+ .swp i b{position:absolute;top:0;bottom:0;left:0;background:var(--y);transition:transform .15s}
+}
+@media (min-width:701px){.swp{display:none}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 s:after{transform:scaleX(1)}}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="Dewey's Transmissions and Auto Repair">
+   <svg viewBox="-20 -20 40 40" aria-hidden="true"><path id="lg" fill="#f7c600"/><circle r="6" fill="#111316"/></svg>
+   <span><b>DEWEY'S</b><small>TRANSMISSIONS &amp; AUTO REPAIR</small></span>
+  </a>
+  <nav class="nav"><a href="#shifter">How we work</a><a href="#bench">Services</a><a href="#teardown">Rebuilds</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <div class="stat"><span class="dot" id="odot"></span><span id="otxt">Checking hours…</span></div>
+  <button class="btn y" data-book>Book a diagnosis</button>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="bgp"><img src="img/ring.jpg" alt="A ring gear with yellow marking compound on the teeth, on the bench at Dewey's"></div>
+ <svg class="gear g1" viewBox="-110 -110 220 220" aria-hidden="true"><path class="gp" data-t="24" data-r="100" data-h="12"/><circle r="40" fill="none" stroke="#f7c600" stroke-width="1.5"/></svg>
+ <svg class="gear g2" viewBox="-110 -110 220 220" aria-hidden="true"><path class="gp" data-t="14" data-r="100" data-h="16"/><circle r="34" fill="none" stroke="#f7c600" stroke-width="1.5"/></svg>
+ <div class="wrap">
+  <div class="txt">
+   <span class="kick rv"><i></i>Aurora Road · Melbourne, FL</span>
+   <h1 class="rv d1">Told you need a <s>new</s><br>transmission?<br><span>Ask Dewey's first.</span></h1>
+   <p class="lead rv d2">Transmission diagnosis, repairs and rebuilds, plus everyday auto repair. Customers on Google say Dewey's found the real problem after other shops said replace it.</p>
+   <div class="cta rv d3">
+    <button class="btn y" data-book="Second opinion">Get a second opinion</button>
+    <a class="btn ln" href="tel:+13212590505"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>(321) 259-0505</a>
+   </div>
+   <div class="save rv d3">
+    <div class="amt"><b>$9K</b><small>QUOTE SAVED</small></div>
+    <p><b>“They saved me a quote of 9 grand.”</b>Two shops said a 2021 Silverado needed a new transmission. Dewey's fixed it. From a Google review.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="tick"><div class="wrap tw">
+ <div class="rv"><b>4.8★</b><span>73 Google reviews</span></div>
+ <div class="rv d1"><b>66</b><span>five-star reviews</span></div>
+ <div class="rv d2"><b>247K</b><span>miles on one reviewer's Silverado transmission</span></div>
+ <div class="rv d3"><b>M–F</b><span>8 AM to 4:30 PM</span></div>
+</div></div>
+
+<section class="sec shift" id="shifter">
+ <div class="wrap">
+  <span class="kick rv"><i></i>Shift through it</span>
+  <h2 class="rv">How Dewey's works, <span>gear by gear.</span></h2>
+  <p class="sub rv">Pick a gear. Each one is a real customer story from Google.</p>
+  <div class="console rv">
+   <div class="gate">
+    <div class="lbl">SELECT</div>
+    <div class="track">
+     <div class="letters" id="letters" role="group" aria-label="Pick a gear">
+      <button data-g="0" aria-pressed="true">P<small>Pull in</small></button>
+      <button data-g="1" aria-pressed="false">R<small>Reverse</small></button>
+      <button data-g="2" aria-pressed="false">N<small>No pressure</small></button>
+      <button data-g="3" aria-pressed="false">D<small>Drive home</small></button>
+      <button data-g="4" aria-pressed="false">L<small>Long life</small></button>
+     </div>
+     <div class="slot" aria-hidden="true"><div class="knob" id="knob">P</div></div>
+    </div>
+    <div class="hint">Tap a gear or use the arrow keys</div>
+   </div>
+   <div class="panel">
+    <div class="info" id="pInfo">
+     <div class="big" id="pBig">P</div>
+     <h3 id="pTitle"></h3>
+     <blockquote id="pQuote"></blockquote>
+     <cite id="pWho"></cite>
+     <div class="acts"><button class="btn y" id="pBook">Book this</button><span class="chipx" id="pChip"></span></div>
+    </div>
+    <div class="ph" id="pPh">
+     <img src="img/lift.jpg" alt="A Chevelle SS up on a lift inside Dewey's shop">
+     <img src="img/gears.jpg" alt="A transmission gear set taken apart on the bench" class="off">
+     <img src="img/bench.jpg" alt="A transmission case on the bench by the pegboard" class="off">
+     <img src="img/ring.jpg" alt="Ring gear with yellow marking compound" class="off">
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec bench" id="bench">
+ <div class="wrap">
+  <span class="kick rv"><i></i>On the bench</span>
+  <h2 class="rv">Transmissions first. <span>The rest of the car too.</span></h2>
+  <p class="sub rv">Tap any service to start a booking with it filled in.</p>
+  <div class="grid">
+   <button class="tile p t1 rv" data-book="Transmission diagnosis"><img src="img/lift.jpg" alt=""><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">01</span><b>Transmission diagnosis</b><small>Slipping, shudder, harsh or late shifts. Dewey's drives it and explains what it found.</small></button>
+   <button class="tile p t2 rv d1" data-book="Rebuild quote"><img src="img/gears.jpg" alt=""><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">02</span><b>Rebuilds</b><small>Torn down, cleaned and rebuilt, with a full report of the parts replaced.</small></button>
+   <button class="tile solid rv d2" data-book="Fluid service"><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">03</span><b>Fluid service</b><small>Checks, changes and flushes that can save a transmission.</small></button>
+   <button class="tile rv d3" data-book="Shifting problem"><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">04</span><b>Repairs</b><small>Electrical and circuit board faults traced and fixed.</small></button>
+   <button class="tile p t5 rv" data-book="Differential"><img src="img/ring.jpg" alt=""><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">05</span><b>Differentials</b><small>Fluid checks and gear work on rear ends.</small></button>
+   <button class="tile rv d1" data-book="Truck repair"><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">06</span><b>Trucks</b><small>Silverados, F-series and work trucks.</small></button>
+   <button class="tile rv d2" data-book="General repair"><span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="n">07</span><b>Auto repair</b><small>Routine maintenance and the rest of the car.</small></button>
+  </div>
+ </div>
+</section>
+
+<section class="sec tear" id="teardown">
+ <div class="wrap tg">
+  <div class="imgbox rv"><img src="img/bench.jpg" alt="A transmission case on the bench at Dewey's"><span>On the bench at Dewey's</span></div>
+  <div>
+   <span class="kick rv"><i></i>Inside a rebuild</span>
+   <h2 class="rv">What Miles found inside <span>one Expedition.</span></h2>
+   <p class="sub rv">Another shop couldn't fix a 2005 Ford Expedition's shifting. Here's how that customer told it on Google.</p>
+   <div class="steps">
+    <div class="st rv"><i>1</i><div><b>Teardown</b><p>Hairline cracks in the case, junk inside and a piece of a thrust bearing stuck to the magnet.</p></div></div>
+    <div class="st rv d1"><i>2</i><div><b>Root cause</b><p>The shifting problem traced to the internal circuit board, and fixed.</p></div></div>
+    <div class="st rv d2"><i>3</i><div><b>Rebuild</b><p>With the other wear in view, the owner chose a full rebuild.</p></div></div>
+    <div class="st rv d3"><i>4</i><div><b>The report</b><p>“Miles gave me a full report and carefully explained all the things he had done and the parts replaced.”</p></div></div>
+   </div>
+   <p class="tq rv"><b>Carl A.</b>, Google review</p>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="reviews">
+ <div class="wrap">
+  <div class="rhead">
+   <div><span class="kick rv"><i></i>Google reviews</span><h2 class="rv">4.8 stars from <span>73 drivers.</span></h2></div>
+   <div class="arrows rv"><button id="rPrev" aria-label="Previous reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><button id="rNext" aria-label="Next reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+  </div>
+  <div class="rail" id="rail">
+   <div class="rc hl"><div><span class="s">★★★★★</span><span class="tag">2021 Silverado</span></div><p>“They were honest upfront … Thanks, truck runs perfectly now. They saved me a quote of 9 grand.”</p><div class="who"><i>G</i><div><b>GATORman</b>Local Guide</div></div></div>
+   <div class="rc"><div><span class="s">★★★★★</span><span class="tag">Pickup</span></div><p>“Totally honest and knowledgeable. I brought my pickup there and they were timely, competent, and more than fair. This is how a business should be run.”</p><div class="who"><i>A</i><div><b>Andrew D.</b>Local Guide</div></div></div>
+   <div class="rc"><div><span class="s">★★★★★</span><span class="tag">Broke down on I-95</span></div><p>“He was prompt with service, drove my vehicle and explained to me different aspects of the transmission issue … This is the service others should live up to.”</p><div class="who"><i>M</i><div><b>Michael G.</b>Google review</div></div></div>
+   <div class="rc"><div><span class="s">★★★★★</span><span class="tag">Son's car</span></div><p>“They said drive it a while and see if the problem persists … And to my surprise they said there was no charge for the scan and diagnosis!”</p><div class="who"><i>J</i><div><b>John</b>Google review</div></div></div>
+   <div class="rc"><div><span class="s">★★★★★</span><span class="tag">2003 Silverado</span></div><p>“Dewey's performed a preventive maintenance for me at 100,000 miles … Thank you for extending the life of my transmission.”</p><div class="who"><i>R</i><div><b>Ron G.</b>Local Guide</div></div></div>
+   <div class="rc"><div><span class="s">★★★★★</span><span class="tag">Diagnosis</span></div><p>“They are very good with diagnostic of a problem. They will give you a full detail of what needs to be done, and most of all stand behind their work.”</p><div class="who"><i>V</i><div><b>Vince S.</b>Google review</div></div></div>
+   <div class="rc"><div><span class="s">★★★★★</span><span class="tag">2005 Expedition</span></div><p>“Miles gave me a full report and carefully explained all the things he had done and the parts replaced.”</p><div class="who"><i>C</i><div><b>Carl A.</b>Google review</div></div></div>
+  </div>
+  <div class="prog" aria-hidden="true"><i id="rProg"></i></div>
+ </div>
+</section>
+
+<section class="sec" id="visit" style="padding-top:20px">
+ <div class="wrap">
+  <span class="kick rv"><i></i>Find the shop</span>
+  <h2 class="rv">On Aurora Road, <span>west of Eau Gallie High.</span></h2>
+  <div class="vg">
+   <div class="vbox rv">
+    <div class="hrs" id="hrs"></div>
+    <div class="addr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><div><b>1835 Aurora Rd</b><small>Melbourne, FL 32935</small></div></div>
+    <div class="cta"><button class="btn y" data-book>Book a diagnosis</button><a class="btn ln" href="https://www.google.com/maps/search/?api=1&query=Dewey%27s+Transmissions+1835+Aurora+Rd+Melbourne+FL">Directions</a></div>
+   </div>
+   <div class="map rv d1">
+    <svg viewBox="0 0 640 420" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map showing Dewey's on the south side of Aurora Road between Croton Road and Commodore Boulevard">
+     <rect width="640" height="420" fill="#1a1d22"/>
+     <g fill="#22262c"><rect x="40" y="40" width="120" height="120" rx="6"/><rect x="200" y="40" width="200" height="120" rx="6"/><rect x="440" y="40" width="160" height="120" rx="6"/><rect x="40" y="220" width="120" height="170" rx="6"/><rect x="200" y="220" width="200" height="170" rx="6"/></g>
+     <rect x="452" y="228" width="140" height="110" rx="10" fill="#1f3a2a"/>
+     <path d="M0 360 C120 330 160 400 300 380" stroke="#2a5f78" stroke-width="12" fill="none"/>
+     <g stroke="#3a4048" stroke-linecap="round" fill="none">
+      <path d="M0 190 H640" stroke-width="22"/>
+      <path d="M180 0 V420" stroke-width="14"/>
+      <path d="M420 0 V420" stroke-width="14"/>
+      <path d="M520 190 L640 250" stroke-width="16"/>
+     </g>
+     <path d="M0 190 H640" stroke="#f7c600" stroke-width="2" stroke-dasharray="14 10" opacity=".7"/>
+     <g font-family="Chakra Petch,sans-serif" font-weight="700" font-size="15" fill="#9aa1aa" letter-spacing="1">
+      <text x="24" y="178">AURORA RD</text>
+      <text x="186" y="120" transform="rotate(90 186 120)">CROTON RD</text>
+      <text x="426" y="60" transform="rotate(90 426 60)">COMMODORE BLVD</text>
+      <text x="466" y="290" font-size="12" fill="#6fae86">EAU GALLIE HIGH</text>
+     </g>
+     <g>
+      <circle cx="300" cy="222" r="30" fill="#f7c600" opacity=".25"><animate attributeName="r" values="16;40;16" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="300" cy="222" r="13" fill="#f7c600"/><circle cx="300" cy="222" r="5" fill="#111"/>
+      <rect x="230" y="246" width="140" height="36" fill="#f7c600"/>
+      <text x="300" y="270" text-anchor="middle" font-family="Chakra Petch,sans-serif" font-weight="700" font-size="16" fill="#111">DEWEY'S</text>
+     </g>
+    </svg>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="-20 -20 40 40" aria-hidden="true"><path class="lg2" fill="#f7c600"/><circle r="6" fill="#111316"/></svg><span><b>DEWEY'S</b><small>TRANSMISSIONS &amp; AUTO REPAIR</small></span></a>
+  <div>1835 Aurora Rd, Melbourne, FL · <a href="tel:+13212590505">(321) 259-0505</a></div>
+  <div>Sample homepage by Knight Growth</div>
+ </div>
+</footer>
+
+<div class="mbar"><a class="btn ln" href="tel:+13212590505">Call</a><button class="btn y" data-book>Book</button></div>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="bkT">
+ <div class="sheet">
+  <div class="sh"><button class="x" id="bkX" aria-label="Close">×</button><span class="kick"><i></i>Book a visit</span><h3 id="bkT">What's it doing?</h3><div class="pr"><i></i><i></i><i></i><i></i></div></div>
+  <div class="sb" id="bkBody">
+   <div data-step="0"><h4>Pick everything that fits</h4><div class="chips" id="svc"></div><div class="fld" style="margin-top:16px"><label for="note">What's the car doing? (optional)</label><textarea id="note" rows="2" placeholder="Shudders around 40 mph, slips into third…"></textarea></div></div>
+   <div data-step="1" hidden><div class="fld"><label for="veh">Year, make and model</label><input id="veh" placeholder="2019 Chevy Silverado" autocomplete="off"></div><div class="fld"><label for="mi">Mileage (optional)</label><input id="mi" inputmode="numeric" placeholder="96,000"></div></div>
+   <div data-step="2" hidden><h4>Pick a weekday</h4><div class="days" id="days"></div><h4>Drop-off time</h4><div class="tslots" id="tslots"></div></div>
+   <div data-step="3" hidden><div class="sum" id="sum"></div><div class="fld"><label for="nm">Your name</label><input id="nm" autocomplete="name"></div><div class="fld"><label for="ph">Phone</label><input id="ph" type="tel" autocomplete="tel" placeholder="(321) 555-0123"></div></div>
+   <p class="err" id="err"></p>
+   <div class="nav2"><button class="back" id="bkBack" type="button">Back</button><button class="btn y" id="bkNext" type="button">Next</button></div>
+  </div>
+  <div class="ok" id="ok" hidden><div class="bigc">✓</div><h3>Request ready</h3><p id="okTxt"></p><p class="fine">This is a sample page, so nothing was sent.</p><button class="btn okb" id="okBtn">Done</button></div>
+ </div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* gear paths */
+function gearPath(t,r,h){const pts=[],step=Math.PI*2/t;for(let i=0;i<t;i++){const a=i*step;[[a,r-h],[a+step*.18,r],[a+step*.48,r],[a+step*.66,r-h]].forEach(([ang,rr])=>pts.push((rr*Math.cos(ang)).toFixed(1)+' '+(rr*Math.sin(ang)).toFixed(1)));}return 'M'+pts.join(' L')+'Z';}
+$$('.gp').forEach(p=>p.setAttribute('d',gearPath(+p.dataset.t,+p.dataset.r,+p.dataset.h)));
+const lg=gearPath(10,19,4);$('#lg').setAttribute('d',lg);$('.lg2').setAttribute('d',lg);
+const g1=$('.g1'),g2=$('.g2');let spin=0;
+(function rot(){spin+=.12+scrollY*0;g1.style.transform=`rotate(${spin+scrollY*.15}deg)`;g2.style.transform=`rotate(${-(spin*1.7+scrollY*.26)}deg)`;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)requestAnimationFrame(rot);})();
+/* hours Mon-Fri 8-4:30 */
+(function(){const d=new Date(),day=d.getDay(),m=d.getHours()*60+d.getMinutes(),wk=day>=1&&day<=5,open=wk&&m>=480&&m<990,sm=innerWidth<700;
+ if(open){$('#odot').classList.add('on');$('#otxt').textContent=sm?'Open now':'Open now · until 4:30 PM';}
+ else if(wk&&m<480)$('#otxt').textContent=sm?'Opens 8 AM':'Opens today at 8 AM';
+ else $('#otxt').textContent=sm?'Closed now':'Closed · opens '+((day===5||day===6)?'Monday':'tomorrow')+' at 8 AM';
+ const n=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+ $('#hrs').innerHTML=[1,2,3,4,5,6,0].map(i=>`<div class="${i===day?'now':''}"><span>${n[i]}${i===day?' (today)':''}</span><span>${i>=1&&i<=5?'8 AM – 4:30 PM':'Closed'}</span></div>`).join('');})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+
+/* shifter */
+const G=[
+ {l:'P',t:'Pull in for a real diagnosis',q:'They are very good with diagnostic of a problem. They will give you a full detail of what needs to be done, and most of all stand behind their work.',w:'Vince S., Google review',svc:'Transmission diagnosis',chip:'Diagnosis',img:0},
+ {l:'R',t:'Reverse a $9,000 verdict',q:'Two different mechanic shops … both said transmission needed replaced. They were honest upfront … he could fix it with a specific method of flushing. Truck runs perfectly now.',w:'GATORman, 2021 Silverado',svc:'Second opinion',chip:'Second opinion',img:3},
+ {l:'N',t:'No pressure to spend',q:'They said drive it a while and see if the problem persists, then bring it back. But no use spending money on it if it was a fluke.',w:'John, Google review',svc:'Shifting problem',chip:'Shifting problem',img:2},
+ {l:'D',t:'Drive home, even from out of town',q:'He was prompt with service, drove my vehicle and explained to me different aspects of the transmission issue, warranties, and even topped off my transmission enough for me to make it home.',w:'Michael G., broke down on I-95',svc:'Transmission diagnosis',chip:'Breakdown help',img:0},
+ {l:'L',t:'Long life for your transmission',q:'Dewey’s performed a preventive maintenance for me at 100,000 miles on 2003 Silverado … Thank you for extending the life of my transmission.',w:'Ron G., Google review',svc:'Fluid service',chip:'Preventive service',img:1}
+];
+let gi=0;const imgs=$$('#pPh img');
+function setG(i,anim){gi=(i+G.length)%G.length;const g=G[gi];
+ $$('#letters button').forEach((b,k)=>b.setAttribute('aria-pressed',k===gi));
+ const k=$('#knob');k.textContent=g.l;const btn=$$('#letters button')[gi];k.style.top=(btn.offsetTop+(btn.offsetHeight-58)/2)+'px';
+ $('#pBig').textContent=g.l;$('#pTitle').textContent=g.t;$('#pQuote').textContent='“'+g.q+'”';$('#pWho').textContent=g.w;$('#pChip').textContent=g.chip;
+ imgs.forEach((im,n)=>im.classList.toggle('off',n!==g.img));
+ if(anim){const el=$('#pInfo');el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap');}}
+$$('#letters button').forEach(b=>b.addEventListener('click',()=>setG(+b.dataset.g,true)));
+$('#letters').addEventListener('keydown',e=>{if(['ArrowDown','ArrowRight'].includes(e.key)){e.preventDefault();setG(gi+1,true);$$('#letters button')[gi].focus();}if(['ArrowUp','ArrowLeft'].includes(e.key)){e.preventDefault();setG(gi-1,true);$$('#letters button')[gi].focus();}});
+setG(0,false);addEventListener('resize',()=>setG(gi,false));
+$('#pBook').addEventListener('click',()=>open(G[gi].svc));
+
+/* review rail */
+const rail=$('#rail');const card=()=>rail.querySelector('.rc').offsetWidth+20;
+$('#rPrev').addEventListener('click',()=>rail.scrollBy({left:-card(),behavior:'smooth'}));
+$('#rNext').addEventListener('click',()=>rail.scrollBy({left:card(),behavior:'smooth'}));
+rail.addEventListener('scroll',()=>{const max=rail.scrollWidth-rail.clientWidth;$('#rProg').style.left=(max?rail.scrollLeft/max*80:0)+'%';});
+
+/* booking */
+const SV=['Transmission diagnosis','Second opinion','Shifting problem','Fluid service','Rebuild quote','Differential','Truck repair','General repair','Something else'];
+const st={step:0,svc:new Set(),day:null,slot:null};
+$('#svc').innerHTML=SV.map(s=>`<button type="button" class="chip" aria-pressed="false" data-s="${s}">${s}</button>`).join('');
+$$('#svc .chip').forEach(c=>c.addEventListener('click',()=>{const s=c.dataset.s;st.svc.has(s)?st.svc.delete(s):st.svc.add(s);c.setAttribute('aria-pressed',st.svc.has(s));}));
+const titles=["What's it doing?",'What are you driving?','When works for you?','Almost done'];
+const DAYS=(()=>{const o=[],d=new Date();d.setHours(12,0,0,0);while(o.length<8){d.setDate(d.getDate()+1);if(d.getDay()>=1&&d.getDay()<=5)o.push(new Date(d));}return o;})();
+const fmtL=d=>d.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'});
+$('#days').innerHTML=DAYS.map((d,i)=>`<button type="button" class="day" aria-pressed="false" data-i="${i}"><small>${d.toLocaleDateString('en-US',{weekday:'short'})}</small><b>${d.getDate()}</b></button>`).join('');
+$$('#days .day').forEach(b=>b.addEventListener('click',()=>{st.day=+b.dataset.i;$$('#days .day').forEach(x=>x.setAttribute('aria-pressed',x===b));}));
+const SL=[['Morning','8:00 AM'],['Late morning','10:30 AM'],['Afternoon','1:00 PM']];
+$('#tslots').innerHTML=SL.map((s,i)=>`<button type="button" class="tslot" aria-pressed="false" data-i="${i}">${s[0]}<small>${s[1]}</small></button>`).join('');
+$$('#tslots .tslot').forEach(b=>b.addEventListener('click',()=>{st.slot=+b.dataset.i;$$('#tslots .tslot').forEach(x=>x.setAttribute('aria-pressed',x===b));}));
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function show(){$$('[data-step]').forEach(s=>s.hidden=+s.dataset.step!==st.step);$$('.pr i').forEach((p,i)=>p.classList.toggle('on',i<=st.step));
+ $('#bkT').textContent=titles[st.step];$('#bkBack').style.visibility=st.step?'visible':'hidden';$('#bkNext').textContent=st.step===3?'Send request':'Next';$('#err').textContent='';
+ if(st.step===3){const mi=$('#mi').value.trim();$('#sum').innerHTML=`<div><span>Work</span><b>${esc([...st.svc].join(', '))}</b></div><div><span>Vehicle</span><b>${esc($('#veh').value)}${mi?', '+esc(mi)+' mi':''}</b></div><div><span>Drop-off</span><b>${fmtL(DAYS[st.day])}, ${SL[st.slot][1]}</b></div>`;}}
+function open(pre){st.step=0;st.svc.clear();st.day=null;st.slot=null;$$('#svc .chip,#days .day,#tslots .tslot').forEach(c=>c.setAttribute('aria-pressed','false'));
+ if(pre&&SV.includes(pre)){st.svc.add(pre);$(`#svc .chip[data-s="${pre}"]`).setAttribute('aria-pressed','true');}
+ $('#bkBody').hidden=false;$('#ok').hidden=true;show();$('#ov').classList.add('on');document.body.style.overflow='hidden';setTimeout(()=>$('#bkX').focus(),50);}
+function close(){$('#ov').classList.remove('on');document.body.style.overflow='';}
+$$('[data-book]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.book)));
+$('#bkX').addEventListener('click',close);$('#okBtn').addEventListener('click',close);
+$('#ov').addEventListener('click',e=>{if(e.target.id==='ov')close();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+$('#bkBack').addEventListener('click',()=>{if(st.step){st.step--;show();}});
+$('#bkNext').addEventListener('click',()=>{const err=m=>$('#err').textContent=m;
+ if(st.step===0&&!st.svc.size)return err('Pick at least one thing so the shop knows what to look at.');
+ if(st.step===1&&$('#veh').value.trim().length<3)return err('Add your year, make and model.');
+ if(st.step===2&&(st.day===null||st.slot===null))return err('Pick a day and a drop-off time.');
+ if(st.step===3){if($('#nm').value.trim().length<2)return err('Add your name.');if($('#ph').value.replace(/\D/g,'').length<10)return err('Add a phone number so the shop can call you back.');
+  $('#okTxt').textContent=`${$('#nm').value.trim()}, the shop would call you to confirm ${fmtL(DAYS[st.day])} at ${SL[st.slot][1]}.`;$('#bkBody').hidden=true;$('#ok').hidden=false;$('#bkT').textContent='All set';$$('.pr i').forEach(p=>p.classList.add('on'));return;}
+ st.step++;show();});
+
+/* swipe progress for phone carousels */
+['.bench .grid'].forEach(q=>{const el=document.querySelector(q);if(!el)return;const w=document.createElement('div');w.className='swp';w.innerHTML='<i><b></b></i><span>Swipe</span>';el.after(w);const b=w.querySelector('b');
+ const up=()=>{const max=el.scrollWidth-el.clientWidth;const vis=el.clientWidth/el.scrollWidth;b.style.width=(vis*100)+'%';b.style.transform=`translateX(${max>0?(el.scrollLeft/max)*((1/vis)-1)*100:0}%)`;};
+ el.addEventListener('scroll',up,{passive:true});addEventListener('resize',up);up();});
+</script>
+</body>
+</html>

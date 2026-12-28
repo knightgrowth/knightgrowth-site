@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wolf Auto Service · West Melbourne, FL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Lora:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#050d18;--ink2:#0a1828;--ink3:#10243b;--blue:#1868c4;--blue2:#2a80e6;--sky:#74b4f4;--cream:#f2ead7;--mut:#9cb0c6;--line:rgba(116,180,244,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:#e9eef5;font:400 16px/1.6 Sora,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,100% - 40px);margin:0 auto}
+.lbl{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);margin-bottom:14px}
+.lbl:before{content:"";width:22px;height:2px;background:var(--blue2);border-radius:2px}
+h2{font-weight:800;font-size:clamp(32px,5.6vw,58px);line-height:1.02;letter-spacing:-.035em}
+h2 em{font-style:normal;color:var(--sky)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 28px;border-radius:999px;font-weight:700;font-size:16px;border:0;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:active{transform:scale(.97)}
+.btn-b{background:var(--blue);color:#fff;box-shadow:0 14px 34px -12px rgba(24,104,196,.95)}
+.btn-b:hover{background:var(--blue2)}
+.btn-g{background:rgba(255,255,255,.07);color:#fff;border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.btn-g:hover{background:rgba(255,255,255,.14)}
+.btn svg{width:18px;height:18px}
+
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.s{background:rgba(5,13,24,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;min-width:0}
+.logo svg{width:36px;height:36px;flex:none}
+.logo b{display:block;font-weight:800;font-size:16px;letter-spacing:.05em;line-height:1}
+.logo small{display:block;font-size:10px;letter-spacing:.22em;color:var(--sky);margin-top:5px}
+.hr{display:flex;gap:10px;align-items:center}
+.lang{display:flex;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;color:#c9d6e4;font-size:12px;font-weight:700;letter-spacing:.06em;height:30px;padding:0 11px;border-radius:999px;transition:background .25s,color .25s}
+.lang button[aria-pressed=true]{background:var(--cream);color:var(--ink)}
+.hcall{display:none}
+
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 52px;overflow:hidden}
+.hero .bg{position:absolute;inset:0;overflow:hidden}
+.hero .bg img{width:100%;height:100% !important;object-fit:cover;object-position:30% 50%;filter:brightness(1.35) saturate(.8);animation:pan 24s ease-in-out infinite alternate}
+@keyframes pan{from{transform:scale(1.05)}to{transform:scale(1.15) translateX(2%)}}
+.hero .bg:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 30%,rgba(42,128,230,.38),transparent 46%),linear-gradient(180deg,rgba(5,13,24,.35) 0%,rgba(5,13,24,.2) 35%,rgba(5,13,24,.85) 72%,var(--ink) 100%)}
+.hero .in{position:relative;z-index:2}
+.hello{display:flex;gap:10px;align-items:center;margin-bottom:22px;flex-wrap:wrap}
+.hello span{font:italic 600 clamp(20px,2.6vw,24px)/1 Lora,serif;color:var(--cream);opacity:.45;transition:opacity .5s,color .5s;cursor:pointer}
+.hello span.on{opacity:1;color:#fff}
+.hello i{width:5px;height:5px;border-radius:50%;background:var(--blue2)}
+.hero h1{font-weight:800;font-size:clamp(44px,11vw,104px);line-height:.95;letter-spacing:-.05em;max-width:11ch}
+.hero h1 em{font-style:normal;color:var(--sky)}
+.hero p.sub{max-width:520px;color:#cbd7e5;font-size:clamp(16px,2.2vw,19px);margin:20px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hmeta{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chip{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:600;background:rgba(5,13,24,.55);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px}
+.chip b{color:#ffc94a}
+.dot{width:8px;height:8px;border-radius:50%;background:#7c8a9b}
+.dot.on{background:#43d17a;box-shadow:0 0 0 0 rgba(67,209,122,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(67,209,122,0)}100%{box-shadow:0 0 0 0 rgba(67,209,122,0)}}
+.swap{transition:opacity .28s,transform .28s}
+.swap.out{opacity:0;transform:translateY(8px)}
+
+.band{position:relative;background:linear-gradient(180deg,#1868c4,#0f4f9c);overflow:hidden}
+.band svg.wave{position:absolute;left:0;right:0;top:0;width:100%;height:30px}
+.band .wrap{position:relative;display:grid;grid-template-columns:repeat(3,1fr);padding:42px 0 30px}
+.band .s{text-align:center;padding:0 6px;min-width:0}
+.band .s+.s{border-left:1px solid rgba(255,255,255,.25)}
+.band b{display:block;font-weight:800;font-size:clamp(26px,5.4vw,42px);letter-spacing:-.03em;line-height:1.05;color:#fff;text-shadow:0 2px 12px rgba(5,40,90,.35)}
+.band span{display:block;font-size:12px;font-weight:600;color:#e6f0fb;margin-top:5px;line-height:1.35}
+
+section{padding:96px 0}
+
+.svc .top{display:grid;gap:16px;margin-bottom:40px}
+.svc .top p{color:var(--mut);max-width:480px}
+.cards{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 18px;margin:0 -20px;scrollbar-width:none}
+.cards::-webkit-scrollbar{display:none}
+.cd{position:relative;scroll-snap-align:center;border-radius:22px;overflow:hidden;aspect-ratio:4/5;min-width:0;background:var(--ink2);border:1px solid var(--line)}
+.cd img{position:absolute;inset:0;width:100%;height:100% !important;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.cd:hover img{transform:scale(1.07)}
+.cd:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,13,24,0) 35%,rgba(5,13,24,.92) 100%)}
+.cd div{position:absolute;left:20px;right:20px;bottom:20px;z-index:2}
+.cd i{font-style:normal;display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sky);background:rgba(5,13,24,.6);border:1px solid var(--line);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.cd h3{font-weight:800;font-size:22px;letter-spacing:-.02em;line-height:1.15}
+.cd p{color:#c4d1df;font-size:14px;margin-top:6px}
+.swipe{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mut);margin-top:4px}
+.swipe b{display:block;width:40px;height:2px;background:var(--line);position:relative;overflow:hidden}
+.swipe b:after{content:"";position:absolute;inset:0;width:40%;background:var(--sky);animation:sw 1.8s ease-in-out infinite}
+@keyframes sw{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
+
+.fern{background:var(--ink2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fg{display:grid;gap:34px;align-items:center}
+.stack{position:relative;min-width:0;aspect-ratio:1/1;width:100%;max-width:560px}
+.stack figure{position:absolute;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.8);border:1px solid var(--line)}
+.stack figure img{width:100%;height:100% !important;object-fit:cover}
+.stack .a{left:0;top:0;width:78%;height:70%}
+.stack .b{right:0;bottom:0;width:56%;height:56%;border:5px solid var(--ink2)}
+.stack .tag{position:absolute;left:14px;top:14px;z-index:3;background:var(--cream);color:var(--ink);font-size:12px;font-weight:700;padding:7px 12px;border-radius:999px}
+.fq{min-width:0}
+.fq h2{margin-bottom:18px}
+.fq>p{color:#c0cddb;max-width:500px}
+.name{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 26px}
+.name span{font:italic 500 15px/1.4 Lora,serif;color:var(--cream);background:rgba(116,180,244,.08);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.name span small{display:block;font:600 11px/1.3 Sora,sans-serif;color:var(--mut);margin-top:4px;letter-spacing:.02em}
+
+.steps{display:grid;gap:22px;margin-top:40px}
+.st{position:relative;border-left:2px solid var(--line);padding:4px 0 4px 26px;min-width:0}
+.st:before{content:"";position:absolute;left:-2px;top:0;width:2px;height:0;background:var(--sky);transition:height 1s ease}
+.st.lit:before{height:100%}
+.st .n{font-size:13px;font-weight:800;color:var(--sky);letter-spacing:.1em}
+.st h3{font-weight:800;font-size:24px;letter-spacing:-.02em;margin:4px 0 6px}
+.st p{color:#b9c7d7;font-size:15px;max-width:340px}
+
+.strip{overflow:hidden;padding:0 0 96px}
+.track{display:flex;gap:14px;width:max-content;animation:roll 46s linear infinite}
+@keyframes roll{to{transform:translateX(-50%)}}
+.track figure{width:clamp(220px,30vw,360px);aspect-ratio:4/3;border-radius:18px;overflow:hidden;flex:none;border:1px solid var(--line)}
+.track figure img{width:100%;height:100% !important;object-fit:cover}
+
+.rev{position:relative;overflow:hidden;background:var(--cream);color:var(--ink)}
+.rev .lbl{color:var(--blue)}
+.rg{display:grid;gap:34px;align-items:center}
+.rq{position:relative;min-height:280px}
+.rq blockquote{position:absolute;inset:0 0 auto;opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s;pointer-events:none}
+.rq blockquote.on{opacity:1;transform:none;pointer-events:auto}
+.rq p{font:italic 500 clamp(24px,4.4vw,38px)/1.28 Lora,Georgia,serif;letter-spacing:-.01em}
+.rq cite{display:block;font-style:normal;font-weight:700;font-size:14px;margin-top:20px}
+.rq cite span{color:#5b6b7e;font-weight:400}
+.stars{color:#e0a400;letter-spacing:2px;font-size:15px;margin-bottom:14px}
+.rnav{display:flex;align-items:center;gap:14px;margin-top:8px}
+.rnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--ink);background:none;display:grid;place-items:center}
+.rnav button:hover{background:var(--ink);color:var(--cream)}
+.bars{display:flex;gap:6px;flex:1}
+.bars i{flex:1;height:3px;background:rgba(5,13,24,.15);border-radius:3px;overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:var(--blue)}
+.bars i.on b{animation:fill 6.5s linear forwards}
+.bars i.done b{width:100%}
+@keyframes fill{to{width:100%}}
+.ph{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5;max-height:560px;box-shadow:0 30px 60px -30px rgba(5,13,24,.6);min-width:0}
+.ph img{width:100%;height:100% !important;object-fit:cover}
+.ph figcaption{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(5,13,24,.84);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.45}
+.ph figcaption b{display:block;font-size:11px;color:var(--sky);letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px}
+.gnote{margin-top:26px;font-size:13px;color:#5b6b7e}
+
+.plan{position:relative;padding:0;overflow:hidden}
+.plan .pbg{position:absolute;inset:0}
+.plan .pbg img{width:100%;height:100% !important;object-fit:cover;filter:grayscale(.4)}
+.plan .pbg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,104,196,.96),rgba(24,104,196,.84) 55%,rgba(24,104,196,.6))}
+.plan .wrap{position:relative;display:grid;gap:20px;padding:58px 0}
+.plan h3{font-weight:800;font-size:clamp(26px,4.4vw,40px);letter-spacing:-.03em;line-height:1.08;max-width:16ch}
+.plan p{color:#e2eefb;max-width:540px;margin-top:10px}
+
+.vg{display:grid;gap:28px}
+.shop{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);min-width:0}
+.shop img{width:100%;aspect-ratio:1116/813;object-fit:cover}
+.shop span{position:absolute;left:14px;top:14px;background:rgba(5,13,24,.82);font-size:12px;font-weight:700;padding:7px 12px;border-radius:999px}
+.info{min-width:0}
+.info h2{margin-bottom:22px}
+.addr{font-size:18px;font-weight:600;line-height:1.45;margin-bottom:6px}
+.addr small{display:block;font-weight:400;font-size:14px;color:var(--mut)}
+.links{display:flex;gap:18px;margin:16px 0 28px;flex-wrap:wrap}
+.links a{color:var(--sky);font-weight:600;font-size:15px;border-bottom:1px solid rgba(116,180,244,.4);padding-bottom:2px}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.wk div{border:1px solid var(--line);border-radius:12px;padding:10px 2px;text-align:center;font-size:11px;color:var(--mut);min-width:0;line-height:1.35}
+.wk div b{display:block;font-size:12px;color:#e9eef5;margin-bottom:4px}
+.wk div.op{background:rgba(24,104,196,.14)}
+.wk div.td{border-color:var(--sky);box-shadow:inset 0 0 0 1px var(--sky)}
+
+.book{position:relative;background:var(--ink2);border-top:1px solid var(--line);overflow:hidden}
+.book:before{content:"";position:absolute;right:-180px;top:-180px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(42,128,230,.22),transparent 65%)}
+.bk{position:relative;display:grid;gap:34px}
+.bk .side p{color:var(--mut);margin-top:16px;max-width:400px}
+.mini{display:flex;gap:10px;margin-top:26px;max-width:420px}
+.mini img{width:31%;aspect-ratio:1/1;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
+.card{background:rgba(5,13,24,.85);border:1px solid var(--line);border-radius:26px;padding:26px 22px;min-width:0}
+.card .lb{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#cfdbe8;margin:18px 0 9px}
+.card .lb:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button,.lg button{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);color:#e9eef5;border-radius:999px;height:42px;padding:0 15px;font-size:14px;font-weight:600;transition:background .2s,border-color .2s,color .2s}
+.chips button[aria-pressed=true],.lg button[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:var(--ink)}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.days button{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);border-radius:14px;padding:10px 0;font-size:11px;font-weight:600;line-height:1.3;color:var(--mut);transition:all .2s}
+.days button b{display:block;font-size:20px;color:#fff}
+.days button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#d8e8fb}
+.lg{display:flex;gap:8px;flex-wrap:wrap}
+input{width:100%;height:50px;border-radius:14px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);color:#fff;font:inherit;font-size:16px;padding:0 15px}
+input:focus{outline:none;border-color:var(--sky);box-shadow:0 0 0 3px rgba(116,180,244,.2)}
+input::placeholder{color:#6f8399}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.two>div{min-width:0}
+#err{color:#ff9d8a;font-size:14px;min-height:22px;margin:14px 0 4px}
+.card .btn{width:100%}
+#done{display:none;text-align:center;padding:26px 6px}
+#done.on{display:block;animation:pop .5s}
+@keyframes pop{from{opacity:0;transform:scale(.96)}}
+#done .ck{width:64px;height:64px;border-radius:50%;background:var(--sky);color:var(--ink);display:grid;place-items:center;margin:0 auto 18px;font-size:30px;font-weight:800}
+#done h3{font-size:24px;font-weight:800;letter-spacing:-.02em;margin-bottom:10px}
+#done p{color:#c0cddb}
+#done small{display:block;color:var(--mut);font-size:13px;margin-top:16px}
+
+footer{padding:40px 0 110px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+footer .wrap{display:grid;gap:10px}
+footer b{color:#e9eef5}
+
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:grid;grid-template-columns:1fr 1fr;gap:8px;transform:translateY(130%);transition:transform .35s}
+.dock.on{transform:none}
+.dock .btn{height:52px;font-size:15px;padding:0 10px}
+.dock .btn-g{background:rgba(10,24,40,.94)}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .85s cubic-bezier(.2,.7,.2,1),transform .85s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (min-width:760px){
+ .hcall{display:inline-flex;height:42px;padding:0 18px;font-size:14px}
+ .svc .top{grid-template-columns:1.1fr 1fr;align-items:end}
+ .cards{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);grid-auto-columns:auto;overflow:visible;padding:0;margin:0}
+ .cd{aspect-ratio:4/4.4}
+ .cd.wide{grid-column:span 2;aspect-ratio:auto}
+ .swipe{display:none}
+ .fg{grid-template-columns:1fr 1fr;gap:70px}
+ .steps{grid-template-columns:repeat(3,1fr);gap:28px}
+ .rg{grid-template-columns:1.25fr .75fr;gap:60px}
+ .plan .wrap{grid-template-columns:1fr auto;align-items:center;padding:80px 0}
+ .vg{grid-template-columns:1.1fr .9fr;align-items:center;gap:50px}
+ .bk{grid-template-columns:.8fr 1.2fr;align-items:start;gap:60px}
+ .card{padding:34px}
+ .dock{display:none}
+ footer{padding-bottom:40px}
+ footer .wrap{grid-template-columns:1fr auto}
+ section{padding:124px 0}
+}
+@media (max-width:759px){.hero .bg img{object-position:24% 50%}}
+@media (max-width:380px){.lang button{padding:0 8px}.logo small{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Wolf Auto Service">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 5l8 9h8l8-9 1 15-4 9-9 7-9-7-4-9z" fill="#1868c4"/><path d="M14 22l4 3h4l4-3-2 7-4 3-4-3z" fill="#f2ead7"/><circle cx="15" cy="19" r="1.6" fill="#f2ead7"/><circle cx="25" cy="19" r="1.6" fill="#f2ead7"/></svg>
+      <span><b>WOLF AUTO</b><small>WEST MELBOURNE</small></span>
+    </a>
+    <div class="hr">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="es" aria-pressed="false">ES</button><button type="button" data-l="pt" aria-pressed="false">PT</button>
+      </div>
+      <a class="btn btn-b hcall" href="tel:+13215575121">(321) 557-5121</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="bg"><img src="img/hero.jpg" alt="Mechanic working on an engine in a dark shop" width="1440" height="813"></div>
+  <div class="wrap in">
+    <div class="hello" id="hello"><span data-w="en">Hello</span><i></i><span data-w="es">Hola</span><i></i><span data-w="pt">Olá</span></div>
+    <h1 class="swap" id="h1"></h1>
+    <p class="sub swap" id="sub"></p>
+    <div class="cta">
+      <a class="btn btn-b swap" href="#book" data-t="cta1"></a>
+      <a class="btn btn-g" href="tel:+13215575121"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span data-t="call">Call (321) 557-5121</span></a>
+    </div>
+    <div class="hmeta">
+      <span class="chip"><span class="dot" id="odot"></span><span id="otxt">Checking hours</span></span>
+      <span class="chip"><b>★ 5.0</b><span data-t="t1"></span></span>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-label="Shop facts">
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 H1440 V40 C 1080 110, 720 10, 360 70 S 0 60, 0 60Z" fill="#f2ead7"/><path d="M0 60 C 360 70, 720 10, 1080 110 S 1440 40,1440 40 V64 C 1080 130, 720 34, 360 92 S 0 84,0 84Z" fill="#74b4f4" opacity=".55"/></svg>
+  <div class="wrap">
+    <div class="s"><b>20+</b><span data-t="t2"></span></div>
+    <div class="s"><b>5.0★</b><span data-t="t1"></span></div>
+    <div class="s"><b>3</b><span data-t="t3"></span></div>
+  </div>
+</div>
+
+<section class="svc">
+  <div class="wrap">
+    <div class="top rv">
+      <div><span class="lbl" data-t="svk"></span><h2 class="swap" data-t="svh"></h2></div>
+      <p data-t="svp"></p>
+    </div>
+    <div class="cards" id="cards">
+      <article class="cd rv"><img src="img/head.jpg" alt="Engine head being worked on" width="1270" height="700" loading="lazy"><div><i data-t="c1t"></i><h3 data-t="c1h"></h3><p data-t="c1p"></p></div></article>
+      <article class="cd rv"><img src="img/f150.jpg" alt="A customer's pickup after an oil change at Wolf Auto" width="608" height="813" loading="lazy"><div><i data-t="c2t"></i><h3 data-t="c2h"></h3><p data-t="c2p"></p></div></article>
+      <article class="cd rv"><img src="img/elec.jpg" alt="Mechanic connecting a wiring harness" width="1440" height="813" loading="lazy"><div><i data-t="c3t"></i><h3 data-t="c3h"></h3><p data-t="c3p"></p></div></article>
+      <article class="cd rv"><img src="img/under.jpg" alt="Mechanic checking suspension under a lifted car" width="1440" height="813" loading="lazy"><div><i data-t="c4t"></i><h3 data-t="c4h"></h3><p data-t="c4p"></p></div></article>
+      <article class="cd wide rv"><img src="img/tech.jpg" alt="Smiling mechanic leaning over an open hood" width="1100" height="740" loading="lazy"><div><i data-t="c5t"></i><h3 data-t="c5h"></h3><p data-t="c5p"></p></div></article>
+    </div>
+    <div class="swipe"><b></b><span data-t="swipe"></span></div>
+  </div>
+</section>
+
+<section class="fern">
+  <div class="wrap fg">
+    <div class="stack rv">
+      <figure class="a"><img src="img/front.jpg" alt="Wolf Auto Service, Unit D at 60 Sunset Dr" width="1116" height="813" loading="lazy"></figure>
+      <figure class="b"><img src="img/head.jpg" alt="" width="1270" height="700" loading="lazy"></figure>
+      <span class="tag" data-t="unit"></span>
+    </div>
+    <div class="fq rv">
+      <span class="lbl" data-t="fk"></span>
+      <h2 class="swap" data-t="fh"></h2>
+      <p data-t="fp"></p>
+      <div class="name">
+        <span>“Fernando is the best!”<small>Edward A.</small></span>
+        <span>“Awesome guy, great mechanic!”<small>Alex H.</small></span>
+        <span>“Fernando is a great guy!”<small>Hamza A.</small></span>
+      </div>
+      <a class="btn btn-b" href="#book" data-t="fb"></a>
+    </div>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <span class="lbl rv" data-t="howk"></span>
+    <h2 class="rv swap" data-t="howh"></h2>
+    <div class="steps" id="steps">
+      <div class="st rv"><span class="n">01</span><h3 data-t="s1h"></h3><p data-t="s1p"></p></div>
+      <div class="st rv"><span class="n">02</span><h3 data-t="s2h"></h3><p data-t="s2p"></p></div>
+      <div class="st rv"><span class="n">03</span><h3 data-t="s3h"></h3><p data-t="s3p"></p></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section class="rev">
+  <div class="wrap rg">
+    <div class="rv">
+      <span class="lbl" data-t="revk"></span>
+      <div class="rq" id="rq">
+        <blockquote class="on"><div class="stars">★★★★★</div><p>“He was such an honest and knowledgeable human. I don't think I could trust my car with anyone else.”</p><cite>Jessica K <span>· Google review</span></cite></blockquote>
+        <blockquote><div class="stars">★★★★★</div><p>“Fernando will explain what is wrong and how it needs to be fixed. He always tries to find the lowest price on parts.”</p><cite>Gerardo De Jesus <span>· Google review</span></cite></blockquote>
+        <blockquote><div class="stars">★★★★★</div><p>“Always available for me to pick his brain about a problem with my Jeep. Friendly service at its finest!”</p><cite>Chris Chapman <span>· Google review</span></cite></blockquote>
+        <blockquote><div class="stars">★★★★★</div><p>“Been going to Fernando for over 10 years. He always helps in an emergency and is very accommodating.”</p><cite>Elaine Stueber <span>· Google review</span></cite></blockquote>
+      </div>
+      <div class="rnav"><button type="button" id="rp" aria-label="Previous review">←</button><div class="bars" id="bars"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div><button type="button" id="rn" aria-label="Next review">→</button></div>
+      <p class="gnote" data-t="gnote"></p>
+    </div>
+    <figure class="ph rv">
+      <img src="img/f150.jpg" alt="A customer's white pickup truck" width="608" height="813" loading="lazy">
+      <figcaption><b>Edward A. · Google review</b>“Thank you to Wolf Auto for the oil change on my F-150! You won’t be disappointed!”</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="plan">
+  <div class="pbg"><img src="img/under.jpg" alt="" width="1440" height="813" loading="lazy"></div>
+  <div class="wrap">
+    <div><h3 data-t="plh"></h3><p data-t="plp"></p></div>
+    <a class="btn btn-g" href="tel:+13215575121" data-t="plb"></a>
+  </div>
+</section>
+
+<section class="visit">
+  <div class="wrap vg">
+    <figure class="shop rv"><img src="img/front.jpg" alt="Wolf Auto Service, Unit D at 60 Sunset Dr" width="1116" height="813" loading="lazy"><span data-t="unit"></span></figure>
+    <div class="info rv">
+      <span class="lbl" data-t="visk"></span>
+      <h2 data-t="vish"></h2>
+      <p class="addr">60 Sunset Dr, Suite D<br>West Melbourne, FL 32904<small data-t="near"></small></p>
+      <div class="links"><a href="https://www.google.com/maps/search/?api=1&amp;query=60+Sunset+Dr+Ste+D+West+Melbourne+FL+32904" target="_blank" rel="noopener" data-t="dir"></a><a href="tel:+13215575121">(321) 557-5121</a></div>
+      <div class="wk" id="wk"></div>
+    </div>
+  </div>
+</section>
+
+<section class="book" id="book">
+  <div class="wrap bk">
+    <div class="side rv">
+      <span class="lbl" data-t="bkk"></span>
+      <h2 class="swap" data-t="bkh"></h2>
+      <p data-t="bkp"></p>
+      <div class="mini"><img src="img/head.jpg" alt="" loading="lazy" width="1270" height="700"><img src="img/elec.jpg" alt="" loading="lazy" width="1440" height="813"><img src="img/f150.jpg" alt="" loading="lazy" width="608" height="813"></div>
+    </div>
+    <div class="card rv">
+      <form id="fo" novalidate>
+        <span class="lb" data-t="f1"></span>
+        <div class="chips" id="chips"></div>
+        <label class="lb" for="veh" data-t="f2"></label><input id="veh" placeholder="2018 F-150" autocomplete="off">
+        <span class="lb" data-t="f3"></span>
+        <div class="days" id="days"></div>
+        <span class="lb" data-t="f4"></span>
+        <div class="lg" id="lg"><button type="button" data-v="English" aria-pressed="true">English</button><button type="button" data-v="Español" aria-pressed="false">Español</button><button type="button" data-v="Português" aria-pressed="false">Português</button></div>
+        <div class="two"><div><label class="lb" for="nm" data-t="f5"></label><input id="nm" autocomplete="name"></div><div><label class="lb" for="tel" data-t="f6"></label><input id="tel" type="tel" inputmode="tel" autocomplete="tel"></div></div>
+        <p id="err" role="alert"></p>
+        <button class="btn btn-b" type="submit" data-t="send"></button>
+      </form>
+      <div id="done"><div class="ck">✓</div><h3 data-t="dh"></h3><p id="dtxt"></p><small>This is a sample page, so nothing was sent.</small></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Wolf Auto Service LLC</b> · 60 Sunset Dr Ste D, West Melbourne, FL 32904 · (321) 557-5121</div>
+    <div>Sample homepage by Knight Growth</div>
+  </div>
+</footer>
+
+<div class="dock" id="dock"><a class="btn btn-g" href="tel:+13215575121" data-t="call2">Call</a><a class="btn btn-b" href="#book" data-t="cta1"></a></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const T={
+en:{call:'Call (321) 557-5121',call2:'Call',h1:'Honest repairs. <em>In your language.</em>',sub:'A West Melbourne shop with over 20 years of experience, from routine maintenance to complex diagnostics. Service in English, Spanish and Portuguese.',cta1:'Book a visit',t1:'16 Google reviews',t2:'years of experience',t3:'languages spoken',svk:'What we fix',svh:'Small jobs, big jobs, <em>done right.</em>',svp:'From routine maintenance to complex diagnostics, every car and truck gets the same care.',c1t:'Diagnostics',c1h:'Engine trouble, found fast',c1p:'Check engine lights and rough running traced to the real cause.',c2t:'Maintenance',c2h:'Oil changes and upkeep',c2p:'Full synthetic oil changes, filters and fluids for cars and trucks.',c3t:'Electrical',c3h:'Batteries, wiring and no-starts',c3p:'Charging problems and electrical faults tracked down.',c4t:'Brakes and suspension',c4h:'Stops and steers like it should',c4p:'Pads, rotors, shocks and steering parts.',c5t:'Emergencies',c5h:'Stuck? Call before you tow.',c5p:'Customers say the shop has fit them in when they were in a bind.',swipe:'Swipe to see more',unit:'Look for Unit D',fk:'Ask for Fernando',fh:'The name in almost every review.',fp:'Some customers have trusted Fernando with their cars for over 10 years. They say the same things: he explains the problem, finds fair prices on parts, and makes room when there is an emergency.',fb:'Book with Fernando',howk:'How a visit works',howh:'You hear the plan <em>before</em> anything gets fixed.',s1h:'We find it',s1p:'Bring it in or tell us what it is doing. We track down the real cause first.',s2h:'We explain it',s2p:'A plain answer on what is wrong and what it takes, before any work starts.',s3h:'We fix it right',s3p:'Quality parts at a fair price, and back on the road as soon as it is done.',revk:'What drivers say',gnote:'5.0 stars from all 16 Google reviews.',plh:'Big repair you didn’t plan for?',plp:'Wolf Auto works with Koalafi for easy payment plans on unexpected repairs. Ask about it when you call.',plb:'Ask about payment plans',visk:'Visit the shop',vish:'Just off US-192.',near:'On Sunset Dr, south of W New Haven Ave',dir:'Get directions',bkk:'Book a visit',bkh:'Tell us what’s going on.',bkp:'Pick a day and the language you’d like to talk in. The shop calls you back to set the time.',f1:'What does it need?',f2:'Year, make and model',f3:'Pick a day',f4:'Talk to me in',f5:'Name',f6:'Phone',send:'Send to Wolf Auto',dh:'Got it.',iss:['Oil change','Check engine light','Brakes','A/C','Strange noise','Something else'],e1:'Pick what it needs.',e2:'Add the year, make and model.',e3:'Pick a day.',e4:'Add your name.',e5:'Add a phone number so the shop can call you back.',ok:(n,v,d,l)=>`${n}, your ${v} is down for ${d}. The shop would call you back in ${l} to confirm the time.`,op:'Open now, until 6 PM',ot:'Opens today at 8 AM',cl:w=>`Closed now. Opens ${w} at 8 AM`,tm:'tomorrow',mon:'Monday',closed:'Closed'},
+es:{call:'Llamar (321) 557-5121',call2:'Llamar',h1:'Reparaciones honestas. <em>En su idioma.</em>',sub:'Un taller de West Melbourne con más de 20 años de experiencia, desde el mantenimiento de rutina hasta diagnósticos complejos. Atención en inglés, español y portugués.',cta1:'Reservar visita',t1:'16 reseñas en Google',t2:'años de experiencia',t3:'idiomas',svk:'Lo que reparamos',svh:'Trabajos chicos y grandes, <em>bien hechos.</em>',svp:'Desde el mantenimiento de rutina hasta diagnósticos complejos, cada auto y camioneta recibe el mismo cuidado.',c1t:'Diagnóstico',c1h:'Fallas de motor, encontradas rápido',c1p:'Luz de motor y fallas rastreadas hasta la causa real.',c2t:'Mantenimiento',c2h:'Cambios de aceite y servicio',c2p:'Aceite sintético, filtros y fluidos para autos y camionetas.',c3t:'Eléctrico',c3h:'Baterías, cableado y arranque',c3p:'Problemas de carga y fallas eléctricas localizadas.',c4t:'Frenos y suspensión',c4h:'Que frene y gire como debe',c4p:'Pastillas, discos, amortiguadores y dirección.',c5t:'Emergencias',c5h:'¿Varado? Llame antes de remolcar.',c5p:'Los clientes cuentan que el taller los atendió cuando más lo necesitaban.',swipe:'Deslice para ver más',unit:'Busque la Unidad D',fk:'Pregunte por Fernando',fh:'El nombre en casi todas las reseñas.',fp:'Algunos clientes le confían sus autos a Fernando desde hace más de 10 años. Todos dicen lo mismo: explica el problema, busca buenos precios en piezas y hace espacio cuando hay una emergencia.',fb:'Reservar con Fernando',howk:'Cómo es una visita',howh:'Usted conoce el plan <em>antes</em> de cualquier reparación.',s1h:'Lo encontramos',s1p:'Tráigalo o cuéntenos qué hace. Primero buscamos la causa real.',s2h:'Se lo explicamos',s2p:'Una respuesta clara de qué está mal y qué hace falta, antes de empezar.',s3h:'Lo arreglamos bien',s3p:'Piezas de calidad a buen precio, y de vuelta a la carretera en cuanto esté listo.',revk:'Lo que dicen los clientes',gnote:'5.0 estrellas en las 16 reseñas de Google. Reseñas en inglés.',plh:'¿Una reparación grande que no esperaba?',plp:'Wolf Auto trabaja con Koalafi para ofrecer planes de pago fáciles en reparaciones inesperadas. Pregunte cuando llame.',plb:'Preguntar por planes de pago',visk:'Visite el taller',vish:'A un paso de la US-192.',near:'En Sunset Dr, al sur de W New Haven Ave',dir:'Cómo llegar',bkk:'Reservar visita',bkh:'Cuéntenos qué le pasa.',bkp:'Elija un día y el idioma en que prefiere hablar. El taller le llamará para fijar la hora.',f1:'¿Qué necesita?',f2:'Año, marca y modelo',f3:'Elija un día',f4:'Hábleme en',f5:'Nombre',f6:'Teléfono',send:'Enviar a Wolf Auto',dh:'Recibido.',iss:['Cambio de aceite','Luz de motor','Frenos','Aire acondicionado','Ruido extraño','Otra cosa'],e1:'Elija lo que necesita.',e2:'Escriba el año, la marca y el modelo.',e3:'Elija un día.',e4:'Escriba su nombre.',e5:'Escriba un teléfono para que el taller le llame.',ok:(n,v,d,l)=>`${n}, su ${v} queda apuntado para el ${d}. El taller le llamaría en ${l} para confirmar la hora.`,op:'Abierto ahora, hasta las 6 PM',ot:'Abre hoy a las 8 AM',cl:w=>`Cerrado ahora. Abre ${w} a las 8 AM`,tm:'mañana',mon:'el lunes',closed:'Cerrado'},
+pt:{call:'Ligar (321) 557-5121',call2:'Ligar',h1:'Reparos honestos. <em>No seu idioma.</em>',sub:'Uma oficina de West Melbourne com mais de 20 anos de experiência, da manutenção de rotina aos diagnósticos complexos. Atendimento em inglês, espanhol e português.',cta1:'Agendar visita',t1:'16 avaliações no Google',t2:'anos de experiência',t3:'idiomas',svk:'O que consertamos',svh:'Serviços pequenos e grandes, <em>bem feitos.</em>',svp:'Da manutenção de rotina aos diagnósticos complexos, todo carro e caminhonete recebe o mesmo cuidado.',c1t:'Diagnóstico',c1h:'Problemas no motor, achados rápido',c1p:'Luz da injeção e falhas rastreadas até a causa real.',c2t:'Manutenção',c2h:'Troca de óleo e revisão',c2p:'Óleo sintético, filtros e fluidos para carros e caminhonetes.',c3t:'Elétrica',c3h:'Bateria, fiação e partida',c3p:'Problemas de carga e falhas elétricas encontrados.',c4t:'Freios e suspensão',c4h:'Freando e virando como deve',c4p:'Pastilhas, discos, amortecedores e direção.',c5t:'Emergências',c5h:'Parou? Ligue antes do guincho.',c5p:'Os clientes contam que a oficina os atendeu quando mais precisavam.',swipe:'Deslize para ver mais',unit:'Procure a Unidade D',fk:'Pergunte pelo Fernando',fh:'O nome em quase todas as avaliações.',fp:'Alguns clientes confiam seus carros ao Fernando há mais de 10 anos. Todos dizem o mesmo: ele explica o problema, procura bons preços nas peças e abre espaço quando há uma emergência.',fb:'Agendar com o Fernando',howk:'Como é uma visita',howh:'Você conhece o plano <em>antes</em> de qualquer reparo.',s1h:'Encontramos',s1p:'Traga o carro ou conte o que está acontecendo. Primeiro achamos a causa real.',s2h:'Explicamos',s2p:'Uma resposta clara sobre o que está errado e o que precisa, antes de começar.',s3h:'Consertamos direito',s3p:'Peças de qualidade a um preço justo, e de volta à estrada assim que ficar pronto.',revk:'O que os clientes dizem',gnote:'5.0 estrelas em todas as 16 avaliações do Google. Avaliações em inglês.',plh:'Um reparo grande que você não esperava?',plp:'A Wolf Auto trabalha com a Koalafi para oferecer planos de pagamento fáceis em reparos inesperados. Pergunte quando ligar.',plb:'Perguntar sobre parcelamento',visk:'Visite a oficina',vish:'Pertinho da US-192.',near:'Na Sunset Dr, ao sul da W New Haven Ave',dir:'Como chegar',bkk:'Agendar visita',bkh:'Conte o que está acontecendo.',bkp:'Escolha um dia e o idioma em que prefere conversar. A oficina liga de volta para marcar o horário.',f1:'Do que precisa?',f2:'Ano, marca e modelo',f3:'Escolha um dia',f4:'Fale comigo em',f5:'Nome',f6:'Telefone',send:'Enviar para a Wolf Auto',dh:'Recebido.',iss:['Troca de óleo','Luz da injeção','Freios','Ar-condicionado','Barulho estranho','Outra coisa'],e1:'Escolha do que precisa.',e2:'Informe o ano, a marca e o modelo.',e3:'Escolha um dia.',e4:'Informe seu nome.',e5:'Informe um telefone para a oficina ligar de volta.',ok:(n,v,d,l)=>`${n}, seu ${v} ficou marcado para ${d}. A oficina ligaria em ${l} para confirmar o horário.`,op:'Aberto agora, até as 6 PM',ot:'Abre hoje às 8 AM',cl:w=>`Fechado agora. Abre ${w} às 8 AM`,tm:'amanhã',mon:'segunda',closed:'Fechado'}};
+const DN={en:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],es:['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'],pt:['Dom','Seg','Ter','Qua','Qui','Sex','Sáb']};
+const DL={en:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],es:['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],pt:['domingo','segunda','terça','quarta','quinta','sexta','sábado']};
+const MO={en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],es:['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'],pt:['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez']};
+let L='en';
+
+const P=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false,year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const di={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[P.weekday],mins=(+P.hour%24)*60+(+P.minute),open=i=>i>=1&&i<=5;
+const base=new Date(+P.year,+P.month-1,+P.day),HOL=['1-1','7-4','12-25'],days=[];
+for(let k=1;days.length<4&&k<21;k++){const d=new Date(base);d.setDate(base.getDate()+k);if(!open(d.getDay()))continue;if(HOL.includes(`${d.getMonth()+1}-${d.getDate()}`))continue;days.push(d);}
+
+const sel=new Set();let pick=-1,lang='English';
+function status(){const t=T[L];
+ if(open(di)&&mins>=480&&mins<1080){$('#odot').classList.add('on');$('#otxt').textContent=t.op;}
+ else if(open(di)&&mins<480)$('#otxt').textContent=t.ot;
+ else $('#otxt').textContent=t.cl(di>=1&&di<=4?t.tm:t.mon);}
+function week(){$('#wk').innerHTML=[1,2,3,4,5,6,0].map(i=>`<div class="${open(i)?'op':''} ${i===di?'td':''}"><b>${DN[L][i]}</b>${open(i)?'8 AM<br>6 PM':T[L].closed}</div>`).join('');}
+function chips(){$('#chips').innerHTML=T[L].iss.map((s,i)=>`<button type="button" data-k="${i}" aria-pressed="${sel.has(i)}">${s}</button>`).join('');
+ $$('#chips button').forEach(b=>b.onclick=()=>{const k=+b.dataset.k;sel.has(k)?sel.delete(k):sel.add(k);b.setAttribute('aria-pressed',sel.has(k));});}
+function dayBtns(){$('#days').innerHTML=days.map((d,i)=>`<button type="button" aria-pressed="${i===pick}" data-i="${i}">${DN[L][d.getDay()]}<b>${d.getDate()}</b>${MO[L][d.getMonth()]}</button>`).join('');
+ $$('#days button').forEach(b=>b.onclick=()=>{$$('#days button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');pick=+b.dataset.i;});}
+function apply(){const t=T[L];document.documentElement.lang=L;
+ $('#h1').innerHTML=t.h1;$('#sub').textContent=t.sub;
+ $$('[data-t]').forEach(e=>{const v=t[e.dataset.t];if(typeof v!=='string')return;if(v.includes('<em>'))e.innerHTML=v;else e.textContent=v;});
+ $$('#hello span').forEach(s=>s.classList.toggle('on',s.dataset.w===L));
+ status();week();chips();dayBtns();$('#err').textContent='';}
+apply();
+function setLang(l){if(l===L)return;
+ $$('.lang button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.l===l));
+ const sw=$$('.swap');sw.forEach(e=>e.classList.add('out'));
+ setTimeout(()=>{L=l;apply();
+  const m={en:'English',es:'Español',pt:'Português'}[L];lang=m;$$('#lg button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===m));
+  sw.forEach(e=>e.classList.remove('out'));},280);}
+$$('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+$$('#hello span').forEach(s=>s.onclick=()=>setLang(s.dataset.w));
+$$('#lg button').forEach(b=>b.onclick=()=>{$$('#lg button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');lang=b.dataset.v;});
+
+const G=[['front.jpg','50% 50%'],['head.jpg','50% 50%'],['f150.jpg','50% 60%'],['elec.jpg','40% 50%'],['under.jpg','60% 50%'],['tech.jpg','40% 30%'],['hero.jpg','30% 50%']];
+$('#track').innerHTML=[...G,...G].map(([f,p])=>`<figure><img src="img/${f}" alt="" loading="lazy" style="object-position:${p}"></figure>`).join('');
+
+const hdr=$('#hdr'),dock=$('#dock');
+addEventListener('scroll',()=>{const y=scrollY;hdr.classList.toggle('s',y>30);dock.classList.toggle('on',y>innerHeight*.7&&y<document.body.scrollHeight-innerHeight*1.6);},{passive:true});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+$$('.rv').forEach(e=>io.observe(e));
+const sts=$$('.st');let lit=false;
+new IntersectionObserver(es=>{if(es[0].isIntersecting&&!lit){lit=true;sts.forEach((s,i)=>setTimeout(()=>s.classList.add('lit'),400+i*600));}},{threshold:.35}).observe($('#steps'));
+
+const qs=$$('#rq blockquote'),bs=$$('#bars i');let ri=0,rt;
+function show(i){ri=(i+qs.length)%qs.length;qs.forEach((q,k)=>q.classList.toggle('on',k===ri));
+ bs.forEach((b,k)=>{b.classList.remove('on','done');if(k<ri)b.classList.add('done');});void bs[ri].offsetWidth;bs[ri].classList.add('on');
+ clearTimeout(rt);rt=setTimeout(()=>show(ri+1),6500);
+ $('#rq').style.minHeight=qs[ri].offsetHeight+'px';}
+$('#rp').onclick=()=>show(ri-1);$('#rn').onclick=()=>show(ri+1);
+let rs=false;new IntersectionObserver(es=>{if(es[0].isIntersecting&&!rs){rs=true;show(0);}},{threshold:.3}).observe($('#rq'));
+addEventListener('resize',()=>{$('#rq').style.minHeight=qs[ri].offsetHeight+'px';});
+$('#rq').style.minHeight=qs[0].offsetHeight+'px';
+
+$('#fo').addEventListener('submit',e=>{e.preventDefault();const t=T[L],err=m=>$('#err').textContent=m;
+ if(!sel.size)return err(t.e1);
+ const v=$('#veh').value.trim();if(v.length<3)return err(t.e2);
+ if(pick<0)return err(t.e3);
+ const nm=$('#nm').value.trim();if(nm.length<2)return err(t.e4);
+ if($('#tel').value.replace(/\D/g,'').length<10)return err(t.e5);
+ err('');const d=days[pick];
+ const when=L==='en'?`${DL.en[d.getDay()]}, ${MO.en[d.getMonth()]} ${d.getDate()}`:`${DL[L][d.getDay()]} ${d.getDate()} de ${MO[L][d.getMonth()]}`;
+ $('#dtxt').textContent=t.ok(nm,v,when,L==='en'?lang:lang.toLowerCase());
+ $('#fo').style.display='none';$('#done').classList.add('on');$('#done').scrollIntoView({block:'center'});});
+</script>
+</body>
+</html>

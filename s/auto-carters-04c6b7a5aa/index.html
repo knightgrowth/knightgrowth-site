@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carter's Garage · Foreign & Domestic · Palm Bay, FL · Since 1962</title>
+<meta name="description" content="Family-owned auto repair on Palm Bay Rd NE since 1962. Foreign and domestic. 4.9 from 87 Google reviews. (321) 723-4569.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141618;      /* the sign's charcoal panel, deepened */
+  --char:#1d2125;
+  --char2:#262b30;
+  --yel:#f2c81e;      /* the sign's yellow */
+  --red:#b3262a;      /* the "Carter's" lettering */
+  --cream:#f4efe2;
+  --mute:#a9a499;
+  --line:rgba(244,239,226,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Work Sans",system-ui,sans-serif;background:var(--ink);color:var(--cream);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.o{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;line-height:.95;letter-spacing:.005em}
+.sh{font-family:Shrikhand,Georgia,serif;font-weight:400}
+.wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+.eb{font:600 13px Oswald,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--yel)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:6px;font:600 16px Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s}
+.btn-y{background:var(--yel);color:var(--ink);box-shadow:0 6px 0 #9c7f0c}
+.btn-y:hover{transform:translateY(-2px);box-shadow:0 8px 0 #9c7f0c}
+.btn-y:active{transform:translateY(3px);box-shadow:0 3px 0 #9c7f0c}
+.btn-g{border:1.5px solid rgba(244,239,226,.35);color:var(--cream);background:rgba(20,22,24,.4)}
+.btn-g:hover{border-color:var(--cream)}
+.btn:focus-visible,button:focus-visible,input:focus,select:focus{outline:3px solid var(--yel);outline-offset:2px}
+
+header{position:fixed;inset:0 0 auto;z-index:40;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+header.sc{background:rgba(20,22,24,.94);border-color:var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.logo{display:flex;align-items:center;text-decoration:none;line-height:1}
+.logo .tag{background:var(--yel);padding:6px 12px 8px;border-radius:4px 0 0 4px;color:var(--red);font-size:24px;text-shadow:1.5px 1.5px 0 rgba(0,0,0,.35)}
+.logo .gar{background:var(--char2);border:1px solid var(--line);border-left:0;padding:9px 12px;border-radius:0 4px 4px 0;font:700 16px Oswald;letter-spacing:.16em;color:#fff}
+nav{display:flex;align-items:center;gap:28px;font:500 15px Oswald;letter-spacing:.1em;text-transform:uppercase}
+nav a{text-decoration:none;color:#d8d3c6}
+nav a:hover{color:var(--yel)}
+nav .btn{min-height:44px;padding:0 18px;font-size:14px;box-shadow:0 4px 0 #9c7f0c}
+.callp{display:none}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.hero .bg{position:absolute;inset:0;overflow:hidden}
+.hero .bg img{width:100%;height:100%!important;object-fit:cover;transform:scale(1.08);animation:drift 18s ease-out forwards}
+@keyframes drift{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,22,24,.95) 0%,rgba(20,22,24,.78) 45%,rgba(20,22,24,.35) 100%),linear-gradient(0deg,rgba(20,22,24,1) 0%,transparent 40%)}
+.hin{position:relative;z-index:2;width:100%;padding:140px 0 90px}
+.hg{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:end}
+.hero h1{font-size:clamp(64px,8.4vw,128px);margin-top:18px}
+.hero h1 em{font-style:normal;color:var(--yel)}
+.hero p{color:#d6d1c4;max-width:520px;margin-top:22px;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.odo{background:rgba(29,33,37,.85);border:1px solid var(--line);border-radius:10px;padding:26px 26px 22px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.odo .eb{color:var(--mute)}
+.dig{display:flex;gap:6px;margin-top:14px}
+.dig span{width:64px;height:88px;border-radius:6px;background:#0c0d0e;border:1px solid #33383d;overflow:hidden;position:relative;box-shadow:inset 0 10px 14px rgba(0,0,0,.6),inset 0 -10px 14px rgba(0,0,0,.6)}
+.dig i{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;font:700 64px/88px Oswald;color:var(--cream);text-align:center;font-style:normal;transition:transform 2.2s cubic-bezier(.2,.8,.2,1)}
+.dig span.y i{color:var(--yel)}
+.odo b{display:block;font:600 15px Oswald;letter-spacing:.12em;text-transform:uppercase;margin-top:14px}
+.odo small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+
+/* marquee */
+.mq{background:var(--yel);color:var(--ink);overflow:hidden;border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.mq .tr{display:flex;width:max-content;animation:mq 30s linear infinite}
+.mq span{display:flex;align-items:center;gap:28px;padding:14px 28px 14px 0;font:700 22px Oswald;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.mq span .sh{color:var(--red);font-size:24px;letter-spacing:0;text-transform:none}
+.mq span i{width:8px;height:8px;background:var(--ink);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{padding:120px 0}
+.h2{font-size:clamp(50px,6vw,88px)}
+.h2 em{font-style:normal;color:var(--yel)}
+
+/* second opinion */
+.so{display:grid;grid-template-columns:.95fr 1.05fr;gap:72px;align-items:center}
+.so figure{position:relative}
+.so figure img{border-radius:10px;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 40%}
+.so figure figcaption{position:absolute;right:-18px;bottom:26px;background:var(--red);color:#fff;font:600 14px Oswald;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px;border-radius:4px;transform:rotate(-3deg)}
+.so p.lead{color:#d6d1c4;margin-top:20px;max-width:520px}
+.bars{margin-top:34px;display:grid;gap:18px}
+.bar .lb{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px;color:var(--mute)}
+.bar .lb b{font:700 34px/1 Oswald;color:var(--cream)}
+.bar .tk{height:14px;border-radius:7px;background:var(--char2);margin-top:10px;overflow:hidden}
+.bar .fl{height:100%;width:0;border-radius:7px;transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.bar.a .fl{background:#5c6166}
+.bar.b .fl{background:var(--yel)}
+.bar.b .lb b{color:var(--yel)}
+.bars.go .bar.a .fl{width:100%}
+.bars.go .bar.b .fl{width:10.2%}
+.so .src{font-size:14px;color:var(--mute);margin-top:18px}
+.so .src q{color:var(--cream);font-style:italic}
+
+/* why */
+.why{background:var(--char);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.wh{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:46px}
+.wh p{color:var(--mute);max-width:380px}
+.wg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.wc{background:var(--ink);border:1px solid var(--line);border-radius:10px;padding:32px 28px 84px;position:relative;overflow:hidden}
+.wc .n{font:700 80px/1 Oswald;color:var(--char2);position:absolute;right:18px;bottom:6px}
+.wc h3{font:700 28px/1.05 Oswald;text-transform:uppercase;position:relative}
+.wc h3 em{font-style:normal;color:var(--yel)}
+.wc p{color:#cfcabd;margin-top:14px;position:relative}
+.wc q{display:block;margin-top:16px;font-style:italic;color:var(--cream);font-size:15px;border-left:3px solid var(--red);padding-left:12px}
+
+/* band */
+.band{position:relative;padding:0;min-height:520px;display:flex;align-items:center;overflow:hidden}
+.band img{position:absolute;inset:0;width:100%;height:100%!important;object-fit:cover;object-position:30% 50%}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,22,24,.55),rgba(20,22,24,.92) 60%)}
+.band .wrap{position:relative;z-index:2;display:flex;justify-content:flex-end}
+.qt{max-width:600px;padding:90px 0}
+.qt .mk{font:400 90px/.6 Shrikhand;color:var(--yel)}
+.qt blockquote{font:500 clamp(24px,2.6vw,34px)/1.3 "Work Sans";margin-top:10px;min-height:5.2em;transition:opacity .4s}
+.qt cite{display:block;margin-top:20px;font:600 15px Oswald;letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:var(--yel);transition:opacity .4s}
+.qt .ctl{display:flex;align-items:center;gap:14px;margin-top:28px}
+.qt .ctl button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:transparent;color:var(--cream);font-size:20px;cursor:pointer}
+.qt .ctl button:hover{border-color:var(--yel);color:var(--yel)}
+.qt .ctl small{color:var(--mute);font-size:14px;margin-left:auto}
+.fade{opacity:0}
+
+/* book */
+.bk{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.bk aside p{color:#d6d1c4;margin-top:20px;max-width:400px}
+.bk .ph{display:block;margin-top:28px;font:700 54px/1 Oswald;text-decoration:none;color:var(--yel)}
+.bk aside small{display:block;color:var(--mute);margin-top:8px;font-size:15px}
+form,.done{background:var(--char);border:1px solid var(--line);border-radius:12px;padding:36px}
+.lbl{display:block;font:600 13px Oswald;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin:24px 0 10px}
+.lbl:first-child{margin-top:0}
+.fd{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--line);border-radius:8px;overflow:hidden;position:relative}
+.fd::before{content:"";position:absolute;top:0;bottom:0;left:0;width:50%;background:var(--yel);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.fd.r::before{transform:translateX(100%)}
+.fd button{position:relative;z-index:1;background:none;border:0;padding:16px;font:700 17px Oswald;letter-spacing:.12em;text-transform:uppercase;color:var(--cream);cursor:pointer;transition:color .3s}
+.fd button[aria-pressed=true]{color:var(--ink)}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.days button{background:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px 4px;color:var(--cream);cursor:pointer;font:500 13px "Work Sans";line-height:1.25;transition:all .2s}
+.days button b{display:block;font:700 22px Oswald}
+.days button[aria-pressed=true]{background:var(--yel);border-color:var(--yel);color:var(--ink)}
+input,select{width:100%;background:var(--ink);border:1px solid var(--line);border-radius:8px;color:var(--cream);font:16px "Work Sans";padding:14px 16px;min-height:52px;color-scheme:dark}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#err{color:#ff8f86;font-size:14px;min-height:22px;margin-top:14px}
+form .btn{width:100%}
+.done{display:none;text-align:center;padding:56px 30px}
+.done.on{display:block;animation:pop .5s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(12px)}}
+.done .sh{font-size:40px;color:var(--yel)}
+.done h3{font:700 40px/1 Oswald;text-transform:uppercase;margin-top:10px}
+.done p{color:#d6d1c4;margin-top:14px}
+.done small{display:block;color:var(--mute);margin-top:18px;font-size:13px}
+
+/* visit */
+.visit{background:var(--char);border-top:1px solid var(--line)}
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.vg img{border-radius:10px;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:62% 30%}
+.vg .ad{font-size:20px;margin-top:18px}
+.vg .mu{color:var(--mute);font-size:15px;margin-top:6px}
+.open{display:inline-flex;align-items:center;gap:10px;margin-top:20px;font:600 14px Oswald;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.dot{width:9px;height:9px;border-radius:50%;background:#6b6f73}
+.dot.on{background:#3fcf7a;box-shadow:0 0 0 4px rgba(63,207,122,.18)}
+#hrs{margin-top:22px;border-top:1px solid var(--line)}
+#hrs div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--mute)}
+#hrs div.now{color:var(--cream);font-weight:600}
+footer{padding:28px 0 36px;font-size:13px;color:#77746c;border-top:1px solid var(--line)}
+.ft{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  nav a:not(.btn){display:none}
+  .hg,.so,.bk,.vg{grid-template-columns:1fr}
+  .hg>*,.so>*,.bk>*,.vg>*,.wg>*{min-width:0}
+  .wg{grid-template-columns:1fr}
+  .so figure{max-width:520px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 36px)}
+  .hd{height:64px}
+  .logo .tag{font-size:20px;padding:5px 10px 7px}
+  .logo .gar{font-size:13px;padding:8px 9px}
+  nav{display:none}
+  .callp{display:inline-flex;align-items:center;height:42px;padding:0 16px;border-radius:6px;background:var(--yel);color:var(--ink);font:600 14px Oswald;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}
+  .hero{min-height:0;display:block}
+  .hero .bg{position:relative;height:300px}
+  .hero::after{background:linear-gradient(0deg,#141618 0%,#141618 6%,rgba(20,22,24,.55) 45%,rgba(20,22,24,.25) 75%,rgba(20,22,24,.6) 100%);height:301px;bottom:auto}
+  .hin{padding:0 0 64px;margin-top:-70px}
+  .hero h1{font-size:clamp(54px,16vw,76px)}
+  .hero p{font-size:16px}
+  .cta .btn{width:100%}
+  .hg{gap:34px}
+  .dig span{width:54px;height:74px}
+  .dig i{font-size:54px;line-height:74px}
+  .mq span{font-size:17px;padding:11px 22px 11px 0;gap:22px}
+  .mq span .sh{font-size:19px}
+  section{padding:76px 0}
+  .so{gap:44px}
+  .so figure figcaption{right:10px;bottom:14px}
+  .wh{flex-direction:column;align-items:flex-start;gap:14px;margin-bottom:30px}
+  .band{min-height:0}
+  .band::after{background:rgba(20,22,24,.86)}
+  .qt{padding:72px 0}
+  .qt blockquote{min-height:7.8em}
+  form,.done{padding:24px 18px}
+  .two{grid-template-columns:1fr}
+  .days button{font-size:11px;padding:9px 2px}
+  .days button b{font-size:19px}
+  .bk .ph{font-size:44px}
+  .vg{gap:36px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <div class="wrap hd">
+    <a class="logo" href="#top" aria-label="Carter's Garage, home"><span class="tag sh">Carter's</span><span class="gar">GARAGE</span></a>
+    <nav aria-label="Main">
+      <a href="#opinion">Second opinions</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+      <a href="tel:+13217234569">(321) 723-4569</a>
+      <a class="btn btn-y" href="#book">Book a repair</a>
+    </nav>
+    <a class="callp" href="tel:+13217234569">Call</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <div class="bg"><img src="img/tools.jpg" alt="A worn socket set and wrench in a toolbox" width="1440" height="813"></div>
+    <div class="hin">
+      <div class="wrap hg">
+        <div>
+          <span class="eb rv">Foreign &amp; domestic · Palm Bay, FL</span>
+          <h1 class="o rv">Palm Bay's garage <em>since 1962.</em></h1>
+          <p class="rv">A small, family-owned shop on Palm Bay Rd NE. Honest prices, fast work, and the kind of service people drive across town for.</p>
+          <div class="cta rv"><a class="btn btn-y" href="#book">Book a repair</a><a class="btn btn-g" href="tel:+13217234569">Call 723-4569</a></div>
+        </div>
+        <div class="odo rv" aria-label="In business since 1962">
+          <span class="eb">On the job</span>
+          <div class="dig" id="dig" aria-hidden="true"></div>
+          <b>Years and counting</b>
+          <small>Since 1962, as the sign out front says. 4.9 stars from 87 Google reviews.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="mq" aria-hidden="true"><div class="tr" id="mq"></div></div>
+
+  <section id="opinion">
+    <div class="wrap so">
+      <figure class="rv"><img src="img/signcrop.jpg" alt="The yellow Carter's Garage sign reading Since 1962, Foreign and Domestic, 723-4569" width="440" height="400"><figcaption>2701 Palm Bay Rd NE</figcaption></figure>
+      <div>
+        <span class="eb rv">Second opinions</span>
+        <h2 class="o h2 rv" style="margin-top:14px">Got a big quote? <em>Bring it here.</em></h2>
+        <p class="lead rv">Customers keep writing about the same thing: Carter's finds the real problem, and the bill comes in lower than they feared.</p>
+        <div class="bars" id="bars">
+          <div class="bar a rv"><div class="lb"><span>Quote from the last shop</span><b>$1,400</b></div><div class="tk"><div class="fl"></div></div></div>
+          <div class="bar b rv"><div class="lb"><span>Total at Carter's</span><b id="ct">$143</b></div><div class="tk"><div class="fl"></div></div></div>
+        </div>
+        <p class="src rv">One customer's real numbers, from Tangela Knowles' Google review: <q>What I thought would be a 1,400.00 job (from a previous mechanic shop), turned out to be a total of 143.00.</q> Every car is different.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="wrap">
+      <div class="wh"><h2 class="o h2 rv">Why people <em>keep coming back</em></h2><p class="rv">Three things that come up again and again in Carter's 87 Google reviews.</p></div>
+      <div class="wg">
+        <article class="wc rv"><span class="n">01</span><h3>Honest, <em>fair prices</em></h3><p>Fair pricing comes up in more reviews than anything else.</p><q>Honest and fair pricing! … Always fast service too!</q></article>
+        <article class="wc rv"><span class="n">02</span><h3>A real <em>family shop</em></h3><p>People name David and Scott, and talk about a small shop that treats them right.</p><q>This is a great small family owned service station.</q></article>
+        <article class="wc rv"><span class="n">03</span><h3>Done when <em>they said</em></h3><p>Even on busy weeks, cars get back on the road when they need to be.</p><q>Good people, got my alternator replaced morning of.</q></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="reviews">
+    <img src="img/bay.jpg" alt="" width="890" height="813" loading="lazy">
+    <div class="wrap">
+      <div class="qt rv">
+        <div class="mk" aria-hidden="true">“</div>
+        <blockquote id="qb"></blockquote>
+        <cite id="qc"></cite>
+        <div class="ctl"><button type="button" id="qp" aria-label="Previous review">←</button><button type="button" id="qn" aria-label="Next review">→</button><small id="qi">1 / 3</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="wrap bk">
+      <aside>
+        <span class="eb rv">Book a repair</span>
+        <h2 class="o h2 rv" style="margin-top:14px">Pick a day. <em>We'll call you.</em></h2>
+        <p class="rv">Tell the shop what you drive and what it's doing. They call back to confirm the time.</p>
+        <a class="ph rv" href="tel:+13217234569">(321) 723-4569</a>
+        <small class="rv">Monday to Friday, 7 AM to 5 PM</small>
+      </aside>
+      <div class="rv">
+        <form id="fo" novalidate>
+          <span class="lbl">What do you drive?</span>
+          <div class="fd" id="fd" role="group" aria-label="Foreign or domestic"><button type="button" aria-pressed="true" data-v="domestic">Domestic</button><button type="button" aria-pressed="false" data-v="foreign">Foreign</button></div>
+          <label class="lbl" for="car">Year, make and model</label><input id="car" placeholder="2015 Chevy Silverado" autocomplete="off">
+          <label class="lbl" for="iss">What's it doing?</label>
+          <select id="iss"><option value="">Choose one</option><option>Won't start</option><option>Strange noise</option><option>Warning light</option><option>Brakes</option><option>Second opinion on a quote</option><option>Something else</option></select>
+          <span class="lbl">Pick a day</span>
+          <div class="days" id="days"></div>
+          <div class="two"><div><label class="lbl" for="nm">Name</label><input id="nm" autocomplete="name"></div><div><label class="lbl" for="ph">Phone</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel"></div></div>
+          <p id="err" role="alert"></p>
+          <button class="btn btn-y" type="submit">Send to the shop</button>
+        </form>
+        <div class="done" id="done" role="status">
+          <div class="sh">Thanks!</div>
+          <h3>Request ready</h3>
+          <p id="dtxt"></p>
+          <small>This is a sample page, so nothing was sent.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap vg">
+      <img class="rv" src="img/sign.jpg" alt="The Carter's Garage sign beside the drive on Palm Bay Rd NE" width="1084" height="813" loading="lazy">
+      <div>
+        <span class="eb rv">Visit</span>
+        <h2 class="o h2 rv" style="margin-top:14px">Look for the <em>yellow sign.</em></h2>
+        <p class="ad rv">2701 Palm Bay Rd NE, Palm Bay, FL 32905</p>
+        <p class="mu rv">Turn in at the sign and follow the drive back to the shop.</p>
+        <span class="open rv"><i class="dot" id="odot"></i><span id="otxt">Open Monday to Friday</span></span>
+        <div id="hrs" class="rv"></div>
+        <p class="mu rv" style="margin-top:14px">Holiday hours may differ.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap ft"><span>Carter's Garage · 2701 Palm Bay Rd NE, Palm Bay, FL · (321) 723-4569</span><span>Reviews quoted from Google. Sign photo from Google; workshop photos are stock. Sample homepage by Knight Growth</span></div></footer>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const hd=$('#hd');const onS=()=>hd.classList.toggle('sc',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.15});
+$$('.rv').forEach(el=>io.observe(el));
+
+/* odometer */
+const nyYear=+new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric'}).format(new Date());
+const yrs=String(nyYear-1962).padStart(2,'0');
+$('#dig').innerHTML=[...yrs].map((d,i)=>`<span class="${i===yrs.length-1?'y':''}"><i>${[...Array(10).keys()].map(n=>`<em style="font-style:normal">${n}</em>`).join('')}</i></span>`).join('');
+const roll=()=>$$('#dig i').forEach((el,i)=>{el.style.transform=`translateY(-${+yrs[i]*10}%)`;});
+const oio=new IntersectionObserver(es=>{if(es[0].isIntersecting){setTimeout(roll,350);oio.disconnect();}});oio.observe($('#dig'));
+
+/* marquee */
+const unit=`<span><b class="sh">Carter's</b><i></i>Foreign &amp; domestic<i></i>723-4569<i></i>Since 1962<i></i>Family owned<i></i>Palm Bay Rd NE<i></i></span>`;
+$('#mq').innerHTML=unit.repeat(4);
+
+/* bars */
+const bio=new IntersectionObserver(es=>{if(es[0].isIntersecting){$('#bars').classList.add('go');bio.disconnect();}},{threshold:.5});bio.observe($('#bars'));
+
+/* quotes */
+const Q=[
+ ['Thank you for doing what you said you would, when you said you would, a rare trait these days!','Greg D. and Stacie · Google review'],
+ ['This place is amazing. Wish I knew about them sooner. David and Scott were both kind and professional.','Tangela Knowles · Google review'],
+ ['Honest and fair pricing! The second time I\u2019ve gone to Carter\u2019s and will be returning there from now on for any future work on my car.','Jen S. · Google review']];
+let qi=0,qt;const showQ=i=>{qi=(i+Q.length)%Q.length;const b=$('#qb'),c=$('#qc');b.classList.add('fade');c.classList.add('fade');
+ setTimeout(()=>{b.textContent=Q[qi][0];c.textContent=Q[qi][1];$('#qi').textContent=`${qi+1} / ${Q.length}`;b.classList.remove('fade');c.classList.remove('fade');},250);};
+const auto=()=>{clearInterval(qt);qt=setInterval(()=>showQ(qi+1),7000);};
+$('#qb').textContent=Q[0][0];$('#qc').textContent=Q[0][1];auto();
+$('#qn').onclick=()=>{showQ(qi+1);auto();};$('#qp').onclick=()=>{showQ(qi-1);auto();};
+
+/* hours + open */
+const P=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false,year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const di={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[P.weekday],mins=(+P.hour%24)*60+(+P.minute),wk=di>=1&&di<=5;
+if(wk&&mins>=420&&mins<1020){$('#odot').classList.add('on');$('#otxt').textContent='Open now, until 5 PM';}
+else if(wk&&mins<420)$('#otxt').textContent='Opens today at 7 AM';
+else $('#otxt').textContent='Closed now. Opens '+(di===5||di===6?'Monday':di===0?'tomorrow':'tomorrow')+' at 7 AM';
+const N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+$('#hrs').innerHTML=[1,2,3,4,5,6,0].map(i=>`<div class="${i===di?'now':''}"><span>${N[i]}</span><span>${i>=1&&i<=5?'7 AM – 5 PM':'Closed'}</span></div>`).join('');
+
+/* days: next 5 weekdays, skip holidays */
+const base=new Date(+P.year,+P.month-1,+P.day);const HOL=['1-1','7-4','12-25'];const days=[];
+for(let k=1;days.length<5&&k<20;k++){const d=new Date(base);d.setDate(base.getDate()+k);const w=d.getDay();if(w===0||w===6)continue;if(HOL.includes(`${d.getMonth()+1}-${d.getDate()}`))continue;days.push(d);}
+const SD=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MO=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+$('#days').innerHTML=days.map((d,i)=>`<button type="button" aria-pressed="false" data-i="${i}">${SD[d.getDay()]}<b>${d.getDate()}</b>${MO[d.getMonth()]}</button>`).join('');
+let pick=-1;$$('#days button').forEach(b=>b.onclick=()=>{$$('#days button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');pick=+b.dataset.i;});
+
+let fd='domestic';$$('#fd button').forEach(b=>b.onclick=()=>{$$('#fd button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');fd=b.dataset.v;$('#fd').classList.toggle('r',fd==='foreign');});
+
+$('#fo').addEventListener('submit',e=>{e.preventDefault();const err=m=>$('#err').textContent=m;
+ const car=$('#car').value.trim();if(car.length<3)return err('Add the year, make and model.');
+ if(!$('#iss').value)return err("Choose what it's doing.");
+ if(pick<0)return err('Pick a day.');
+ const nm=$('#nm').value.trim();if(nm.length<2)return err('Add your name.');
+ if($('#ph').value.replace(/\D/g,'').length<10)return err('Add a phone number so the shop can call you back.');
+ err('');const d=days[pick];
+ $('#dtxt').textContent=`${nm}, your ${car} is down for ${N[d.getDay()]}, ${MO[d.getMonth()]} ${d.getDate()} (${$('#iss').value.toLowerCase()}). The shop would call you to confirm the time.`;
+ $('#fo').style.display='none';$('#done').classList.add('on');$('#done').scrollIntoView({block:'center'});});
+</script>
+</body>
+</html>
