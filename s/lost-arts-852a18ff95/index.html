@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Lost Arts Barbershop · Haircuts & Mystic Services · Downtown Melbourne, FL</title>
+<meta name="description" content="The Lost Arts Barbershop (The LAB), upstairs at 905 E New Haven Ave #204 in downtown Melbourne, FL. Haircuts for any length and any gender, beard work, tarot, astrology, Human Design and Reiki with Amanda. By appointment.">
+<meta name="theme-color" content="#06191c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--night:#06191c;--deep:#0a2a2f;--teal:#23aeb4;--teal2:#57d3d3;--gold:#f2c230;--gold2:#ffd968;--wood:#b06a33;--cream:#f7efdc;--mut:#9fc3c2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--night);color:var(--cream);font:400 16.5px/1.6 Sora,system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:min(1200px,100% - 48px);margin:0 auto}
+.cz{font-family:Cinzel,serif;letter-spacing:.04em}
+.kick{display:inline-flex;align-items:center;gap:12px;font:600 12px/1 Sora;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.kick:before{content:"";width:26px;height:1px;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;border-radius:999px;font-weight:700;font-size:15.5px;white-space:nowrap;transition:transform .2s,background .2s,box-shadow .2s}
+.btn svg{width:18px;height:18px}
+.btn.g{background:var(--gold);color:var(--night);box-shadow:0 14px 36px -14px rgba(242,194,48,.75)}
+.btn.g:hover{transform:translateY(-2px);background:var(--gold2)}
+.btn.o{border:1.5px solid rgba(247,239,220,.35)}
+.btn.o:hover{border-color:var(--teal2);color:var(--teal2)}
+
+/* header */
+#hdr{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,backdrop-filter .3s}
+#hdr.solid{background:rgba(6,25,28,.82);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(87,211,211,.14)}
+#hdr .wrap{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.lg{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.lg svg{width:40px;height:40px;flex:none}
+.lg b{display:block;font:700 15px/1.05 Cinzel;letter-spacing:.08em}
+.lg small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal2);margin-top:3px}
+#hdr nav{display:flex;gap:30px;font-size:14px;font-weight:500;color:#cfe3e0}
+#hdr nav a:hover{color:var(--gold)}
+.hb{height:44px;padding:0 20px;border-radius:999px;background:var(--gold);color:var(--night);font-weight:700;font-size:14px;display:flex;align-items:center;gap:8px}
+
+/* hero */
+.hero{position:relative;min-height:max(780px,100vh);padding:130px 0 80px;display:flex;align-items:center;overflow:hidden;
+ background:radial-gradient(70% 60% at 75% 45%,rgba(35,174,180,.33),transparent 70%),radial-gradient(50% 50% at 10% 90%,rgba(242,194,48,.12),transparent 70%),var(--night)}
+.stars{position:absolute;inset:0;background-image:radial-gradient(1.4px 1.4px at 12% 18%,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 32% 72%,#fff6 50%,transparent 51%),radial-gradient(1.6px 1.6px at 58% 12%,#ffd96899 50%,transparent 51%),radial-gradient(1px 1px at 82% 28%,#fff7 50%,transparent 51%),radial-gradient(1.3px 1.3px at 92% 82%,#fff5 50%,transparent 51%),radial-gradient(1px 1px at 46% 92%,#fff5 50%,transparent 51%),radial-gradient(1.2px 1.2px at 6% 52%,#fff6 50%,transparent 51%),radial-gradient(1px 1px at 70% 60%,#fff4 50%,transparent 51%);animation:tw 6s ease-in-out infinite alternate;pointer-events:none}
+@keyframes tw{to{opacity:.45}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:center}
+.hero h1{margin-top:22px;font:900 clamp(46px,5.3vw,82px)/.98 Cinzel;letter-spacing:.01em}
+.hero h1 em{display:block;font-style:normal;color:var(--gold);font-size:.62em;font-weight:700;letter-spacing:.06em;margin-top:10px}
+.hero .lead{margin-top:24px;max-width:470px;color:#cfe3e0;font-size:18px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .note{margin-top:20px;font-size:13px;color:var(--mut);display:flex;gap:8px;align-items:center}
+.hero .note i{width:8px;height:8px;border-radius:50%;background:var(--gold)}
+
+.spread{position:relative}
+.spread p.hint{text-align:center;font:600 12px/1 Sora;letter-spacing:.26em;text-transform:uppercase;color:var(--teal2);margin-bottom:22px}
+.deck{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;perspective:1400px}
+.card{position:relative;aspect-ratio:2/3.3;border-radius:16px;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,1.3,.4,1);cursor:pointer}
+.card:nth-child(1){transform:rotate(-5deg) translateY(16px)}
+.card:nth-child(3){transform:rotate(5deg) translateY(16px)}
+.card.on:nth-child(1){transform:rotate(-2deg) translateY(10px) rotateY(180deg)}
+.card.on:nth-child(2){transform:rotateY(180deg)}
+.card.on:nth-child(3){transform:rotate(2deg) translateY(10px) rotateY(180deg)}
+.card:not(.on):hover{translate:0 -10px}
+.face{position:absolute;inset:0;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.back{background:radial-gradient(circle at 50% 42%,rgba(242,194,48,.22),transparent 55%),repeating-linear-gradient(45deg,rgba(87,211,211,.08) 0 2px,transparent 2px 12px),var(--deep);border:1.5px solid rgba(242,194,48,.55);box-shadow:inset 0 0 0 7px var(--deep),inset 0 0 0 8px rgba(242,194,48,.35),0 30px 60px -28px #000;display:grid;place-items:center}
+.back svg{width:56%;color:var(--gold)}
+.back b{position:absolute;bottom:20px;left:0;right:0;text-align:center;font:700 13px/1 Cinzel;letter-spacing:.3em;color:var(--gold)}
+.front{transform:rotateY(180deg);background:var(--cream);color:var(--night);border:1.5px solid var(--gold);padding:10px;display:flex;flex-direction:column;box-shadow:0 30px 60px -28px #000}
+.front .ph{flex:1;border-radius:9px;overflow:hidden;min-height:0}
+.front .ph img{width:100%;height:100%;object-fit:cover}
+.front .num{font:700 12px/1 Cinzel;letter-spacing:.3em;text-align:center;color:var(--wood);padding:10px 0 4px}
+.front h3{font:900 clamp(15px,1.5vw,20px)/1.1 Cinzel;text-align:center}
+.front p{font-size:12.5px;line-height:1.4;text-align:center;color:#3d5654;padding:6px 4px 4px}
+.reset{display:block;margin:28px auto 0;font-size:13px;font-weight:600;color:var(--mut);text-decoration:underline;text-underline-offset:4px;opacity:0;pointer-events:none;transition:opacity .3s}
+.reset.show{opacity:1;pointer-events:auto}
+
+/* upstairs */
+.up{background:var(--gold);color:var(--night);overflow:hidden}
+.up .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:50px;padding:54px 0}
+.up .sign{border-radius:18px;overflow:hidden;box-shadow:0 30px 50px -30px rgba(40,25,0,.7);border:6px solid var(--night)}
+.up .sign img{width:100%}
+.up h2{font:900 clamp(34px,3.6vw,52px)/1 Cinzel}
+.up p{margin-top:14px;font-size:17px;font-weight:500;max-width:440px}
+.steps{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.steps span{background:var(--night);color:var(--gold);padding:9px 14px;border-radius:999px;font-size:13px;font-weight:700}
+
+/* menu */
+.menu{padding:120px 0;background:radial-gradient(60% 50% at 50% 0,rgba(35,174,180,.18),transparent 70%),var(--night)}
+.mh{text-align:center;max-width:720px;margin:0 auto 46px}
+.mh h2{font:900 clamp(44px,5vw,74px)/1 Cinzel;margin-top:16px}
+.mh p{margin-top:16px;color:var(--mut);font-size:17px}
+.tabs{display:inline-flex;margin:30px auto 0;padding:6px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(87,211,211,.2)}
+.tabs button{height:46px;padding:0 24px;border-radius:999px;font-weight:700;font-size:14.5px;color:var(--mut);transition:background .3s,color .3s}
+.tabs button.on{background:var(--teal);color:var(--night)}
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.col{border-radius:24px;padding:34px;border:1px solid rgba(87,211,211,.22);background:linear-gradient(180deg,rgba(35,174,180,.1),rgba(35,174,180,.02))}
+.col.arts{border-color:rgba(242,194,48,.3);background:linear-gradient(180deg,rgba(242,194,48,.09),rgba(242,194,48,.015))}
+.col h3{display:flex;align-items:center;gap:14px;font:700 26px/1 Cinzel}
+.col h3 svg{width:34px;height:34px;color:var(--teal2)}
+.col.arts h3 svg{color:var(--gold)}
+.col .sub{margin-top:8px;color:var(--mut);font-size:14px}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 18px;padding:16px 0;border-bottom:1px dashed rgba(247,239,220,.16)}
+.it:last-child{border-bottom:0}
+.it b{font-weight:600;font-size:16px}
+.it .p{font:700 17px/1.3 Cinzel;color:var(--teal2);text-align:right}
+.col.arts .it .p{color:var(--gold)}
+.it small{grid-column:1/-1;color:var(--mut);font-size:13.5px;line-height:1.45}
+.free{display:inline-block;margin-left:8px;padding:3px 9px;border-radius:999px;background:var(--gold);color:var(--night);font:700 11px/1.4 Sora;letter-spacing:.08em;vertical-align:2px}
+.pm{margin-top:24px;text-align:center;color:var(--mut);font-size:13.5px}
+
+/* LAB */
+.lab{padding:120px 0;background:var(--deep);position:relative;overflow:hidden}
+.lab .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center}
+.lab .pics{position:relative;height:560px}
+.lab .pics img{position:absolute;object-fit:cover;border-radius:18px;box-shadow:0 40px 70px -30px #000}
+.lab .p1{left:0;top:0;width:78%;height:66%}
+.lab .p2{right:0;bottom:0;width:52%;height:58%;border:8px solid var(--deep)}
+.lab .p2{object-position:50% 30%}
+.lab .stamp{position:absolute;left:8%;bottom:6%;width:132px;height:132px;border-radius:50%;background:var(--gold);color:var(--night);display:grid;place-items:center;text-align:center;font:700 13px/1.15 Cinzel;letter-spacing:.06em;transform:rotate(-10deg);box-shadow:0 20px 40px -16px #000}
+.lab .stamp b{display:block;font-size:30px;font-weight:900}
+.lab h2{font:900 clamp(42px,4.6vw,66px)/1.02 Cinzel;margin-top:16px}
+.lab h2 span{color:var(--teal2)}
+.lab p{margin-top:20px;color:#cfe3e0;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips span{padding:9px 14px;border-radius:999px;border:1px solid rgba(87,211,211,.35);font-size:13.5px;font-weight:600;color:var(--teal2)}
+.quote{margin-top:30px;padding:22px 24px;border-radius:18px;background:rgba(242,194,48,.08);border-left:3px solid var(--gold);font-size:16.5px;color:var(--cream)}
+.quote small{display:block;margin-top:8px;color:var(--mut);font-size:12.5px}
+
+/* room */
+.room{padding:120px 0 110px}
+.rh{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:40px}
+.rh h2{font:900 clamp(40px,4.6vw,66px)/1 Cinzel;margin-top:14px}
+.rh p{max-width:380px;color:var(--mut)}
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:200px;gap:16px}
+.tile{position:relative;border-radius:18px;overflow:hidden;background:var(--deep)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.tile:hover img{transform:scale(1.05)}
+.tile span{position:absolute;left:14px;bottom:14px;padding:7px 12px;border-radius:999px;background:rgba(6,25,28,.78);backdrop-filter:blur(8px);font-size:12.5px;font-weight:600}
+.t1{grid-column:span 2;grid-row:span 2}.t2{grid-column:span 2}.t3{grid-row:span 2}.t4{}.t5{grid-column:span 2}.t6{}
+
+/* vinyl */
+.vinyl{background:var(--teal);color:var(--night);padding:100px 0;overflow:hidden}
+.vinyl .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:70px;align-items:center}
+.rec{position:relative;width:min(440px,100%);aspect-ratio:1;margin:0 auto}
+.disc{position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(circle,#111 0 2px,#1d1d1d 2px 4px);box-shadow:0 40px 70px -30px rgba(0,40,40,.9),inset 0 0 0 1px #000;animation:spin 3.4s linear infinite;animation-play-state:paused}
+.disc:after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 40deg,rgba(255,255,255,.09) 60deg,transparent 80deg 220deg,rgba(255,255,255,.07) 240deg,transparent 260deg)}
+.label{position:absolute;inset:33%;border-radius:50%;background:var(--gold);display:grid;place-items:center;color:var(--night)}
+.label svg{width:56%}
+.label:after{content:"";position:absolute;width:9%;height:9%;border-radius:50%;background:var(--night)}
+.rec.play .disc{animation-play-state:running}
+@keyframes spin{to{transform:rotate(360deg)}}
+.arm{position:absolute;right:-4%;top:-6%;width:44%;height:60%;transform-origin:85% 10%;transform:rotate(-22deg);transition:transform .8s cubic-bezier(.3,1.3,.5,1);pointer-events:none}
+.rec.play .arm{transform:rotate(2deg)}
+.playb{position:absolute;left:50%;bottom:-26px;transform:translateX(-50%);height:52px;padding:0 22px;border-radius:999px;background:var(--night);color:var(--gold);font-weight:700;font-size:14.5px;display:flex;align-items:center;gap:10px;box-shadow:0 16px 30px -12px rgba(0,0,0,.6)}
+.playb svg{width:16px;height:16px}
+.vinyl .kick{color:var(--night)}
+.vinyl h2{font:900 clamp(42px,4.8vw,70px)/1 Cinzel;margin-top:16px}
+.vinyl p{margin-top:18px;font-size:18px;font-weight:500;max-width:480px}
+.perk{display:flex;gap:16px;align-items:center;margin-top:26px;padding:18px 22px;border-radius:18px;background:var(--night);color:var(--cream);max-width:460px}
+.perk b{font:900 40px/1 Cinzel;color:var(--gold)}
+.perk span{font-size:15px}
+
+/* reviews */
+.revs{padding:120px 0;background:radial-gradient(60% 60% at 50% 100%,rgba(242,194,48,.12),transparent 70%),var(--night)}
+.score{display:flex;align-items:center;justify-content:center;gap:26px;flex-wrap:wrap;text-align:left;margin-bottom:50px}
+.score b{font:900 110px/1 Cinzel;color:var(--gold)}
+.score .s{font-size:16px;color:var(--mut)}
+.score .s strong{display:block;color:var(--cream);font-size:22px;font-weight:700}
+.score .st{color:var(--gold);letter-spacing:5px;font-size:20px}
+.rgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.rv{padding:28px 24px;border-radius:20px;background:rgba(255,255,255,.045);border:1px solid rgba(87,211,211,.18);display:flex;flex-direction:column;gap:16px}
+.rv q{font:700 20px/1.3 Cinzel;quotes:"“" "”"}
+.rv span{margin-top:auto;font-size:13px;color:var(--mut)}
+.rv span b{color:var(--teal2);font-weight:600}
+
+/* visit */
+.visit{background:var(--cream);color:var(--night);padding:110px 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:60px;align-items:center}
+.visit .kick{color:var(--wood)}
+.visit h2{font:900 clamp(42px,4.6vw,66px)/1 Cinzel;margin-top:16px}
+.info{margin-top:28px;display:grid;gap:16px}
+.row{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;align-items:center}
+.row i{width:46px;height:46px;border-radius:14px;background:var(--night);color:var(--gold);display:grid;place-items:center}
+.row i svg{width:20px;height:20px}
+.row b{display:block;font-size:17px}
+.row span{font-size:14.5px;color:#4a5f5d}
+.visit .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.visit .btn.o{border-color:rgba(6,25,28,.3)}
+.visit .btn.o:hover{color:var(--night);border-color:var(--night);background:rgba(6,25,28,.05)}
+.week{margin-top:26px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;max-width:470px}
+.week div{text-align:center;padding:10px 0;border-radius:12px;background:rgba(6,25,28,.06);font-size:12.5px;font-weight:700;color:#7d8f8d}
+.week div.open{background:var(--night);color:var(--gold)}
+.week div.today{outline:2px solid var(--teal);outline-offset:2px}
+.vph{border-radius:24px;overflow:hidden;box-shadow:0 40px 70px -36px rgba(6,25,28,.6)}
+.vph img{width:100%;aspect-ratio:924/518;object-fit:cover}
+footer{background:var(--night);padding:40px 0 46px;color:var(--mut);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.mbar{display:none}
+
+.rv,.it,.tile{opacity:1}
+.rev{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rev.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  #hdr nav{display:none}
+  .hero{min-height:0;padding:112px 0 70px}
+  .hero .wrap,.up .wrap,.lab .wrap,.vinyl .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr);gap:46px}
+  .board{grid-template-columns:minmax(0,1fr)}
+  .board .col{display:none}
+  .board .col.show{display:block}
+  .rgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}
+  .mosaic{grid-auto-flow:dense}.t1{grid-column:span 2;grid-row:span 2}.t2{grid-column:span 2}.t3{grid-row:span 2}.t5{grid-column:span 1}.t6{grid-column:span 2}
+  .rh{flex-direction:column;align-items:flex-start}
+  .menu,.lab,.room,.revs{padding:90px 0}
+  .lab .pics{height:440px}
+}
+@media (min-width:1001px){.tabs{display:none}}
+@media (max-width:620px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 40px)}
+  .lg small{display:none}
+  .hero h1{font-size:46px}
+  .hero .ctas .btn{flex:1 1 auto}
+  .deck{gap:10px}
+  .front p{display:none}
+  .front h3{font-size:13px}
+  .front .num{font-size:10px;padding-top:8px}
+  .back b{font-size:10px;letter-spacing:.2em;bottom:12px}
+  .up .wrap{padding:44px 0}
+  .col{padding:24px 20px}
+  .rgrid{grid-template-columns:minmax(0,1fr)}
+  .score b{font-size:84px}
+  .lab .pics{height:360px}
+  .lab .stamp{width:104px;height:104px;font-size:11px}.lab .stamp b{font-size:24px}
+  .mosaic{grid-auto-rows:150px;gap:10px}
+  .vinyl{padding:80px 0 90px}
+  .week div{font-size:11px;padding:9px 0}
+  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;gap:8px;padding:8px;border-radius:999px;background:rgba(6,25,28,.94);backdrop-filter:blur(14px);border:1px solid rgba(87,211,211,.2);box-shadow:0 16px 40px rgba(0,0,0,.5);transform:translateY(150%);transition:transform .35s}
+  .mbar.show{transform:none}
+  .mbar a{flex:1;height:48px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:15px}
+  .mbar a svg{width:17px;height:17px}
+  .mbar .b{background:var(--gold);color:var(--night)}
+  .mbar .c{background:rgba(255,255,255,.08)}
+  footer{padding-bottom:110px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rev{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"><path d="M50 8 92 86H8Z"/><path d="M28 66c7-9 15-13 22-13s15 4 22 13c-7 7-15 10-22 10s-15-3-22-10Z"/><circle cx="50" cy="64" r="6.5" fill="currentColor" stroke="none"/><path d="M50 22v8M41 38l3 5M59 38l-3 5"/><path d="M62 30a10 10 0 1 1-12-12 8 8 0 0 0 12 12Z" stroke-width="2.6"/></g></symbol>
+</svg>
+
+<header id="hdr"><div class="wrap">
+  <a class="lg" href="#top"><svg style="color:var(--gold)"><use href="#mark"/></svg><span><b>THE LOST ARTS</b><small>Barbershop · The LAB</small></span></a>
+  <nav><a href="#menu">Services</a><a href="#lab">Amanda</a><a href="#room">The room</a><a href="#visit">Visit</a></nav>
+  <a class="hb" href="https://booksy.com/en-us/444002_the-lost-arts-barbershop_barber-shop_15626_melbourne" target="_blank" rel="noopener">Book</a>
+</div></header>
+
+<section class="hero" id="top">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="kick">Upstairs at 905 · Downtown Melbourne</span>
+      <h1>The Lost Arts Barbershop<em>Haircuts &amp; mystic services</em></h1>
+      <p class="lead">Clipper and shear cuts for any length of hair and any gender, beard work, and the old arts of tarot, astrology, Human Design and Reiki, all in one creative, eclectic room with Amanda.</p>
+      <div class="ctas">
+        <a class="btn g" href="https://booksy.com/en-us/444002_the-lost-arts-barbershop_barber-shop_15626_melbourne" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book on Booksy</a>
+        <a class="btn o" href="#menu">See services</a>
+      </div>
+      <p class="note"><i></i>Appointment only · 5.0 from 263 reviews on Booksy</p>
+    </div>
+    <div class="spread">
+      <p class="hint">Pick a card</p>
+      <div class="deck" id="deck">
+        <div class="card" tabindex="0" role="button" aria-label="Card one, The Cut">
+          <div class="face back"><svg><use href="#mark"/></svg><b>I</b></div>
+          <div class="face front"><div class="ph"><img src="img/fade.jpg" alt="A fresh taper fade from behind at The Lost Arts Barbershop" fetchpriority="high"></div><div class="num">I</div><h3>The Cut</h3><p>Fades, scissor cuts, big chops and beards, from $25.</p></div>
+        </div>
+        <div class="card" tabindex="0" role="button" aria-label="Card two, The Reading">
+          <div class="face back"><svg><use href="#mark"/></svg><b>II</b></div>
+          <div class="face front"><div class="ph"><img src="img/prints.jpg" alt="Local art hanging on the teal walls"></div><div class="num">II</div><h3>The Reading</h3><p>Tarot, natal charts and Human Design, in person or online.</p></div>
+        </div>
+        <div class="card" tabindex="0" role="button" aria-label="Card three, The Room">
+          <div class="face back"><svg><use href="#mark"/></svg><b>III</b></div>
+          <div class="face front"><div class="ph"><img src="img/chair.jpg" alt="The black barber chair under a ring light"></div><div class="num">III</div><h3>The Room</h3><p>Teal walls, local art and your own record on the turntable.</p></div>
+        </div>
+      </div>
+      <button class="reset" id="reset">Shuffle the deck</button>
+    </div>
+  </div>
+</section>
+
+<section class="up">
+  <div class="wrap">
+    <div class="sign rev"><img src="img/sign.jpg" alt="The Lost Arts Barbershop banner on the balcony above 905 E New Haven Ave" loading="lazy"></div>
+    <div class="rev">
+      <h2>Look up. We're on the second floor.</h2>
+      <p>Find the white banner on the balcony at 905 E New Haven Ave, then head upstairs to suite 204.</p>
+      <div class="steps"><span>905 E New Haven</span><span>Upstairs</span><span>Suite #204</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="mh rev">
+      <span class="kick">The menu</span>
+      <h2>Two kinds of lost arts</h2>
+      <p>Book either side on its own, or pair a cut with a scalp massage. Most readings and energy work can also be done online.</p>
+      <div class="tabs" role="tablist"><button class="on" data-t="chair" role="tab">The Chair</button><button data-t="arts" role="tab">The Lost Arts</button></div>
+    </div>
+    <div class="board">
+      <div class="col chair show" id="chair">
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>The Chair</h3>
+        <p class="sub">Any length of hair, any gender or none.</p>
+        <div class="it"><b>Regular clipper cut</b><span class="p">$25</span><small>20 minutes, for short-ish hair.</small></div>
+        <div class="it"><b>Skin fade</b><span class="p">$30</span><small>30 minutes. High and tight, taper, mid, low or high fades, mullets.</small></div>
+        <div class="it"><b>Straight razor fade</b><span class="p">$30</span><small>Taken down to the skin with a razor after the clippers.</small></div>
+        <div class="it"><b>Longer hair, scissors only</b><span class="p">$35</span><small>Layers, face framing, texture and bangs, no clippers.</small></div>
+        <div class="it"><b>Big chop or change</b><span class="p">$35</span><small>Going long to short, with extra time built in.</small></div>
+        <div class="it"><b>Haircut and beard trim</b><span class="p">$45+</span><small>Skin fade and beard: $50.</small></div>
+        <div class="it"><b>Stress removal scalp and neck massage</b><span class="p">$22</span><small>Oils on the scalp, neck and jaw, with Reiki if you ask.</small></div>
+        <div class="it"><b>Kids' cuts</b><span class="p">$25</span><small>High school and younger. Little kids get extra time for wiggles and nerves.</small></div>
+      </div>
+      <div class="col arts" id="arts">
+        <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8zM5 16l.6 1.5 1.5.6-1.5.6L5 20.2l-.6-1.5-1.5-.6 1.5-.6z"/></svg>The Lost Arts</h3>
+        <p class="sub">In person or online.</p>
+        <div class="it"><b>Mini energy clearing</b><span class="p">Free</span><small>10 minutes, free to the community. Love donations welcome.</small></div>
+        <div class="it"><b>Tarot reading</b><span class="p">$44+</span><small>Clarity on love, career and more. Oracle cards are sometimes used.</small></div>
+        <div class="it"><b>Shamanic chakra balancing</b><span class="p">$44.44</span><small>30 minutes, for feeling scattered, stuck, too fast or too slow.</small></div>
+        <div class="it"><b>Energy cord cutting</b><span class="p">$55</span><small>A private 45 minute session to release what's holding you back.</small></div>
+        <div class="it"><b>Full Reiki session</b><span class="p">$100</span><small>One hour of Usui Reiki over the whole body.</small></div>
+        <div class="it"><b>Full Human Design reading</b><span class="p">$100</span><small>Type, profile and how your energy works, with a written chart.</small></div>
+        <div class="it"><b>Natal chart reading</b><span class="p">$175</span><small>Sun through Pluto plus Chiron, the Nodes and Lilith, with a full written report.</small></div>
+        <div class="it"><b>Couples relationship blueprint</b><span class="p">$250</span><small>Astrology and Human Design for both partners, with a document of findings.</small></div>
+      </div>
+    </div>
+    <p class="pm">Prices and times as listed on Booksy.</p>
+  </div>
+</section>
+
+<section class="lab" id="lab">
+  <div class="wrap">
+    <div class="pics rev">
+      <img class="p1" src="img/room.jpg" alt="The Lost Arts Barbershop with a white couch, yellow chairs and art on teal walls" loading="lazy">
+      <img class="p2" src="img/station.jpg" alt="Amanda's station with a white mirror and clippers" loading="lazy">
+      <div class="stamp"><span>Est.<b>2021</b>The LAB</span></div>
+    </div>
+    <div class="rev">
+      <span class="kick">Meet Amanda</span>
+      <h2>A third generation barber, <span>and a medicine woman.</span></h2>
+      <p>Amanda opened The LAB in 2021. She's a licensed barber and hair sculptor who cuts with clippers and shears, and she's trained as a shamanic practitioner in the Inca Q'ero lineage and as a Usui Reiki practitioner.</p>
+      <div class="chips"><span>3rd generation licensed barber</span><span>Q'ero lineage</span><span>Usui Reiki</span><span>Tarot &amp; astrology</span><span>Human Design</span></div>
+      <div class="quote">“Tarot doesn't tell the future, anyone saying that is a red flag!”<small>Amanda, on her tarot readings</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="room" id="room">
+  <div class="wrap">
+    <div class="rh rev">
+      <div><span class="kick">The room</span><h2>Teal walls, yellow chairs</h2></div>
+      <p>Natural light, plants, a white leather couch and walls hung with work by local artists.</p>
+    </div>
+    <div class="mosaic">
+      <div class="tile t1 rev"><img src="img/lounge.jpg" alt="The lounge with the white couch and yellow chairs" loading="lazy"><span>The lounge</span></div>
+      <div class="tile t2 rev"><img src="img/pano.jpg" alt="The whole shop from the window side" loading="lazy"><span>The whole room</span></div>
+      <div class="tile t3 rev"><img src="img/prints.jpg" alt="Prints by local artists for sale on the wall" loading="lazy"><span>Local art</span></div>
+      <div class="tile t4 rev"><img src="img/chair.jpg" alt="The black barber chair" loading="lazy"><span>The chair</span></div>
+      <div class="tile t5 rev"><img src="img/artwall.jpg" alt="An art wall with paintings and a mirror" loading="lazy"><span>The art wall</span></div>
+      <div class="tile t6 rev"><img src="img/windows.jpg" alt="Windows, plants and shelves of records" loading="lazy"><span>Records &amp; plants</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="vinyl">
+  <div class="wrap">
+    <div class="rec rev" id="rec">
+      <div class="disc"></div>
+      <div class="label"><svg><use href="#mark"/></svg></div>
+      <svg class="arm" viewBox="0 0 100 140" aria-hidden="true"><circle cx="85" cy="14" r="11" fill="#06191c"/><circle cx="85" cy="14" r="4" fill="#f2c230"/><path d="M85 14 60 110 44 128" fill="none" stroke="#06191c" stroke-width="6" stroke-linecap="round"/><rect x="34" y="122" width="18" height="12" rx="3" fill="#06191c" transform="rotate(30 43 128)"/></svg>
+      <button class="playb" id="playb"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg><span>Drop the needle</span></button>
+    </div>
+    <div class="rev">
+      <span class="kick">Bring your own vinyl</span>
+      <h2>Your record, your appointment.</h2>
+      <p>Bring a record and it plays while you're in the chair. Leave one for the shop's collection and take a little off your total.</p>
+      <div class="perk"><b>15%</b><span>off your appointment when you donate a vinyl record to the shop.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="revs">
+  <div class="wrap">
+    <div class="score rev"><b>5.0</b><div class="s"><div class="st">★★★★★</div><strong>263 reviews on Booksy</strong>Every single one is five stars.</div></div>
+    <div class="rgrid">
+      <div class="rv rev"><q>best barber you will find, period.</q><span><b>Nathan</b> · Regular clipper cut</span></div>
+      <div class="rv rev"><q>best in town. always knocks it out of the park</q><span><b>Mike</b> · Haircut and beard trim</span></div>
+      <div class="rv rev"><q>I always get a great haircut. Amanda is awesome!!!</q><span><b>Eva</b> · Skin fade</span></div>
+      <div class="rv rev"><q>Another great haircut!!!!!</q><span><b>Eva</b> · Back again</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="rev">
+      <span class="kick">Visit The LAB</span>
+      <h2>By appointment, Wednesday to Saturday</h2>
+      <div class="info">
+        <div class="row"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></i><div><b>905 E New Haven Ave, #204</b><span>Upstairs · Melbourne, FL 32901</span></div></div>
+        <div class="row"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><div><b>(321) 804-1067</b><span>Appointment only</span></div></div>
+        <div class="row"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><b id="openT">Open Wednesday to Saturday</b><span>Times change week to week, so the open slots on Booksy are the real hours.</span></div></div>
+      </div>
+      <div class="week" id="week"></div>
+      <div class="ctas">
+        <a class="btn g" href="https://booksy.com/en-us/444002_the-lost-arts-barbershop_barber-shop_15626_melbourne" target="_blank" rel="noopener">See open times</a>
+        <a class="btn o" href="tel:+13218041067">Call</a>
+        <a class="btn o" href="https://www.google.com/maps/search/?api=1&query=905+E+New+Haven+Ave+204+Melbourne+FL+32901" target="_blank" rel="noopener">Directions</a>
+      </div>
+    </div>
+    <div class="vph rev"><img src="img/windows.jpg" alt="Inside The Lost Arts Barbershop by the windows" loading="lazy"></div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <span class="lg"><svg style="color:var(--gold)"><use href="#mark"/></svg><span><b>THE LOST ARTS</b></span></span>
+  <span>905 E New Haven Ave #204, Melbourne, FL 32901 · (321) 804-1067</span>
+  <span>Sample site by Knight Growth</span>
+</div></footer>
+
+<div class="mbar" id="mbar">
+  <a class="b" href="https://booksy.com/en-us/444002_the-lost-arts-barbershop_barber-shop_15626_melbourne" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Book</a>
+  <a class="c" href="tel:+13218041067"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+</div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const hdr=$('#hdr'),mbar=$('#mbar');
+const onS=()=>{hdr.classList.toggle('solid',scrollY>30);mbar.classList.toggle('show',scrollY>innerHeight*.55)};
+addEventListener('scroll',onS,{passive:true});onS();
+
+// tarot cards
+const cards=[...$$('.card')],reset=$('#reset');
+const upd=()=>reset.classList.toggle('show',cards.some(c=>c.classList.contains('on')));
+cards.forEach(c=>{const f=()=>{c.classList.toggle('on');upd()};c.addEventListener('click',f);c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})});
+reset.onclick=()=>{cards.forEach(c=>c.classList.remove('on'));upd()};
+// gentle invite: flip the middle card once after a moment, then back
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){setTimeout(()=>{if(!cards.some(c=>c.classList.contains('on'))){cards[1].classList.add('on');setTimeout(()=>{cards[1].classList.remove('on');upd()},1800)}},1400)}
+
+// menu tabs (phone)
+$$('.tabs button').forEach(b=>b.onclick=()=>{$$('.tabs button').forEach(x=>x.classList.toggle('on',x===b));$$('.board .col').forEach(c=>c.classList.toggle('show',c.id===b.dataset.t))});
+
+// record
+const rec=$('#rec'),pb=$('#playb');
+pb.onclick=()=>{const on=rec.classList.toggle('play');pb.querySelector('span').textContent=on?'Lift the needle':'Drop the needle';pb.querySelector('svg').innerHTML=on?'<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>':'<path d="M7 4v16l13-8z"/>'};
+
+// week strip: Wed–Sat by appointment
+const days=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],open=[3,4,5,6];
+const wd=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short'}).format(new Date());
+const ti=days.indexOf(wd);
+$('#week').innerHTML=[1,2,3,4,5,6,0].map(i=>`<div class="${open.includes(i)?'open':''} ${i===ti?'today':''}">${days[i]}</div>`).join('');
+if(ti>=0)$('#openT').textContent=open.includes(ti)?'Today is a shop day, by appointment':'Closed today · back '+days[open.find(d=>d>ti)??3];
+
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rev').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
