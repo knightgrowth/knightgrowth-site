@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Two Feathers Gallery · Native American Jewelry, Pottery & Kachinas · Downtown Melbourne, FL</title>
+<meta name="description" content="Two Feathers Gallery at 828 E New Haven Ave in downtown Melbourne, FL: Native American jewelry, rare White Buffalo turquoise, pottery, kachina dolls and old pawn. Call (321) 733-1227.">
+<meta name="theme-color" content="#131211">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#131211;--slate:#1d1f21;--slate2:#26292c;--sand:#efe3cf;--sand2:#e2d2b6;--copper:#c9763f;--copper2:#e39a62;--turq:#3cc4b4;--turq2:#7fe0d4;--adobe:#8e3326;--mute:#b3aa9d;--line:rgba(239,227,207,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--sand);font:400 17px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{width:min(1220px,100% - 48px);margin:0 auto}
+.word{font-family:'Amatic SC',cursive;font-weight:700;letter-spacing:.04em;line-height:.9}
+.serif{font-family:'DM Serif Display',serif;font-weight:400;line-height:1.08}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font:800 12px/1 Manrope;letter-spacing:.24em;text-transform:uppercase;color:var(--turq2)}
+.eyebrow:before{content:"";width:26px;height:1px;background:currentColor}
+.btn{display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:transform .2s,background .2s,box-shadow .2s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.tq{background:var(--turq);color:#08201d;box-shadow:0 12px 30px -12px rgba(60,196,180,.7)}
+.btn.tq:hover{transform:translateY(-2px);background:var(--turq2)}
+.btn.ol{border:1px solid rgba(239,227,207,.3)}
+.btn.ol:hover{background:rgba(239,227,207,.08)}
+.mark{color:var(--copper)}
+.mark path,.mark circle{fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+/* header */
+#hdr{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+#hdr.solid{background:rgba(19,18,17,.86);backdrop-filter:blur(14px);border-color:var(--line)}
+#hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:40px;height:40px}
+.brand b{font:700 30px/1 'Amatic SC';letter-spacing:.05em;color:var(--sand)}
+#hdr nav{display:flex;gap:30px;font-weight:600;font-size:15px;color:#d8ccb9}
+#hdr nav a:hover{color:#fff}
+.hcall{height:42px;padding:0 18px;border-radius:999px;background:var(--turq);color:#08201d;font-weight:800;font-size:14px;display:flex;align-items:center;gap:8px}
+.hcall svg{width:15px;height:15px}
+
+/* hero */
+.hero{position:relative;min-height:max(760px,100vh);padding:130px 0 80px;display:flex;align-items:center;overflow:hidden;background:radial-gradient(60% 70% at 85% 30%,rgba(201,118,63,.18),transparent 70%),radial-gradient(50% 60% at 0% 100%,rgba(60,196,180,.1),transparent 70%),var(--ink)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:70px;align-items:center}
+.hero h1{font-size:clamp(84px,10.5vw,158px);color:var(--sand);margin:22px 0 0}
+.hero h1 span{display:block}
+.hero h1 span:last-child{color:var(--copper2)}
+.hero .lead{font-size:clamp(24px,2.3vw,32px);margin-top:26px;max-width:540px;color:#f6ecdc}
+.hero .lead cite{display:block;margin-top:10px;font:600 14px/1.4 Manrope;font-style:normal;color:var(--mute)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px;font-size:15px;color:#d3c7b4}
+.meta span{display:inline-flex;align-items:center;gap:8px}
+.dot{width:9px;height:9px;border-radius:50%;background:#8b8378}
+.dot.yes{background:#5be2a7;box-shadow:0 0 0 5px rgba(91,226,167,.18)}
+.dot.no{background:var(--copper)}
+.bigmark{position:absolute;right:-60px;top:50%;width:min(620px,48vw);transform:translateY(-50%);opacity:.08;color:var(--sand);pointer-events:none}
+.bigmark path,.bigmark circle{stroke-width:1.2}
+.art{position:relative;height:min(640px,72vh);min-height:500px}
+.art .main{position:absolute;inset:0 0 70px 60px;border-radius:200px 200px 22px 22px;overflow:hidden;box-shadow:0 50px 90px -40px #000;border:1px solid rgba(239,227,207,.18)}
+.art .main img{width:100%;height:100%;object-fit:cover;animation:pan 26s ease-in-out infinite alternate;transform-origin:50% 40%}
+@keyframes pan{0%{transform:scale(1.08) translate(1%,1%)}100%{transform:scale(1.3) translate(-4%,-3%)}}
+.art .main:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(19,18,17,.55))}
+.art .inset{position:absolute;left:0;bottom:0;width:44%;background:var(--sand);color:var(--ink);padding:10px 10px 14px;border-radius:16px;box-shadow:0 30px 50px -20px #000;transform:rotate(-3deg)}
+.art .inset img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
+.art .inset p{font:700 13px/1.4 Manrope;margin:10px 4px 0}
+.art .inset p span{display:block;font-weight:500;color:#6b6052}
+.drawn path,.drawn circle{stroke-dasharray:400;stroke-dashoffset:400;animation:draw 2.6s cubic-bezier(.6,0,.2,1) forwards}
+.drawn path:nth-of-type(2n){animation-delay:.5s}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+/* inlay stripe */
+.inlay{height:14px;background:linear-gradient(90deg,var(--turq) 0 18%,var(--ink) 18% 20%,var(--copper) 20% 34%,var(--ink) 34% 36%,var(--sand) 36% 44%,var(--ink) 44% 46%,var(--turq) 46% 60%,var(--ink) 60% 62%,var(--adobe) 62% 74%,var(--ink) 74% 76%,var(--copper) 76% 90%,var(--ink) 90% 92%,var(--sand) 92%);background-size:520px 100%}
+
+/* window band */
+.windowband{background:var(--sand);color:var(--ink);padding:110px 0}
+.windowband .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:70px;align-items:end}
+.windowband .eyebrow{color:#9a5a2d}
+.windowband h2{font-size:clamp(50px,6.4vw,96px);margin-top:20px;color:var(--ink)}
+.windowband h2 em{font-style:italic;color:#9a5a2d}
+.windowband p{font-size:18px;color:#4a4237;max-width:440px}
+.windowband blockquote{margin-top:24px;padding:22px 24px;border-left:4px solid var(--turq);background:rgba(19,18,17,.05);border-radius:0 14px 14px 0}
+.windowband blockquote q{font:400 21px/1.4 'DM Serif Display'}
+.windowband blockquote cite{display:block;margin-top:8px;font-style:normal;font-size:14px;font-weight:700;color:#6b6052}
+
+section{position:relative}
+.sec{padding:120px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:44px}
+.head h2{font-size:clamp(44px,5.4vw,80px);margin-top:16px}
+.head p{max-width:420px;color:var(--mute);font-size:18px}
+
+/* collection */
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.chip{height:44px;padding:0 20px;border-radius:999px;border:1px solid rgba(239,227,207,.25);font-weight:700;font-size:15px;color:#e5d8c4;transition:.25s}
+.chip:hover{border-color:var(--copper2)}
+.chip.on{background:var(--copper);border-color:var(--copper);color:#1b0f06}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:250px;gap:16px;grid-auto-flow:dense}
+.tile{position:relative;border-radius:18px;overflow:hidden;background:var(--slate);text-align:left;transition:opacity .45s,transform .45s}
+.tile.w{grid-column:span 2}.tile.t{grid-row:span 2}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.tile:hover img{transform:scale(1.06)}
+.tile:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(10,9,8,.85))}
+.tile figcaption{position:absolute;left:18px;right:18px;bottom:16px;z-index:1}
+.tile figcaption b{display:block;font:400 22px/1.15 'DM Serif Display';color:#fff}
+.tile figcaption span{font:800 11px/1 Manrope;letter-spacing:.18em;text-transform:uppercase;color:var(--turq2)}
+.tile.hide{display:none}
+.tile.pop{animation:pop .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{opacity:0;transform:scale(.96)}}
+.lb{position:fixed;inset:0;z-index:80;background:rgba(10,9,8,.92);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:30px}
+.lb.open{display:flex}
+.lb figure{max-width:min(1100px,100%);display:grid;gap:14px}
+.lb img{max-height:78vh;width:auto;margin:0 auto;border-radius:14px}
+.lb figcaption{text-align:center;font:400 22px/1.3 'DM Serif Display'}
+.lb .x,.lb .pv,.lb .nx{position:absolute;width:50px;height:50px;border-radius:50%;background:rgba(239,227,207,.1);display:grid;place-items:center}
+.lb .x{top:20px;right:20px}.lb .pv{left:20px;top:50%}.lb .nx{right:20px;top:50%}
+.lb svg{width:20px;height:20px}
+
+/* owners */
+.owners{background:linear-gradient(var(--slate),var(--ink));overflow:hidden}
+.owners .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px;align-items:start}
+.owners blockquote{position:sticky;top:110px}
+.owners blockquote q{display:block;font:400 clamp(34px,3.6vw,52px)/1.15 'DM Serif Display';color:#fbf2e4;quotes:"\201C" "\201D";margin-top:20px}
+.owners blockquote cite{display:block;margin-top:22px;font-style:normal;color:var(--mute);font-size:15px}
+.owners blockquote cite b{color:var(--copper2)}
+.rows{display:grid;gap:18px}
+.row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:22px;padding:30px;border-radius:22px;background:rgba(239,227,207,.04);border:1px solid var(--line);transition:background .3s,border-color .3s}
+.row:hover{background:rgba(201,118,63,.08);border-color:rgba(201,118,63,.4)}
+.row .n{font:700 46px/1 'Amatic SC';color:var(--copper2)}
+.row h3{font:400 27px/1.2 'DM Serif Display';color:#fff}
+.row p{margin-top:8px;color:#d0c4b1}
+.row q{display:block;margin-top:14px;padding-left:14px;border-left:2px solid var(--turq);font-size:15px;color:#e8dccb;font-style:italic}
+.row q+small{display:block;margin:6px 0 0 16px;color:var(--mute);font-size:13px}
+.nations{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.nations span{padding:7px 14px;border-radius:999px;background:rgba(60,196,180,.12);color:var(--turq2);font-weight:700;font-size:14px}
+
+/* duke */
+.duke{background:var(--adobe) radial-gradient(rgba(255,255,255,.06) 1px,transparent 1.5px) 0 0/18px 18px;color:#fff;overflow:hidden}
+.duke .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:70px;align-items:center}
+.duke .ph{position:relative;border-radius:24px;overflow:hidden;transform:rotate(-2deg);box-shadow:0 40px 70px -30px rgba(0,0,0,.7);border:6px solid var(--sand)}
+.duke .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:60% 40%}
+.duke .eyebrow{color:var(--sand)}
+.duke h2{font-size:clamp(70px,9vw,140px);margin-top:14px;color:var(--sand)}
+.duke p{font-size:19px;margin-top:16px;max-width:460px;color:#fbe6dc}
+.duke .q{display:inline-block;margin-top:24px;padding:14px 20px;border-radius:14px;background:rgba(0,0,0,.22);font-weight:700}
+.duke .q small{display:block;font-weight:500;opacity:.8;font-size:13px;margin-top:4px}
+
+/* reviews */
+.revs{background:var(--ink)}
+.score{display:flex;align-items:center;gap:20px}
+.score b{font:400 72px/1 'DM Serif Display';color:var(--copper2)}
+.score span{color:var(--mute);font-size:15px;line-height:1.4}
+.score span strong{display:block;color:var(--sand);font-size:17px}
+.mosaic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.rc{padding:30px 28px;border-radius:22px;background:var(--slate);border:1px solid var(--line);border-top:4px solid var(--turq)}
+.rc:nth-child(3n+2){border-top-color:var(--copper)}
+.rc:nth-child(3n){border-top-color:var(--sand2)}
+.rc.big{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(145deg,#2a2420,var(--slate))}
+.rc .st{color:#f2b65a;letter-spacing:3px;font-size:15px}
+.rc q{display:block;margin:14px 0 18px;font:400 21px/1.4 'DM Serif Display';color:#f8eedf}
+.rc.big q{font-size:clamp(28px,2.8vw,40px);line-height:1.2}
+.rc cite{font-style:normal;font-size:14px;color:var(--mute)}
+.rc cite b{color:var(--sand)}
+.rc.hl{background:var(--turq);color:#07201c;border-top-color:#07201c}
+.rc.hl q{color:#07201c}
+.rc.hl cite{color:#164a43}
+
+/* visit */
+.visit{background:var(--sand);color:var(--ink)}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:60px;align-items:center}
+.vph{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(60,30,10,.7)}
+.vph img{width:100%;aspect-ratio:655/360;object-fit:cover}
+.vph .tag{position:absolute;left:18px;bottom:18px;padding:12px 16px;border-radius:14px;background:var(--ink);color:var(--sand);font-weight:700;font-size:14px}
+.vph .tag b{color:var(--copper2)}
+.visit .eyebrow{color:#9a5a2d}
+.visit h2{font-size:clamp(40px,4.6vw,64px);margin:16px 0 8px}
+.visit .addr{font-size:19px;color:#4a4237}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:9px 16px;border-radius:999px;background:rgba(19,18,17,.07);font-weight:700;font-size:15px}
+.hours{margin-top:18px;display:grid;gap:2px;max-width:460px}
+.hours div{display:flex;justify-content:space-between;padding:9px 14px;border-radius:10px;font-size:16px;color:#3b342b}
+.hours div.today{background:var(--ink);color:var(--sand);font-weight:700}
+.hol{margin-top:10px;font-size:14px;color:#9a5a2d;font-weight:600}
+.visit .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.visit .btn.ol{border-color:rgba(19,18,17,.3)}
+.visit .btn.ol:hover{background:rgba(19,18,17,.06)}
+.visit .tel{display:block;margin-top:20px;font:400 32px/1 'DM Serif Display'}
+footer{padding:40px 0 50px;background:var(--ink);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .brand b{font-size:26px}
+.mbar{display:none}
+
+.rev{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rev.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  #hdr nav{display:none}
+  .hero{padding:110px 0 60px;min-height:0}
+  .hero .wrap,.windowband .wrap,.owners .wrap,.duke .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr);gap:46px}
+  .art{height:520px;min-height:0}
+  .bigmark{display:none}
+  .head{flex-direction:column;align-items:flex-start;gap:16px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:200px}
+  .owners blockquote{position:static}
+  .mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sec,.windowband{padding:90px 0}
+}
+@media (max-width:620px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 40px)}
+  .brand b{font-size:26px}.brand svg{width:34px;height:34px}
+  .hero h1{font-size:88px}
+  .hero .lead{font-size:24px}
+  .hero .ctas .btn{flex:1 1 auto;justify-content:center}
+  .art{height:440px}
+  .art .main{inset:0 0 60px 34px;border-radius:150px 150px 18px 18px}
+  .art .inset{width:50%}
+  .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-auto-rows:170px;gap:10px}
+  .tile.w{grid-column:span 2}
+  .tile figcaption{left:12px;right:12px;bottom:10px}
+  .tile figcaption b{font-size:17px}
+  .row{grid-template-columns:minmax(0,1fr);gap:6px;padding:24px 20px}
+  .mosaic{grid-template-columns:minmax(0,1fr)}
+  .rc.big{grid-column:auto;grid-row:auto}
+  .duke h2{font-size:84px}
+  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;gap:8px;padding:8px;border-radius:999px;background:rgba(19,18,17,.92);backdrop-filter:blur(14px);border:1px solid var(--line);box-shadow:0 16px 40px rgba(0,0,0,.6);transform:translateY(140%);transition:transform .35s}
+  .mbar.show{transform:none}
+  .mbar a{flex:1;height:48px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:15px}
+  .mbar a svg{width:17px;height:17px}
+  .mbar .c{background:var(--turq);color:#08201d}
+  .mbar .d{background:rgba(239,227,207,.08)}
+  footer{padding-bottom:110px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rev{opacity:1;transform:none}.drawn path,.drawn circle{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="fth">
+      <path d="M0,-86 C10,-70 11,-40 4,-14 L0,-14 L-4,-14 C-11,-40 -10,-70 0,-86Z"/>
+      <path d="M0,-80 L0,6"/>
+      <path d="M0,-66 L6,-72 M0,-54 L8,-61 M0,-42 L8,-49 M0,-30 L6,-36 M0,-66 L-6,-72 M0,-54 L-8,-61 M0,-42 L-8,-49 M0,-30 L-6,-36"/>
+    </g>
+  </defs>
+</svg>
+
+<header id="hdr"><div class="wrap">
+  <a class="brand" href="#top"><svg class="mark" viewBox="0 0 100 100"><circle cx="50" cy="48" r="38"/><use href="#fth" transform="translate(50,84) rotate(-17)"/><use href="#fth" transform="translate(50,84) rotate(19)"/></svg><b>Two Feathers Gallery</b></a>
+  <nav><a href="#collection">Collection</a><a href="#owners">The owners</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="hcall" href="tel:+13217331227"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+</div></header>
+
+<section class="hero" id="top">
+  <svg class="bigmark mark drawn" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="48" r="38"/><use href="#fth" transform="translate(50,84) rotate(-17)"/><use href="#fth" transform="translate(50,84) rotate(19)"/></svg>
+  <div class="wrap">
+    <div class="rev in">
+      <span class="eyebrow">Finest Native American jewelry</span>
+      <h1 class="word"><span>Two Feathers</span><span>Gallery</span></h1>
+      <p class="lead serif">A collection “you’d have to go back out west to find,” right on New Haven Ave.<cite>Frank S., a longtime customer, on Google</cite></p>
+      <div class="ctas">
+        <a class="btn tq" href="tel:+13217331227"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(321) 733-1227</a>
+        <a class="btn ol" href="https://www.google.com/maps/search/?api=1&query=Two+Feathers+Gallery+828+E+New+Haven+Ave+Melbourne+FL+32901" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get directions</a>
+      </div>
+      <div class="meta"><span><i class="dot" id="hdot"></i><b id="hstat">Mon–Sat 10–5, Sun 12–4</b></span><span>828 E New Haven Ave, Melbourne</span></div>
+    </div>
+    <div class="art rev in">
+      <div class="main"><img src="img/stones.jpg" alt="Turquoise and orange stone necklaces, pendants and cuffs laid out on slate" fetchpriority="high"></div>
+      <div class="inset"><img src="img/whitebuffalo.jpg" alt="White Buffalo turquoise earrings and pendant in Two Feathers Gallery boxes"><p>White Buffalo turquoise earrings and pendant<span>A shopper's photo, Feb 2026</span></p></div>
+    </div>
+  </div>
+</section>
+
+<div class="inlay"></div>
+
+<section class="windowband">
+  <div class="wrap">
+    <div class="rev">
+      <span class="eyebrow">Painted on the front window</span>
+      <h2 class="serif">Rare White <em>“Buffalo”</em> Turquoise</h2>
+    </div>
+    <div class="rev">
+      <p>It's lettered right on the glass at 828, and it's in the cases inside: white stone with dark matrix, set in silver earrings, pendants and rings.</p>
+      <blockquote><q>I ended up getting a set of White Buffalo Turquoise Earrings and a pendant necklace. They are absolutely gorgeous and the owner’s son was wonderful to work with!</q><cite>Taylor Coffman · Google review, 10 months ago</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="collection">
+  <div class="wrap">
+    <div class="head rev">
+      <div><span class="eyebrow">The collection</span><h2 class="serif">Walk the cases.</h2></div>
+      <p>Jewelry, pottery, kachina dolls, stones and wall pieces fill the long room. Tap a photo to look closer.</p>
+    </div>
+    <div class="chips rev" id="chips">
+      <button class="chip on" data-f="all">All</button><button class="chip" data-f="jewelry">Jewelry</button><button class="chip" data-f="pottery">Pottery</button><button class="chip" data-f="kachina">Kachinas</button><button class="chip" data-f="stones">Stones</button><button class="chip" data-f="walls">On the walls</button>
+    </div>
+    <div class="grid rev" id="grid">
+      <button class="tile w t" data-c="jewelry"><img src="img/stones.jpg" alt="" loading="lazy"><figcaption><span>Jewelry</span><b>Necklaces, pendants and cuffs</b></figcaption></button>
+      <button class="tile t" data-c="kachina"><img src="img/kachina.jpg" alt="" loading="lazy"><figcaption><span>Kachinas</span><b>A full case of kachina dolls</b></figcaption></button>
+      <button class="tile" data-c="pottery"><img src="img/pottery.jpg" alt="" loading="lazy"><figcaption><span>Pottery</span><b>Painted pots and carvings</b></figcaption></button>
+      <button class="tile w" data-c="jewelry"><img src="img/counter.jpg" alt="" loading="lazy"><figcaption><span>Jewelry</span><b>The ring and turquoise counter</b></figcaption></button>
+      <button class="tile" data-c="jewelry"><img src="img/whitebuffalo.jpg" alt="" loading="lazy" style="object-position:50% 70%"><figcaption><span>Jewelry</span><b>White Buffalo turquoise</b></figcaption></button>
+      <button class="tile w" data-c="stones walls"><img src="img/aisle.jpg" alt="" loading="lazy"><figcaption><span>Stones</span><b>Stones up front, art on the walls</b></figcaption></button>
+      <button class="tile w" data-c="stones"><img src="img/minerals.jpg" alt="" loading="lazy"><figcaption><span>Stones</span><b>Minerals, crystals and books</b></figcaption></button>
+      <button class="tile w" data-c="walls"><img src="img/wall.jpg" alt="" loading="lazy"><figcaption><span>On the walls</span><b>Shields, belts and wall pieces</b></figcaption></button>
+    </div>
+  </div>
+</section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo">
+  <button class="x" id="lbx" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="pv" id="lbp" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+  <figure><img id="lbi" src="" alt=""><figcaption id="lbc"></figcaption></figure>
+  <button class="nx" id="lbn" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 18l6-6-6-6"/></svg></button>
+</div>
+
+<section class="owners sec" id="owners">
+  <div class="wrap">
+    <blockquote class="rev">
+      <span class="eyebrow">Ask who made it</span>
+      <q>The owners know their inventory and can tell you about the artist…</q>
+      <cite><b>Frank Shaughnessy</b>, who used to buy at trading posts around the Four Corners · Google review, 8 months ago</cite>
+    </blockquote>
+    <div class="rows">
+      <div class="row rev"><span class="n">01</span><div><h3>Old pawn and new work</h3><p>Pieces with years on them sit next to new jewelry, and buyers who know the Southwest say both hold up.</p><q>…everything in this gallery that I handled was the real deal, both the new pieces and the old pawn.</q><small>Jeremy Ondo · 3 years ago</small></div></div>
+      <div class="row rev"><span class="n">02</span><div><h3>Work from many nations</h3><p>One shopper from New Mexico found pottery, jewelry and kachina dolls from several tribes here, including:</p><div class="nations"><span>Zuni</span><span>Hopi</span><span>Navajo</span></div></div></div>
+      <div class="row rev"><span class="n">03</span><div><h3>Bring yours in too</h3><p>Regulars buy here and also bring their own pieces in for repair. Call to ask about yours.</p><q>They are great people and very helpful with all my Native American jewelry needs.</q><small>Deon Kempfer · 5 years ago</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="duke sec">
+  <div class="wrap">
+    <div class="ph rev"><img src="img/duke.jpg" alt="A life-size John Wayne cutout in front of a wall of cowboy boots" loading="lazy"></div>
+    <div class="rev">
+      <span class="eyebrow">In the back of the shop</span>
+      <h2 class="word">Say howdy to the Duke.</h2>
+      <p>A life-size John Wayne cutout keeps watch in the back room, and shoppers still mention him in their reviews.</p>
+      <span class="q">“John Wayne cutout in the back!!”<small>Creed on the move! · Google review, 3 years ago</small></span>
+    </div>
+  </div>
+</section>
+
+<section class="revs sec" id="reviews">
+  <div class="wrap">
+    <div class="head rev">
+      <div><span class="eyebrow">Google reviews</span><h2 class="serif">Gifts worth the hunt</h2></div>
+      <div class="score"><b>29</b><span><strong>five-star reviews</strong>on Google, out of 43</span></div>
+    </div>
+    <div class="mosaic">
+      <figure class="rc big rev"><div><div class="st">★★★★★</div><q>Almost every special occasion we have I choose my gift with my husband, from Two Feathers. The owners are extremely knowledgeable about their merchandise and everything is unique and one of a kind. It’s like a treasure hunt.</q></div><cite><b>Lise Bowles</b> · 5 years ago</cite></figure>
+      <figure class="rc rev"><div class="st">★★★★★</div><q>I bought some beautiful and unique pieces there. Really nothing like it around here.</q><cite><b>Michael Allen</b> · 6 years ago</cite></figure>
+      <figure class="rc hl rev"><q>It’s like comparing a piece of handmade furniture to a piece from Rooms to Go.</q><cite>From a Google review</cite></figure>
+      <figure class="rc rev"><div class="st">★★★★★</div><q>Beautiful pieces of jewelry here! Lots of different types of stone, pottery, and silver!</q><cite><b>Creed on the move!</b> · 3 years ago</cite></figure>
+      <figure class="rc rev"><div class="st">★★★★★</div><q>The gallery had some very authentic and very unusual one of a kind pieces!</q><cite><b>april hope</b> · 6 years ago</cite></figure>
+      <figure class="rc rev"><div class="st">★★★★★</div><q>The pieces are all Beautiful, The customer service was great.</q><cite><b>Adam Senn</b> · 7 years ago</cite></figure>
+    </div>
+  </div>
+</section>
+
+<div class="inlay"></div>
+
+<section class="visit sec" id="visit">
+  <div class="wrap">
+    <div class="vph rev"><img src="img/street.jpg" alt="The Two Feathers Gallery storefront under the rust red metal roof on New Haven Ave" loading="lazy"><span class="tag">Look for <b>828</b> under the rust red roof</span></div>
+    <div class="rev">
+      <span class="eyebrow">Visit the gallery</span>
+      <h2 class="serif">Downtown Melbourne, on New Haven.</h2>
+      <p class="addr">828 E New Haven Ave, Melbourne, FL 32901</p>
+      <span class="status"><i class="dot" id="vdot"></i><span id="openT">Checking hours…</span></span>
+      <div class="hours" id="hours"></div>
+      <p class="hol" id="hol">Hours may differ on New Year's Eve and New Year's Day. Call ahead.</p>
+      <a class="tel" href="tel:+13217331227">(321) 733-1227</a>
+      <div class="ctas">
+        <a class="btn tq" href="tel:+13217331227">Call the gallery</a>
+        <a class="btn ol" href="https://www.google.com/maps/search/?api=1&query=Two+Feathers+Gallery+828+E+New+Haven+Ave+Melbourne+FL+32901" target="_blank" rel="noopener">Directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <a class="brand" href="#top"><svg class="mark" viewBox="0 0 100 100"><circle cx="50" cy="48" r="38"/><use href="#fth" transform="translate(50,84) rotate(-17)"/><use href="#fth" transform="translate(50,84) rotate(19)"/></svg><b>Two Feathers Gallery</b></a>
+  <span>828 E New Haven Ave, Melbourne, FL 32901 · (321) 733-1227</span>
+  <span>Sample site by Knight Growth</span>
+</div></footer>
+
+<div class="mbar" id="mbar">
+  <a class="c" href="tel:+13217331227"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+  <a class="d" href="https://www.google.com/maps/search/?api=1&query=Two+Feathers+Gallery+828+E+New+Haven+Ave+Melbourne+FL+32901" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Directions</a>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const hdr=$('#hdr'),mbar=$('#mbar');
+const onS=()=>{hdr.classList.toggle('solid',scrollY>30);mbar.classList.toggle('show',scrollY>innerHeight*.6)};
+addEventListener('scroll',onS,{passive:true});onS();
+
+// collection filter
+const tiles=[...document.querySelectorAll('.tile')];
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
+  document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));
+  const f=c.dataset.f;
+  tiles.forEach(t=>{const show=f==='all'||t.dataset.c.split(' ').includes(f);t.classList.toggle('hide',!show);if(show){t.classList.remove('pop');void t.offsetWidth;t.classList.add('pop')}});
+});
+// lightbox
+const lb=$('#lb'),lbi=$('#lbi'),lbc=$('#lbc');let li=0;
+const vis=()=>tiles.filter(t=>!t.classList.contains('hide'));
+function openLb(t){const v=vis();li=v.indexOf(t);showLb()}
+function showLb(){const v=vis(),t=v[(li+v.length)%v.length];li=(li+v.length)%v.length;lbi.src=t.querySelector('img').src;lbi.alt=t.querySelector('b').textContent;lbc.textContent=t.querySelector('b').textContent;lb.classList.add('open')}
+tiles.forEach(t=>t.onclick=()=>openLb(t));
+$('#lbx').onclick=()=>lb.classList.remove('open');
+$('#lbp').onclick=e=>{e.stopPropagation();li--;showLb()};
+$('#lbn').onclick=e=>{e.stopPropagation();li++;showLb()};
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('open')};
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')lb.classList.remove('open');if(e.key==='ArrowRight'){li++;showLb()}if(e.key==='ArrowLeft'){li--;showLb()}});
+
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rev:not(.in)').forEach(el=>io.observe(el));
+
+// hours (America/New_York)
+const H={0:[12,16],1:[10,17],2:[10,17],3:[10,17],4:[10,17],5:[10,17],6:[10,17]};
+const SPECIAL={'2026-12-31':'maybe','2027-01-01':'maybe'};
+const DN=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const fmt=h=>h===12?'12 PM':h>12?(h-12)+' PM':h+' AM';
+function nowET(){const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',weekday:'short',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));const wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[p.weekday];return{d:wd,h:+p.hour+(+p.minute)/60,key:`${p.year}-${p.month}-${p.day}`}}
+const n=nowET(),hrs=$('#hours');
+[1,2,3,4,5,6,0].forEach(d=>{const r=H[d];const el=document.createElement('div');if(d===n.d)el.className='today';el.innerHTML=`<span>${DN[d]}</span><span>${fmt(r[0])} – ${fmt(r[1])}</span>`;hrs.appendChild(el)});
+if(n.key>'2027-01-01')$('#hol').remove();
+(function(){let txt,cls,r=H[n.d];
+  if(SPECIAL[n.key]==='maybe'){txt='Holiday hours may differ today · call ahead';cls=''}
+  else if(n.h>=r[0]&&n.h<r[1]){txt='Open now · until '+fmt(r[1]);cls='yes'}
+  else if(n.h<r[0]){txt='Opens today at '+fmt(r[0]);cls='no'}
+  else{const t=H[(n.d+1)%7];txt='Closed now · opens tomorrow at '+fmt(t[0]);cls='no'}
+  $('#openT').textContent=txt;$('#hstat').textContent=txt;
+  [$('#vdot'),$('#hdot')].forEach(d=>{if(cls)d.classList.add(cls)});
+})();
+</script>
+</body>
+</html>
