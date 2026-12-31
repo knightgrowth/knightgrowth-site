@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cocina Café Melbourne · Latin Caribbean Food in Melbourne Square</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Lobster&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--esp:#22150e;--esp2:#2e1d14;--wood:#4a2e1f;--red:#d6202f;--red2:#b01522;--cream:#f6efe4;--tile:#fbf8f3;--gold:#f2b134;--ink:#22150e;--mut:#c9b7a4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--esp);color:var(--cream);font-family:"Work Sans",system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+.sign{font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+h1,h2,h3{font-family:"Oswald",sans-serif;text-transform:uppercase;font-weight:700;line-height:1;letter-spacing:.01em}
+.script{font-family:"Lobster",cursive;text-transform:none;font-weight:400;letter-spacing:0;color:var(--red)}
+.kick{font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.18em;font-size:13px;font-weight:600;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.06em;font-weight:600;font-size:16px;padding:15px 24px;border-radius:10px;box-shadow:0 10px 28px -10px rgba(214,32,47,.8);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--red2)}
+.btn svg{width:18px;height:18px}
+.tlink{font-family:"Oswald",sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:15px;border-bottom:2px solid var(--red);padding-bottom:2px}
+.rev{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.rev.in{opacity:1;transform:none}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(34,21,14,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(246,239,228,.08)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:70px;gap:24px}
+.logo{display:flex;align-items:baseline;gap:6px;line-height:1}
+.logo b{font-family:"Lobster",cursive;font-weight:400;font-size:34px;color:var(--red);text-shadow:0 1px 0 rgba(0,0,0,.3)}
+.logo i{font-style:normal;font-family:"Lobster",cursive;font-size:26px;color:var(--cream)}
+.signnav{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--cream)}
+.signnav button{background:none;border:0;color:inherit;font:inherit;cursor:pointer;letter-spacing:.08em;opacity:.85;transition:opacity .2s,color .2s}
+.signnav button:hover{opacity:1;color:var(--gold)}
+.signnav .dot{width:5px;height:5px;border-radius:50%;background:var(--red)}
+.hd .btn{padding:11px 18px;font-size:14px}
+
+/* hero */
+.hero{position:relative;padding:56px 0 0}
+.hgrid{display:grid;grid-template-columns:1.02fr 1fr;gap:48px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:9px;background:rgba(246,239,228,.07);border:1px solid rgba(246,239,228,.14);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;margin-bottom:22px}
+.status .lt{width:8px;height:8px;border-radius:50%;background:#7a6a5c}
+.status.open .lt{background:#45d483;box-shadow:0 0 0 4px rgba(69,212,131,.18)}
+.hero h1{font-size:clamp(46px,6.4vw,92px);margin-bottom:6px}
+.hero h1 .script{display:block;font-size:.66em;margin-top:6px;transform:rotate(-3deg);transform-origin:left}
+.hero p.lead{font-size:19px;color:var(--mut);max-width:520px;margin:22px 0 30px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.chip{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid rgba(246,239,228,.16);color:var(--mut)}
+.stage{position:relative;aspect-ratio:1/0.92;border-radius:26px;background:
+ linear-gradient(var(--tile),var(--tile)) padding-box;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.tiles{position:absolute;inset:0;background-color:var(--tile);background-image:
+ linear-gradient(rgba(34,21,14,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(34,21,14,.07) 1.5px,transparent 1.5px);
+ background-size:96px 48px,96px 48px;background-position:0 0,0 0}
+.tiles.off{background-image:linear-gradient(rgba(34,21,14,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(34,21,14,.07) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(34,21,14,.07) 1.5px,transparent 1.5px);
+ background-size:96px 48px,96px 96px,96px 96px;background-position:0 0,0 0,48px 48px}
+.stage .sand{position:absolute;left:4%;right:4%;top:14%;width:92%;mix-blend-mode:multiply;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotate(-1deg)}}
+.stage .shelf{position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(180deg,#5a3826,#3b2418);border-top:4px solid #2a1910}
+.stage .shelf::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:var(--red)}
+.ticket{position:absolute;right:22px;top:22px;background:var(--red);color:#fff;border-radius:12px;padding:12px 16px;transform:rotate(4deg);box-shadow:0 14px 30px -12px rgba(0,0,0,.6)}
+.ticket small{display:block;font-family:"Oswald";letter-spacing:.14em;font-size:11px;opacity:.9}
+.ticket b{font-family:"Oswald";font-size:22px;letter-spacing:.02em}
+.namecard{position:absolute;left:22px;bottom:30px;z-index:2;color:var(--cream)}
+.namecard small{font-family:"Oswald";letter-spacing:.16em;font-size:12px;color:var(--gold);text-transform:uppercase}
+.namecard b{display:block;font-family:"Lobster";font-weight:400;font-size:30px;line-height:1.1}
+
+/* sign marquee */
+.signbar{margin-top:64px;background:var(--wood);border-top:3px solid var(--red);border-bottom:1px solid rgba(0,0,0,.4);overflow:hidden;white-space:nowrap}
+.signbar .tr{display:inline-flex;gap:28px;padding:16px 0;animation:mq 34s linear infinite;font-size:22px;color:var(--cream)}
+.signbar span{display:inline-flex;align-items:center;gap:28px}
+.signbar span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* menu board */
+.board{padding:110px 0 100px;background:radial-gradient(1200px 500px at 50% 0,#3a2519,transparent 70%)}
+.bhead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:34px}
+.bhead h2{font-size:clamp(40px,5vw,68px)}
+.bhead p{max-width:380px;color:var(--mut)}
+.screen{background:#120b07;border:10px solid #0b0604;border-radius:22px;box-shadow:0 0 0 1px rgba(255,255,255,.05),0 50px 90px -40px rgba(0,0,0,.9);overflow:hidden}
+.tabs{display:flex;background:var(--red);overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:1;min-width:130px;background:none;border:0;color:#fff;font-family:"Oswald";text-transform:uppercase;letter-spacing:.1em;font-weight:600;font-size:16px;padding:16px 12px;cursor:pointer;opacity:.78;position:relative;transition:opacity .2s,background .2s}
+.tabs button:hover{opacity:1}
+.tabs button.on{opacity:1;background:var(--red2)}
+.tabs button.on::after{content:"";position:absolute;left:50%;bottom:-1px;width:14px;height:14px;background:#120b07;transform:translateX(-50%) rotate(45deg) translateY(7px)}
+.bbody{display:grid;grid-template-columns:1.15fr 1fr;min-height:470px}
+.pic{position:relative;overflow:hidden;background:#000}
+.pic.cut{background:var(--tile)}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .6s ease,transform 1.2s ease}
+.pic.cut img{object-fit:contain;padding:26px;mix-blend-mode:multiply}
+.pic img.on{opacity:1;transform:scale(1)}
+.pic .cap{position:absolute;left:18px;bottom:18px;background:rgba(18,11,7,.85);color:var(--cream);font-family:"Oswald";text-transform:uppercase;letter-spacing:.1em;font-size:13px;padding:8px 12px;border-radius:8px;z-index:2}
+.items{padding:36px 38px;display:flex;flex-direction:column}
+.items h3{font-size:34px;margin-bottom:4px}
+.items .sub{color:var(--mut);font-size:15px;margin-bottom:22px}
+.items ul{list-style:none;display:grid;gap:2px}
+.items li{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;cursor:pointer;transition:background .2s;font-weight:500}
+.items li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);flex:none}
+.items li:hover,.items li.on{background:rgba(246,239,228,.07)}
+.items li.on{color:var(--gold)}
+.items li small{margin-left:auto;font-size:12px;color:var(--mut);letter-spacing:.04em}
+.items .note{margin-top:auto;padding-top:22px;font-size:14px;color:var(--mut);border-top:1px dashed rgba(246,239,228,.14)}
+.bdots{display:flex;gap:6px;justify-content:center;margin-top:18px}
+.bdots i{width:28px;height:4px;border-radius:2px;background:rgba(246,239,228,.15);overflow:hidden;position:relative}
+.bdots i.on::after{content:"";position:absolute;inset:0;background:var(--red);animation:fill 7s linear forwards}
+@keyframes fill{from{transform:translateX(-100%)}to{transform:none}}
+
+/* line */
+.line{background:var(--cream);color:var(--ink);padding:110px 0}
+.line .top{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:end;margin-bottom:46px}
+.line h2{font-size:clamp(40px,5vw,66px)}
+.line .top p{color:#6b5848;font-size:18px}
+.glass{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(34,21,14,.6);border:6px solid var(--esp)}
+.glass img{width:100%;aspect-ratio:973/375;object-fit:cover}
+.glass::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.18),transparent 40%);pointer-events:none}
+.glass .tag{position:absolute;top:16px;left:16px;background:var(--red);color:#fff;font-family:"Oswald";text-transform:uppercase;letter-spacing:.12em;font-size:13px;padding:7px 12px;border-radius:6px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.step{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -26px rgba(34,21,14,.5)}
+.step .ph{aspect-ratio:4/3;background:var(--tile);position:relative;overflow:hidden}
+.step .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.step .ph img.cut{object-fit:contain;padding:14px;mix-blend-mode:multiply}
+.step:hover .ph img{transform:scale(1.05)}
+.step .tx{padding:20px 22px 24px}
+.step .n{font-family:"Oswald";font-size:13px;letter-spacing:.16em;color:var(--red);font-weight:600}
+.step h3{font-size:24px;margin:6px 0 6px}
+.step p{font-size:15px;color:#6b5848}
+
+/* catering */
+.cater{position:relative;padding:120px 0;overflow:hidden}
+.cgrid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.cater h2{font-size:clamp(44px,5.6vw,76px)}
+.cater h2 .script{display:block;font-size:.7em;margin-top:8px}
+.cater p{color:var(--mut);margin:20px 0 26px;max-width:480px}
+.quote{border-left:3px solid var(--gold);padding:6px 0 6px 18px;margin-bottom:30px}
+.quote q{font-size:20px;font-style:italic;color:var(--cream);quotes:"“" "”"}
+.quote small{display:block;margin-top:8px;font-size:13px;color:var(--mut)}
+.trays{position:relative;height:520px}
+.tray{position:absolute;border-radius:20px;overflow:hidden;box-shadow:0 40px 70px -30px rgba(0,0,0,.8);border:5px solid #120b07}
+.tray img{width:100%;height:100%;object-fit:cover}
+.tray.a{left:0;top:0;width:78%;height:66%;transform:rotate(-3deg)}
+.tray.b{right:0;bottom:0;width:62%;height:54%;transform:rotate(4deg)}
+.tray .lb{position:absolute;left:12px;bottom:12px;background:var(--gold);color:var(--ink);font-family:"Oswald";text-transform:uppercase;letter-spacing:.1em;font-size:12px;font-weight:600;padding:6px 10px;border-radius:6px}
+
+/* family */
+.fam{background:var(--wood);padding:90px 0;position:relative}
+.fam::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(90deg,var(--red) 0 60px,var(--gold) 60px 120px)}
+.fgrid{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:center}
+.fam h2{font-size:clamp(36px,4.4vw,56px)}
+.fam p{color:#e3d3c1;margin-top:16px}
+.locs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.loc{background:rgba(18,11,7,.45);border:1px solid rgba(246,239,228,.1);border-radius:16px;padding:18px 20px}
+.loc.here{background:var(--red);border-color:var(--red)}
+.loc small{font-family:"Oswald";text-transform:uppercase;letter-spacing:.14em;font-size:11px;color:var(--gold)}
+.loc.here small{color:#fff;opacity:.85}
+.loc b{display:block;font-family:"Oswald";text-transform:uppercase;font-size:20px;margin:4px 0 2px}
+.loc span{font-size:14px;color:#e3d3c1}
+.loc.here span{color:#fff}
+
+/* reviews */
+.revs{padding:110px 0;background:var(--esp)}
+.rtop{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:40px}
+.rtop h2{font-size:clamp(40px,5vw,66px)}
+.score{display:flex;align-items:center;gap:16px}
+.score b{font-family:"Oswald";font-size:72px;line-height:1;color:var(--gold)}
+.score span{font-size:14px;color:var(--mut);line-height:1.4}
+.score .st{color:var(--gold);letter-spacing:2px;font-size:16px}
+.rgrid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:20px}
+.card{background:var(--esp2);border:1px solid rgba(246,239,228,.08);border-radius:20px;padding:26px;display:flex;flex-direction:column}
+.card.big{grid-row:span 2;background:var(--cream);color:var(--ink)}
+.card .st{color:var(--gold);letter-spacing:2px;font-size:14px;margin-bottom:12px}
+.card.big .st{color:var(--red)}
+.card p{font-size:16px;flex:1}
+.card.big p{font-size:21px;line-height:1.5}
+.card .who{margin-top:18px;font-size:13px;font-weight:600;color:var(--mut)}
+.card.big .who{color:#6b5848}
+.card .dish{display:flex;gap:10px;margin-top:22px}
+.card .dish img{width:50%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+
+/* visit */
+.visit{background:var(--cream);color:var(--ink);padding:100px 0 110px}
+.vgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px}
+.vcard{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px -30px rgba(34,21,14,.5)}
+.vcard .ph{height:280px;position:relative}
+.vcard .ph img{width:100%;height:100%;object-fit:cover}
+.vcard .bd{padding:28px 30px 32px}
+.vcard h2{font-size:clamp(34px,4vw,50px)}
+.vcard .addr{color:#6b5848;margin:10px 0 22px}
+.vcard .row{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+.vcard .tlink{color:var(--ink)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 24px}
+.facts div{background:var(--cream);border-radius:12px;padding:12px 14px;font-size:14px;font-weight:600}
+.facts span{display:block;font-weight:400;color:#6b5848;font-size:13px}
+.hours{background:var(--esp);color:var(--cream);border-radius:22px;padding:30px 32px}
+.hours .kick{margin-bottom:16px;display:block}
+.hours table{width:100%;border-collapse:collapse}
+.hours td{padding:12px 0;border-bottom:1px solid rgba(246,239,228,.09);font-size:16px}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--gold)}
+.hours .fine{font-size:13px;color:var(--mut);margin-top:18px}
+footer{background:#140c08;color:var(--mut);font-size:13px;padding:30px 0 34px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* mobile bar */
+.mbar{display:none}
+@media (max-width:980px){
+ .signnav{display:none}
+ .hgrid,.cgrid,.fgrid,.vgrid,.line .top{grid-template-columns:1fr}
+ .bbody{grid-template-columns:1fr}
+ .pic{height:320px}
+ .rgrid{grid-template-columns:1fr 1fr}
+ .card.big{grid-column:span 2;grid-row:auto}
+ .trays{height:440px}
+}
+@media (max-width:640px){
+ body{font-size:16px}
+ .hd{height:62px}
+ .logo b{font-size:29px}.logo i{font-size:22px}
+ .hd .btn{display:none}
+ .hero{padding-top:34px}
+ .hero p.lead{font-size:17px}
+ .stage{aspect-ratio:1/1}
+ .ticket{right:14px;top:14px;padding:9px 12px}.ticket b{font-size:18px}
+ .namecard b{font-size:24px}
+ .signbar{margin-top:44px}.signbar .tr{font-size:18px}
+ .board,.line,.cater,.revs{padding:76px 0}
+ .bhead,.rtop{flex-direction:column;align-items:flex-start}
+ .screen{border-width:6px;border-radius:16px}
+ .tabs button{min-width:112px;font-size:14px;padding:14px 8px}
+ .pic{height:260px}
+ .items{padding:24px 20px}
+ .items h3{font-size:28px}
+ .steps{grid-template-columns:1fr}
+ .trays{height:360px}
+ .locs{grid-template-columns:1fr}
+ .rgrid{grid-template-columns:1fr}
+ .card.big{grid-column:auto}
+ .card.big p{font-size:18px}
+ .score b{font-size:58px}
+ .vcard .ph{height:210px}
+ .vcard .bd,.hours{padding:24px 22px}
+ .facts{grid-template-columns:1fr}
+ footer{padding-bottom:100px}
+ .mbar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:50;gap:8px;padding:8px;background:rgba(18,11,7,.94);backdrop-filter:blur(10px);border-radius:16px;border:1px solid rgba(246,239,228,.1);box-shadow:0 16px 40px -10px rgba(0,0,0,.7)}
+ .mbar a{flex:1;text-align:center;font-family:"Oswald";text-transform:uppercase;letter-spacing:.08em;font-size:15px;padding:13px 0;border-radius:10px;color:var(--cream)}
+ .mbar a.call{background:var(--red);color:#fff;flex:1.6}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap hd">
+  <a href="#top" class="logo" aria-label="Cocina Café home"><b>Cocina</b><i>Café</i></a>
+  <nav class="signnav sign" aria-label="Menu sections">
+   <button data-go="0">Hot food</button><span class="dot"></span>
+   <button data-go="1">Sandwiches</button><span class="dot"></span>
+   <button data-go="2">Empanadas</button><span class="dot"></span>
+   <button data-go="3">Desserts</button><span class="dot"></span>
+   <button data-go="4">Coffee</button>
+  </nav>
+  <a class="btn" href="tel:+13212200154"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call to order</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap hgrid">
+  <div class="rev">
+   <div class="status" id="status"><span class="lt"></span><span id="statusTxt">Checking hours…</span></div>
+   <h1>Latin Caribbean food,<span class="script">hot off the line</span></h1>
+   <p class="lead">Roast pork, mofongo, empanadas and pressed sandwiches, made fresh every day inside Melbourne Square. Grab a plate at the counter or call ahead for pickup.</p>
+   <div class="ctas">
+    <a class="btn" href="tel:+13212200154"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call to order (321) 220-0154</a>
+    <a class="tlink" href="#menu">See the menu board</a>
+   </div>
+   <div class="chips"><span class="chip">Latino-owned</span><span class="chip">Dine in · Takeout · Delivery</span><span class="chip">Catering</span></div>
+  </div>
+  <div class="stage rev" aria-hidden="false">
+   <div class="tiles off"></div>
+   <img class="sand" src="img/tripleta.jpg" alt="Tripleta sandwich cut in half, packed with three meats, lettuce, tomato and onion">
+   <div class="ticket"><small>Phone order</small><b>(321) 220-0154</b></div>
+   <div class="shelf"></div>
+   <div class="namecard"><small>Shown here</small><b>The Tripleta</b></div>
+  </div>
+ </div>
+ <div class="signbar sign" aria-hidden="true"><div class="tr">
+  <span>Hot food</span><span>Salads</span><span>Empanadas</span><span>Desserts</span><span>Coffee</span><span>Latin Caribbean food</span>
+  <span>Hot food</span><span>Salads</span><span>Empanadas</span><span>Desserts</span><span>Coffee</span><span>Latin Caribbean food</span>
+ </div></div>
+</section>
+
+<section class="board" id="menu">
+ <div class="wrap">
+  <div class="bhead rev">
+   <div><span class="kick">The menu board</span><h2>What's behind <span class="script">the glass</span></h2></div>
+   <p>The same sections as the sign over the counter. Tap a tab, then tap a dish to see it.</p>
+  </div>
+  <div class="screen rev">
+   <div class="tabs" role="tablist" id="tabs"></div>
+   <div class="bbody">
+    <div class="pic" id="pic"><span class="cap" id="cap"></span></div>
+    <div class="items">
+     <h3 id="ttl"></h3>
+     <div class="sub" id="sub"></div>
+     <ul id="list"></ul>
+     <div class="note" id="note"></div>
+    </div>
+   </div>
+  </div>
+  <div class="bdots" id="bdots"></div>
+ </div>
+</section>
+
+<section class="line">
+ <div class="wrap">
+  <div class="top rev">
+   <div><span class="kick" style="color:var(--red)">How the line works</span><h2>Point, plate, <span class="script" style="white-space:nowrap;display:inline-block">pay here</span></h2></div>
+   <p>Everything on the hot line is labeled, from stewed beef and pepper steak to fried kingfish, pork ribs and chicharrón. Order at the glass and pay at the register.</p>
+  </div>
+  <div class="glass rev"><img src="img/hotline.jpg" alt="Cocina Café hot food line with labeled trays of stewed beef, pepper steak, chicken wings, kingfish, pork ribs and chicharrón"><span class="tag">Today's hot line</span></div>
+  <div class="steps">
+   <div class="step rev"><div class="ph"><img src="img/mofongo.jpg" alt="Mofongo topped with chicken and peppers"></div><div class="tx"><div class="n">Step 1</div><h3>Pick your protein</h3><p>Roast pork, stewed beef, pepper steak, fried fish and more, kept hot behind the glass.</p></div></div>
+   <div class="step rev"><div class="ph"><img src="img/plate.jpg" alt="Fried fish plate with white rice, sweet plantains and sauce"></div><div class="tx"><div class="n">Step 2</div><h3>Make it a plate</h3><p>Add rice and sweet plantains on the side. Reviewers say the portions are huge.</p></div></div>
+   <div class="step rev"><div class="ph"><img src="img/payhere.jpg" alt="The red Pay Here sign over the Cocina Café register and bakery case"></div><div class="tx"><div class="n">Step 3</div><h3>Pay here</h3><p>Pay at the register under the red sign, then eat in or take it with you.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="cater">
+ <div class="wrap cgrid">
+  <div class="rev">
+   <span class="kick">Catering</span>
+   <h2>Feeding a crowd?<span class="script">Bring the pernil</span></h2>
+   <p>Full trays of roast pork, sweet plantains and the sides that go with them, for birthdays, office lunches, holidays and weddings. Call the kitchen to set up your order.</p>
+   <div class="quote"><q>Great food. I actually got the catering for my wedding. The food is amazing with great prices.</q><small>Francis Ayala, Google review</small></div>
+   <a class="btn" href="tel:+13212200154"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call about catering</a>
+  </div>
+  <div class="trays rev">
+   <div class="tray a"><img src="img/pernil.jpg" alt="Catering tray of whole roast pork with crispy skin and lime"><span class="lb">Roast pork tray</span></div>
+   <div class="tray b"><img src="img/maduros.jpg" alt="Catering tray of caramelized sweet plantains"><span class="lb">Sweet plantains</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="fam">
+ <div class="wrap fgrid">
+  <div class="rev">
+   <span class="kick">Part of the Thrifty family</span>
+   <h2>Fresh from <span class="script">Thrifty</span></h2>
+   <p>Cocina Café cooks with fresh ingredients from Thrifty Specialty Produce &amp; Meats. You'll find the same kitchen at four spots across Brevard.</p>
+  </div>
+  <div class="locs rev">
+   <div class="loc here"><small>You are here</small><b>Melbourne Square</b><span>1700 W New Haven Ave, Ste 965</span></div>
+   <div class="loc"><small>Palm Bay</small><b>Malabar Rd</b><span>1150 Malabar Rd, Ste 101</span></div>
+   <div class="loc"><small>Inside Thrifty</small><b>Palm Bay</b><span>2135 Palm Bay Rd NE</span></div>
+   <div class="loc"><small>Inside Thrifty</small><b>Rockledge</b><span>920 Barton Blvd</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="revs">
+ <div class="wrap">
+  <div class="rtop rev">
+   <div><span class="kick">Google reviews</span><h2>Not your usual <span class="script">mall food</span></h2></div>
+   <div class="score"><b>4.3</b><span><span class="st">★★★★★</span><br>97 reviews<br>75 of them five-star</span></div>
+  </div>
+  <div class="rgrid">
+   <div class="card big rev"><div class="st">★★★★★</div><p>“It is hard to believe that this is a ‘mall restaurant!’ The food is MUY MUY BUENO!!!! We had two combos, one with chicken wing entree and one with the pernil entree. EXCELLENTE! The portions are HUGE, everything was fresh, flavorful, and hot!”</p><div class="dish"><img src="img/pernilplate.jpg" alt="Roast pork plate with rice and plantains"><img src="img/yuca.jpg" alt="Fried yuca with garlic sauce"></div><div class="who">Keith Green, Local Guide</div></div>
+   <div class="card rev"><div class="st">★★★★★</div><p>“Clean, delicious, by far one of the best PR foods I have tried in a while. Highly recommend, service is excellent.”</p><div class="who">Cynthia Lopez, Local Guide</div></div>
+   <div class="card rev"><div class="st">★★★★★</div><p>“The food was absolutely excellent, the restaurant was incredibly clean, and the staff was super friendly and welcoming.”</p><div class="who">Andelim</div></div>
+   <div class="card rev"><div class="st">★★★★★</div><p>“I’m a regular customer at both locations, and I absolutely love the food. It’s always fresh, delicious, and incredibly tasty.”</p><div class="who">Carlos Pacheco</div></div>
+   <div class="card rev"><div class="st">★★★★★</div><p>“Magnificent place to eat Latin food. Everything has great quality, and Libzie is very attentive and helpful.”</p><div class="who">Ihosvani Martin Girón, translated from Spanish</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wrap vgrid">
+  <div class="vcard rev">
+   <div class="ph"><img src="img/counter.jpg" alt="Cocina Café counter inside Melbourne Square mall"></div>
+   <div class="bd">
+    <span class="kick" style="color:var(--red)">Find us</span>
+    <h2>Inside Melbourne Square</h2>
+    <p class="addr">1700 W New Haven Ave, Ste 965, Melbourne, FL 32904</p>
+    <div class="facts">
+     <div>Dine in or takeout<span>Order at the counter</span></div>
+     <div>Delivery<span>Through Uber Eats and DoorDash</span></div>
+     <div>Phone orders<span>(321) 220-0154</span></div>
+     <div>Accessible<span>Wheelchair-accessible entrance</span></div>
+    </div>
+    <div class="row">
+     <a class="btn" href="tel:+13212200154">Call (321) 220-0154</a>
+     <a class="tlink" href="https://www.google.com/maps/search/?api=1&query=Cocina+Cafe+1700+W+New+Haven+Ave+Ste+965+Melbourne+FL" target="_blank" rel="noopener">Get directions</a>
+    </div>
+   </div>
+  </div>
+  <div class="hours rev">
+   <span class="kick">Hours</span>
+   <table id="hrs"></table>
+   <p class="fine">Mall hours may differ on holidays. Call ahead for big orders.</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>Cocina Café Melbourne · 1700 W New Haven Ave, Ste 965, Melbourne, FL 32904 · (321) 220-0154</span><span>Latin Caribbean food</span></div></footer>
+
+<div class="mbar"><a class="call" href="tel:+13212200154">Call to order</a><a href="https://www.google.com/maps/search/?api=1&query=Cocina+Cafe+1700+W+New+Haven+Ave+Ste+965+Melbourne+FL" target="_blank" rel="noopener">Map</a></div>
+
+<script>
+// ---- menu board ----
+const B=[
+ {t:"Hot food",h:"Hot food",s:"Kept hot behind the glass, served as a plate.",n:"You'll also find stewed beef, pepper steak, pork ribs and chicharrón on the line. Ask at the counter what's out today.",
+  i:[["Roast pork plate","pernilplate",1],["Mofongo with chicken","mofongo",0],["Fried fish with plantains","plate",0],["Fried yuca","yuca",1],["Sweet plantains","maduros",0],["Whole roast pork (pernil)","pernil",0]]},
+ {t:"Sandwiches",h:"Sandwiches",s:"Pressed on Cuban-style bread.",n:"Reviewers also call out the Philly and the pastrami.",
+  i:[["Tripleta","tripleta",1],["Egg and cheese","eggsand",1]]},
+ {t:"Empanadas",h:"Empanadas",s:"Golden, crisp and packed with filling.",n:"Grab a few for the road.",
+  i:[["Beef empanada","empanada",1]]},
+ {t:"Desserts",h:"Desserts",s:"From the bakery case by the register.",n:"One reviewer called the carrot cake one of the best they've had.",
+  i:[["Guava cheesecake","cheesecake",0],["Filled pastries","pastry",0],["Milkshakes","shake",0]]},
+ {t:"Coffee",h:"Coffee",s:"Hot coffee and bread for dunking.",n:"Pair it with something from the bakery case.",
+  i:[["Coffee with bread","cafe",0]]}
+];
+const imgs={};let cur=0,sel=0,timer=null;
+const pic=document.getElementById('pic'),cap=document.getElementById('cap'),tabs=document.getElementById('tabs'),list=document.getElementById('list'),dots=document.getElementById('bdots');
+const alts={pernil:"Tray of roast pork with crackling skin",mofongo:"Mofongo topped with chicken and peppers",plate:"Fried fish with rice and sweet plantains",yuca:"Fried yuca with garlic sauce",maduros:"Tray of sweet plantains",pernilplate:"Roast pork plate with rice, beans and plantains",tripleta:"Tripleta sandwich",eggsand:"Pressed egg and cheese sandwich",empanada:"Beef empanada cut open",cheesecake:"Guava cheesecake slice",pastry:"Powdered sugar pastries with caramel filling",shake:"Milkshake with whipped cream and a cherry",cafe:"Coffee with bread dunked in it"};
+B.forEach((b,k)=>b.i.forEach(([,f])=>{if(!imgs[f]){const im=new Image();im.src="img/"+f+".jpg";im.alt=alts[f]||"";im.dataset.f=f;pic.appendChild(im);imgs[f]=im}}));
+B.forEach((b,k)=>{const bt=document.createElement('button');bt.textContent=b.t;bt.setAttribute('role','tab');bt.onclick=()=>{go(k,0);restart()};tabs.appendChild(bt);const d=document.createElement('i');dots.appendChild(d)});
+function show(f,cut,label){Object.values(imgs).forEach(im=>im.classList.toggle('on',im.dataset.f===f));pic.classList.toggle('cut',!!cut);cap.textContent=label}
+function go(k,j){cur=k;sel=j;const b=B[k];
+ [...tabs.children].forEach((x,n)=>x.classList.toggle('on',n===k));
+ [...dots.children].forEach((x,n)=>{x.classList.remove('on');if(n===k){void x.offsetWidth;x.classList.add('on')}});
+ document.getElementById('ttl').textContent=b.h;document.getElementById('sub').textContent=b.s;document.getElementById('note').textContent=b.n;
+ list.innerHTML="";b.i.forEach(([name,f,cut],n)=>{const li=document.createElement('li');li.innerHTML=name+(n===j?'<small>Showing</small>':'');li.className=n===j?'on':'';li.onclick=()=>{go(k,n);restart()};list.appendChild(li)});
+ const [nm,f,cut]=b.i[j];show(f,cut,nm)}
+function restart(){clearInterval(timer);timer=setInterval(()=>{const b=B[cur];if(sel+1<b.i.length)go(cur,sel+1);else go((cur+1)%B.length,0)},7000)}
+document.querySelectorAll('[data-go]').forEach(x=>x.onclick=()=>{go(+x.dataset.go,0);restart();document.getElementById('menu').scrollIntoView({behavior:'smooth'})});
+go(0,0);restart();
+
+// ---- hours + status ----
+const H=[[720,1080],[660,1140],[660,1140],[660,1140],[660,1140],[600,1200],[600,1200]];// Sun..Sat minutes
+const names=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+function fmt(m){let h=Math.floor(m/60),mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+String(mm).padStart(2,"0"):"")+" "+ap}
+const ny=new Date(new Date().toLocaleString("en-US",{timeZone:"America/New_York"}));
+const day=ny.getDay(),now=ny.getHours()*60+ny.getMinutes();
+const order=[1,2,3,4,5,6,0];
+document.getElementById('hrs').innerHTML=order.map(d=>`<tr class="${d===day?'today':''}"><td>${names[d]}${d===day?' · today':''}</td><td>${fmt(H[d][0])} to ${fmt(H[d][1])}</td></tr>`).join("");
+const st=document.getElementById('status'),tx=document.getElementById('statusTxt');
+const [o,c]=H[day];
+if(now>=o&&now<c){st.classList.add('open');tx.textContent="Open now · until "+fmt(c)}
+else if(now<o){tx.textContent="Opens today at "+fmt(o)}
+else{const nd=(day+1)%7;tx.textContent="Opens "+(nd===((day+1)%7)?"tomorrow":names[nd])+" at "+fmt(H[nd][0])}
+
+// ---- reveal ----
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

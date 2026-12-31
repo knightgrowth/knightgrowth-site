@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rich's Auto Tech | Family-Owned Auto Repair in West Melbourne Since 2001</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Kaushan+Script&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d1830;--navy2:#132244;--navy3:#1b2e58;--red:#cf2232;--red2:#a3141f;--cream:#f4efe5;--cream2:#e7dfcf;--steel:#9fb0c8;--line:#26375e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--cream);font-family:"Inter",system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1220px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:"Anton",sans-serif;font-weight:400;line-height:.98;text-transform:uppercase;letter-spacing:.01em}
+.script{font-family:"Kaushan Script",cursive;text-transform:none;letter-spacing:0;color:var(--red)}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--steel)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;font-weight:800;font-size:16px;padding:15px 26px;border-radius:10px;box-shadow:0 14px 30px -14px rgba(207,34,50,.9);transition:transform .2s,background .2s}
+.btn:hover{background:#e12a3b;transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+.link{font-weight:800;border-bottom:2px solid var(--red);padding-bottom:2px}
+.rev{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.rev.in{opacity:1;transform:none}
+.stripe{height:8px;background:linear-gradient(90deg,var(--red) 0 33.3%,var(--cream) 33.3% 66.6%,var(--navy3) 66.6%)}
+
+nav{position:sticky;top:0;z-index:40;background:rgba(13,24,48,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font-family:"Kaushan Script";font-weight:400;font-size:30px;color:var(--red);text-shadow:0 1px 0 #fff3}
+.logo small{font-family:"Anton";font-size:12px;letter-spacing:.28em;color:var(--cream);margin-top:-2px;padding-left:4px}
+nav ul{display:flex;gap:30px;list-style:none;font-size:15px;font-weight:600;color:var(--steel)}
+nav ul a:hover{color:var(--cream)}
+nav .btn{padding:11px 20px;font-size:15px}
+
+/* hero */
+.hero{position:relative;padding:80px 0 120px;overflow:hidden;background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 44px,rgba(255,255,255,.025) 44px 46px);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);background:rgba(255,255,255,.04);padding:8px 16px;border-radius:999px;font-size:14px;font-weight:600;margin-bottom:26px}
+.dot{width:9px;height:9px;border-radius:50%;background:#7d8aa3}
+.dot.on{background:#46d17a;box-shadow:0 0 0 4px rgba(70,209,122,.2)}
+.hero h1{font-size:clamp(56px,7.4vw,104px)}
+.hero h1 .script{display:block;font-size:.56em;margin:.05em 0 .12em;transform:rotate(-3deg);transform-origin:left}
+.hero h1 .r{color:var(--red)}
+.hero p.lead{font-size:19px;color:#cfd7e6;max-width:520px;margin:24px 0 34px}
+.ctas{display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:38px}
+.badges span{font-size:13px;font-weight:700;border:1px solid var(--line);padding:7px 13px;border-radius:999px;color:var(--steel)}
+.shot{position:relative}
+.shot .main{border-radius:20px;overflow:hidden;border:8px solid var(--cream);box-shadow:0 40px 80px -30px rgba(0,0,0,.8);transform:rotate(1.5deg)}
+.shot .main img{width:100%;aspect-ratio:1145/620;object-fit:cover}
+.shot .wood{position:absolute;left:-40px;bottom:-60px;width:52%;border-radius:12px;overflow:hidden;border:6px solid var(--navy);box-shadow:0 24px 40px -16px rgba(0,0,0,.8);transform:rotate(-4deg)}
+.shot .rate{position:absolute;right:-14px;top:-26px;background:var(--red);color:#fff;border-radius:14px;padding:12px 18px;box-shadow:0 18px 30px -14px rgba(0,0,0,.7);transform:rotate(3deg)}
+.rate b{font-family:"Anton";font-size:30px;line-height:1;display:block}
+.rate small{font-size:12px;font-weight:700;letter-spacing:.04em}
+
+/* perks */
+.perks{background:var(--cream);color:var(--navy);padding:110px 0}
+.perks .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}
+.perks .eyebrow{color:var(--red2)}
+.perks h2{font-size:clamp(48px,5.6vw,80px);margin:12px 0 18px}
+.perks h2 .script{font-size:.62em}
+.perks h2 .dl{display:block;white-space:nowrap;margin-top:.12em;transform:rotate(-2deg);transform-origin:left}
+.perks p.sub{color:#45506a;max-width:500px;margin-bottom:28px}
+.plist{display:grid;gap:12px}
+.pk{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--cream2);border-radius:14px;padding:16px 18px}
+.pk i{flex:none;width:42px;height:42px;border-radius:10px;background:var(--navy);color:var(--cream);display:grid;place-items:center}
+.pk i svg{width:22px;height:22px}
+.pk b{display:block;font-size:17px}
+.pk span{font-size:15px;color:#55607a}
+.car{position:relative}
+.car img{width:100%;border-radius:20px;box-shadow:0 30px 60px -30px rgba(13,24,48,.6)}
+.car .tag{position:absolute;left:24px;bottom:-22px;background:var(--navy);color:var(--cream);border-radius:12px;padding:14px 20px;font-weight:700;font-size:15px;box-shadow:0 18px 30px -14px rgba(0,0,0,.5)}
+.car .tag b{color:var(--red);font-family:"Kaushan Script";font-weight:400;font-size:22px;margin-right:6px}
+
+/* visit steps */
+.visit{padding:110px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:40px}
+.head h2{font-size:clamp(48px,6vw,86px)}
+.head p{max-width:400px;color:#c4cde0}
+.track{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative;margin-bottom:26px}
+.track:before{content:"";position:absolute;left:10%;right:10%;top:27px;height:4px;background:var(--line);border-radius:4px}
+.track .fill{position:absolute;left:10%;top:27px;height:4px;background:var(--red);border-radius:4px;transition:width .5s ease;width:0}
+.st{font:inherit;cursor:pointer;background:none;border:0;color:var(--steel);display:flex;flex-direction:column;align-items:center;gap:10px;position:relative;z-index:1}
+.st .n{width:58px;height:58px;border-radius:50%;background:var(--navy2);border:3px solid var(--line);display:grid;place-items:center;font-family:"Anton";font-size:22px;color:var(--cream);transition:all .3s}
+.st span{font-size:14px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.st.done .n{background:var(--navy3);border-color:var(--red)}
+.st.on .n{background:var(--red);border-color:var(--red);box-shadow:0 0 0 6px rgba(207,34,50,.25);transform:scale(1.08)}
+.st.on span{color:var(--cream)}
+.panel{display:grid;grid-template-columns:1.2fr 1fr;border-radius:22px;overflow:hidden;background:var(--navy2);border:1px solid var(--line);min-height:420px}
+.panel .ph{position:relative;overflow:hidden}
+.panel .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .4s}
+.panel .ph img.fade{opacity:0}
+.panel .info{padding:46px;display:flex;flex-direction:column;justify-content:center}
+.panel .k{font-family:"Kaushan Script";font-size:26px;color:var(--red)}
+.panel h3{font-size:clamp(36px,3.6vw,52px);margin:4px 0 14px}
+.panel p{color:#cfd7e6}
+.panel .nav2{display:flex;gap:10px;margin-top:28px}
+.panel .nav2 button{font:inherit;font-weight:700;font-size:14px;cursor:pointer;border-radius:10px;padding:11px 18px;border:1px solid var(--line);background:transparent;color:var(--cream)}
+.panel .nav2 button.nx{background:var(--cream);color:var(--navy);border-color:var(--cream)}
+
+/* warranty */
+.war{background:var(--red);padding:90px 0;position:relative;overflow:hidden}
+.war:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,rgba(255,255,255,.05) 0 20px,transparent 20px 40px)}
+.war .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.war h2{font-size:clamp(44px,5vw,72px);color:#fff}
+.war p{color:#ffe1e3;margin-top:16px;max-width:470px}
+.odo{background:#0a1226;border-radius:22px;padding:30px;box-shadow:inset 0 0 0 4px #24365c,0 30px 60px -30px rgba(0,0,0,.7)}
+.odo .lbl{display:flex;justify-content:space-between;font-size:12px;font-weight:800;letter-spacing:.2em;color:var(--steel);margin-bottom:14px}
+.digits{display:flex;gap:6px;justify-content:center}
+.digits b{font-family:"Anton";font-size:clamp(46px,6vw,80px);line-height:1;width:1.1em;text-align:center;background:linear-gradient(180deg,#1b2a4d,#0e1a35 50%,#1b2a4d);color:var(--cream);border-radius:8px;padding:10px 0;box-shadow:inset 0 2px 0 rgba(255,255,255,.08)}
+.digits b.last{color:var(--red);background:linear-gradient(180deg,#f4efe5,#e3dccd 50%,#f4efe5)}
+.odo .sub{display:flex;justify-content:space-between;margin-top:18px;font-size:14px;font-weight:700;color:var(--cream)}
+.odo .sub span{color:var(--steel);font-weight:600}
+.yr{display:flex;gap:8px;margin-top:16px}
+.yr i{flex:1;height:10px;border-radius:5px;background:#24365c;overflow:hidden;position:relative}
+.yr i:after{content:"";position:absolute;inset:0;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .6s}
+.yr i.on:after{transform:scaleX(1)}
+
+/* family */
+.fam{padding:110px 0;background:linear-gradient(180deg,var(--navy2),var(--navy))}
+.fam .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.fam .pics{position:relative;height:500px}
+.fam .pics img{position:absolute;border-radius:18px;object-fit:cover;box-shadow:0 30px 60px -28px rgba(0,0,0,.8)}
+.fam .pics .a{left:0;top:0;width:66%;height:54%;border:6px solid var(--cream)}
+.fam .pics .b{right:0;bottom:0;width:58%;height:70%;border:6px solid var(--navy3)}
+.fam h2{font-size:clamp(48px,5.6vw,80px);margin:14px 0 18px}
+.fam p{color:#cfd7e6;margin-bottom:16px}
+.fam blockquote{margin-top:26px;background:rgba(255,255,255,.04);border-left:4px solid var(--red);border-radius:0 14px 14px 0;padding:20px 24px;font-size:18px;color:var(--cream)}
+.fam blockquote cite{display:block;font-style:normal;font-size:14px;color:var(--steel);margin-top:10px;font-weight:600}
+
+/* reviews */
+.revs{padding:100px 0;background:var(--cream);color:var(--navy)}
+.revs .head p{color:#45506a}
+.revs .eyebrow{color:var(--red2)}
+.score{display:flex;gap:16px;align-items:center}
+.score b{font-family:"Anton";font-size:80px;line-height:1;color:var(--red)}
+.score span{font-size:15px;font-weight:700;color:#45506a}
+.rgrid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.rc{background:#fff;border:1px solid var(--cream2);border-radius:18px;padding:26px;display:flex;flex-direction:column}
+.rc.big{grid-row:span 2;background:var(--navy);color:var(--cream);border:0}
+.rc .s{color:var(--red);letter-spacing:3px;font-size:14px;margin-bottom:12px}
+.rc p{flex:1;font-size:16px;color:#2a3550}
+.rc.big p{font-size:22px;line-height:1.45;color:var(--cream)}
+.rc cite{font-style:normal;font-weight:800;font-size:13px;margin-top:16px;color:#6a7590}
+.rc.big cite{color:var(--steel)}
+
+/* find */
+.find{padding:100px 0 110px}
+.find .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:26px}
+.box{background:var(--navy2);border:1px solid var(--line);border-radius:22px;padding:40px}
+.box h2{font-size:clamp(42px,4.6vw,64px);margin:12px 0 14px}
+.box .addr{color:#cfd7e6;margin-bottom:26px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px}
+.facts div{background:var(--navy);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:14px;color:var(--steel)}
+.facts b{display:block;color:var(--cream);font-size:16px}
+table{width:100%;border-collapse:collapse}
+td{padding:13px 2px;border-bottom:1px solid var(--line);font-size:16px}
+td:last-child{text-align:right;font-weight:800}
+tr.now td{color:#ff6b77}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--steel);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.mbar{display:none}
+
+@media(max-width:980px){
+nav ul{display:none}
+.hero{padding:50px 0 110px}
+.hero .wrap,.perks .wrap,.war .wrap,.fam .wrap,.find .wrap{grid-template-columns:1fr;gap:56px}
+.shot .wood{left:-6px;bottom:-50px;width:48%}
+.head{flex-direction:column;align-items:flex-start;gap:14px}
+.panel{grid-template-columns:1fr}
+.panel .ph{height:320px}
+.panel .info{padding:30px 24px}
+.rgrid{grid-template-columns:1fr 1fr}
+.rc.big{grid-row:auto;grid-column:span 2}
+.fam .pics{height:440px}
+}
+@media(max-width:640px){
+body{font-size:16px}
+.wrap{padding:0 20px}
+nav .btn{display:none}
+.hero h1{font-size:58px}
+.hero p.lead{font-size:17px}
+.shot .rate{right:6px}
+.track .st span{font-size:10px;letter-spacing:0}
+.st .n{width:44px;height:44px;font-size:18px}
+.track:before,.track .fill{top:20px}
+.perks,.visit,.fam,.revs,.find{padding:80px 0}
+.digits{gap:4px}
+.rgrid{grid-template-columns:1fr}
+.rc.big{grid-column:auto}
+.facts{grid-template-columns:1fr}
+.box{padding:28px 22px}
+.fam .pics{height:380px}
+.mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;background:rgba(13,24,48,.95);backdrop-filter:blur(10px);border:1px solid var(--line);padding:8px;border-radius:16px}
+.mbar a{flex:1;text-align:center;padding:13px;border-radius:10px;font-weight:800;font-size:15px}
+.mbar a.c{background:var(--red);color:#fff;flex:2}
+footer{padding-bottom:100px}
+}
+@media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="stripe"></div>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><b>Rich's</b><small>AUTO TECH</small></a>
+  <ul><li><a href="#perks">Perks</a></li><li><a href="#visit">Your visit</a></li><li><a href="#warranty">Warranty</a></li><li><a href="#family">Family</a></li><li><a href="#find">Find us</a></li></ul>
+  <a class="btn" href="tel:+13217260636">Call (321) 726-0636</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="status"><span class="dot" id="dot"></span><span id="stxt">Open Monday to Friday</span></div>
+    <h1>Fixed right.<span class="script">and backed for</span><span class="r">36,000 miles.</span></h1>
+    <p class="lead">Family-owned auto repair on NW Irwin Ave since 2001. Daily drivers, trucks and classics, with a nationwide 3-year, 36,000-mile warranty on parts and labor.</p>
+    <div class="ctas">
+      <a class="btn" href="tel:+13217260636"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call to book</a>
+      <a class="link" href="#visit">See how a visit works</a>
+    </div>
+    <div class="badges"><span>Family-owned</span><span>Women-owned</span><span>TechNet certified</span><span>All makes and models</span></div>
+  </div>
+  <div class="shot rev">
+    <div class="main"><img src="img/storefront.jpg" alt="Rich's Auto Tech shop on NW Irwin Ave with its red awning and two red classic cars out front"></div>
+    <div class="wood"><img src="img/est2001.jpg" alt="Carved wooden Rich's Auto Tech sign reading Est. 2001"></div>
+    <div class="rate"><b>299</b><small>FIVE-STAR REVIEWS</small></div>
+  </div>
+</div></header>
+
+<section class="perks" id="perks"><div class="wrap">
+  <div class="rev">
+    <div class="eyebrow">The little things</div>
+    <h2>Perks you won't get<span class="script dl">at the dealer</span></h2>
+    <p class="sub">Regulars mention these as much as the repairs themselves.</p>
+    <div class="plist">
+      <div class="pk"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13l2-5h14l2 5v5h-2M5 18H3v-5M7 18a2 2 0 1 0 0 .01M17 18a2 2 0 1 0 0 .01"/></svg></i><div><b>Free loaner cars</b><span>Ask when you book. They go out fast, so call ahead.</span></div></div>
+      <div class="pk"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></i><div><b>Estimates on your phone</b><span>Get the estimate by text and approve it right there.</span></div></div>
+      <div class="pk"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3c3 4 5 6.5 5 9a5 5 0 0 1-10 0c0-2.5 2-5 5-9z"/></svg></i><div><b>A free wash</b><span>Your car gets a quick wash before pick-up.</span></div></div>
+      <div class="pk"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h16v10H4zM8 10V6a4 4 0 0 1 8 0v4"/></svg></i><div><b>A real waiting room</b><span>Clean, with refreshments while you wait.</span></div></div>
+    </div>
+  </div>
+  <div class="car rev">
+    <img src="img/loaner.jpg" alt="Silver Rich's Auto Tech free loaner car parked at the shop">
+    <div class="tag"><b>Rich's</b>free loaner car</div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="head rev">
+    <div><div class="eyebrow">How a visit goes</div><h2>Drop off to<br>pick up</h2></div>
+    <p>Five steps, no guessing. Tap through to see what happens to your car at Rich's.</p>
+  </div>
+  <div class="track rev" id="track"><div class="fill" id="fill"></div></div>
+  <div class="panel rev">
+    <div class="ph"><img id="vimg" src="img/corvette.jpg" alt=""></div>
+    <div class="info">
+      <div class="k" id="vk">Step one</div>
+      <h3 id="vh"></h3>
+      <p id="vp"></p>
+      <div class="nav2"><button id="pv">Back</button><button class="nx" id="nx">Next step</button></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="war" id="warranty"><div class="wrap">
+  <div class="rev">
+    <div class="eyebrow" style="color:#ffd2d6">Nationwide warranty</div>
+    <h2>3 years.<br>36,000 miles.<br>Parts and labor.</h2>
+    <p>Repairs at Rich's come with a nationwide warranty, so you're covered on a road trip as much as on New Haven Ave.</p>
+  </div>
+  <div class="odo rev" id="odo">
+    <div class="lbl"><span>WARRANTY MILES</span><span>RICH'S AUTO TECH</span></div>
+    <div class="digits" id="dg"><b>0</b><b>0</b><b>0</b><b>0</b><b>0</b><b class="last">0</b></div>
+    <div class="sub"><span>Coverage</span>36,000 miles or 3 years</div>
+    <div class="yr"><i></i><i></i><i></i></div>
+  </div>
+</div></section>
+
+<section class="fam" id="family"><div class="wrap">
+  <div class="pics rev">
+    <img class="a" src="img/cody.jpg" alt="Cody from Rich's Auto Tech in the front office under the shop's wooden sign">
+    <img class="b" src="img/frontdoor.jpg" alt="The flag-painted front door at Rich's Auto Tech">
+  </div>
+  <div class="rev">
+    <div class="eyebrow">Since 2001</div>
+    <h2>A family<br>shop, <span class="script">still</span></h2>
+    <p>Rich's has been fixing cars in Brevard since 2001. It's family-owned and women-owned, and customers ask for Cody by name in their reviews.</p>
+    <blockquote>"As a local, family owned and operated business, we know that a successful year is about much more than the number of cars we service. It's about the relationships we build, the trust we earn."<cite>From the owners, December 2026</cite></blockquote>
+  </div>
+</div></section>
+
+<section class="revs"><div class="wrap">
+  <div class="head rev">
+    <div><div class="eyebrow">Google reviews</div><h2>Like family,<br>with a lift</h2></div>
+    <div class="score"><b>4.4</b><span>★★★★★<br>374 reviews · 299 five-star</span></div>
+  </div>
+  <div class="rgrid rev">
+    <div class="rc big"><div class="s">★★★★★</div><p>"Absolutely stellar service. Cody is a real mensch. Gave me a message on my phone for the estimate. I filled it all out on my phone and approved it. Had the transmission serviced, and 1 day. Cadillac dealer wanted it for 3 days."</p><cite>David Meyers</cite></div>
+    <div class="rc"><div class="s">★★★★★</div><p>"They have become like family. They are trustworthy, they go above and beyond and I love the perks like a free loaner car and my vehicle getting a quick wash."</p><cite>Tara Weigner</cite></div>
+    <div class="rc"><div class="s">★★★★★</div><p>"From an old classic to the newer cars, THEY CAN FIX IT."</p><cite>Kinshasha Daneu</cite></div>
+    <div class="rc"><div class="s">★★★★★</div><p>"They knocked out my fuel pump for my truck and gave me a great price!"</p><cite>Google review</cite></div>
+    <div class="rc"><div class="s">★★★★★</div><p>"I'm new to the area and I know I just found my go to place for car service!"</p><cite>Google review</cite></div>
+  </div>
+</div></section>
+
+<section class="find" id="find"><div class="wrap">
+  <div class="box rev">
+    <div class="eyebrow">Find the shop</div>
+    <h2>39 NW Irwin Ave</h2>
+    <p class="addr">West Melbourne, FL 32904. Just north of W New Haven Ave on NW Irwin, a few doors from Twisted Rooster Bar.</p>
+    <div class="facts">
+      <div><b>Free loaner cars</b>Ask when you book</div>
+      <div><b>3 yr / 36K warranty</b>Nationwide, parts and labor</div>
+      <div><b>Fleet and towing</b>Call for details</div>
+      <div><b>Accessible</b>Wheelchair-accessible entrance</div>
+    </div>
+    <div class="ctas">
+      <a class="btn" href="tel:+13217260636">Call (321) 726-0636</a>
+      <a class="link" href="https://www.google.com/maps/search/?api=1&query=Rich's+Auto+Technology+Services+39+NW+Irwin+Ave+West+Melbourne+FL" target="_blank" rel="noopener">Get directions</a>
+    </div>
+  </div>
+  <div class="box rev">
+    <div class="eyebrow">Shop hours</div>
+    <table id="hrs" style="margin-top:14px"></table>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>Rich's Auto Technology Services · 39 NW Irwin Ave, West Melbourne, FL 32904 · (321) 726-0636</span><span>Family-owned since 2001</span></div></footer>
+<div class="mbar"><a class="c" href="tel:+13217260636">Call to book</a><a href="https://www.google.com/maps/search/?api=1&query=Rich's+Auto+Technology+Services+39+NW+Irwin+Ave+West+Melbourne+FL" target="_blank" rel="noopener">Map</a></div>
+
+<script>
+const H=[null,[480,1050],[480,1050],[480,1050],[480,1050],[480,1050],null];
+const DN=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+function fmt(m){let h=Math.floor(m/60),mm=m%60,ap=h>=12?"PM":"AM";h=h%12||12;return h+(mm?":"+String(mm).padStart(2,"0"):"")+" "+ap}
+function nowET(){const p=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;const d=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(g("weekday"));let h=+g("hour");if(h===24)h=0;return{d,m:h*60+ +g("minute")}}
+const n=nowET(),t=H[n.d],dot=document.getElementById("dot"),st=document.getElementById("stxt");
+if(t&&n.m>=t[0]&&n.m<t[1]){dot.classList.add("on");st.textContent="Open now until "+fmt(t[1])}
+else if(t&&n.m<t[0]){st.textContent="Opens today at "+fmt(t[0])}
+else{let k=1;while(!H[(n.d+k)%7])k++;const d=(n.d+k)%7;st.textContent="Closed now, opens "+(k===1?"tomorrow":DN[d])+" at "+fmt(H[d][0])}
+const tb=document.getElementById("hrs");[1,2,3,4,5,6,0].forEach(i=>{const tr=document.createElement("tr");if(i===n.d)tr.className="now";tr.innerHTML="<td>"+DN[i]+(i===n.d?" · today":"")+"</td><td>"+(H[i]?fmt(H[i][0])+" to "+fmt(H[i][1]):"Closed")+"</td>";tb.appendChild(tr)});
+
+/* visit steps */
+const S=[
+ {lab:"Drop off",img:"corvette",h:"Pull up to the flag door",p:"Call ahead or stop in. Tell the front office what the car is doing, and ask about a free loaner car if you need one."},
+ {lab:"Inspect",img:"lift",h:"Up on the lift",p:"Your car goes up on the lift, and a technician tracks down the actual problem. Diagnostics come up in more reviews than anything else."},
+ {lab:"Approve",img:"cody",h:"The estimate hits your phone",p:"You get the estimate by text. Read it, ask questions and approve it right from your phone."},
+ {lab:"Repair",img:"mustang",h:"Daily drivers to classics",p:"Daily drivers, trucks and classics all get worked on here, from fuel pumps and water pumps to transmissions."},
+ {lab:"Pick up",img:"frontdoor",h:"Washed and ready",p:"Your car gets a quick wash before you pick it up, and the repair is covered for 3 years or 36,000 miles."}
+];
+const tr=document.getElementById("track"),fill=document.getElementById("fill"),vi=document.getElementById("vimg");let cur=0;
+const words=["Step one","Step two","Step three","Step four","Step five"];
+S.forEach((s,i)=>{const b=document.createElement("button");b.className="st";b.innerHTML='<span class="n">'+(i+1)+'</span><span>'+s.lab+'</span>';b.onclick=()=>go(i);tr.appendChild(b)});
+function go(i){cur=(i+S.length)%S.length;const s=S[cur];
+ [...tr.querySelectorAll(".st")].forEach((b,k)=>{b.classList.toggle("on",k===cur);b.classList.toggle("done",k<cur)});
+ fill.style.width=(cur/(S.length-1))*80+"%";
+ vi.classList.add("fade");setTimeout(()=>{vi.src="img/"+s.img+".jpg";vi.alt=s.h;setTimeout(()=>vi.classList.remove("fade"),120)},200);
+ document.getElementById("vk").textContent=words[cur];document.getElementById("vh").textContent=s.h;document.getElementById("vp").textContent=s.p;
+ document.getElementById("nx").textContent=cur===S.length-1?"Start over":"Next step";}
+document.getElementById("nx").onclick=()=>go(cur+1);document.getElementById("pv").onclick=()=>go(cur-1);
+go(0);
+
+/* odometer */
+const dg=[...document.querySelectorAll("#dg b")],bars=[...document.querySelectorAll(".yr i")];let ran=false;
+function setOdo(v){const s=String(Math.round(v)).padStart(6,"0");dg.forEach((b,i)=>b.textContent=s[i])}
+const oio=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!ran){ran=true;const t0=performance.now(),dur=2200;
+ const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ if(reduce){setOdo(36000);bars.forEach(b=>b.classList.add("on"));return}
+ (function f(t){const p=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-p,3);setOdo(36000*e);bars.forEach((b,k)=>b.classList.toggle("on",e>=(k+1)/3-.01));if(p<1)requestAnimationFrame(f)})(t0)}},{threshold:.4});
+oio.observe(document.getElementById("odo"));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rev").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
